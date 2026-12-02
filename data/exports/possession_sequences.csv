@@ -1,0 +1,210 @@
+possession,possession_team,event_count,start_minute,end_minute
+1,Real Madrid,4,0,0
+2,Barcelona,20,0,0
+3,Real Madrid,24,0,0
+4,Barcelona,16,0,0
+5,Barcelona,6,1,1
+6,Real Madrid,20,1,1
+7,Barcelona,7,1,1
+8,Barcelona,12,2,2
+9,Real Madrid,24,2,2
+10,Barcelona,22,3,3
+11,Barcelona,6,3,3
+12,Barcelona,6,4,4
+13,Real Madrid,8,5,5
+14,Real Madrid,11,5,5
+15,Real Madrid,6,5,5
+16,Barcelona,10,5,6
+17,Real Madrid,17,6,6
+18,Real Madrid,31,6,7
+19,Barcelona,23,7,7
+20,Real Madrid,38,7,8
+21,Barcelona,4,9,9
+22,Real Madrid,17,9,9
+23,Real Madrid,17,10,10
+24,Barcelona,11,10,10
+25,Real Madrid,10,10,10
+26,Barcelona,12,11,11
+27,Real Madrid,32,11,12
+28,Barcelona,12,12,12
+29,Real Madrid,29,12,12
+30,Barcelona,42,12,13
+31,Real Madrid,34,13,14
+32,Barcelona,13,14,14
+33,Real Madrid,12,15,15
+34,Barcelona,63,15,16
+35,Real Madrid,16,16,16
+36,Real Madrid,7,17,17
+37,Barcelona,13,17,17
+38,Real Madrid,7,17,17
+39,Real Madrid,5,18,18
+40,Barcelona,19,18,18
+41,Real Madrid,2,18,18
+42,Barcelona,8,18,19
+43,Real Madrid,2,19,19
+44,Barcelona,12,19,19
+45,Real Madrid,2,20,20
+46,Barcelona,8,20,20
+47,Real Madrid,6,20,20
+48,Real Madrid,5,20,20
+49,Real Madrid,16,20,20
+50,Barcelona,10,20,21
+51,Real Madrid,7,21,21
+52,Barcelona,35,21,22
+53,Real Madrid,6,22,22
+54,Barcelona,28,22,23
+55,Real Madrid,7,23,23
+56,Barcelona,13,23,23
+57,Real Madrid,7,23,23
+58,Real Madrid,16,23,24
+59,Barcelona,5,24,24
+60,Barcelona,41,24,25
+61,Barcelona,19,25,25
+62,Barcelona,7,25,25
+63,Real Madrid,11,26,26
+64,Barcelona,23,26,27
+65,Real Madrid,11,27,27
+66,Barcelona,54,27,28
+67,Barcelona,20,29,29
+68,Barcelona,38,29,30
+69,Real Madrid,28,30,31
+70,Real Madrid,24,31,31
+71,Barcelona,8,32,32
+72,Real Madrid,21,32,32
+73,Barcelona,11,33,33
+74,Barcelona,2,33,33
+75,Real Madrid,8,34,34
+76,Barcelona,11,34,34
+77,Real Madrid,3,34,34
+78,Barcelona,22,34,34
+79,Real Madrid,8,35,35
+80,Real Madrid,24,35,35
+81,Barcelona,3,36,36
+82,Real Madrid,43,36,37
+83,Barcelona,12,37,37
+84,Barcelona,8,37,37
+85,Real Madrid,9,38,38
+86,Barcelona,14,38,38
+87,Real Madrid,5,38,38
+88,Barcelona,18,38,39
+89,Real Madrid,2,39,39
+90,Barcelona,9,39,39
+91,Real Madrid,12,39,39
+92,Real Madrid,18,40,40
+93,Barcelona,1,40,40
+94,Barcelona,3,40,40
+95,Barcelona,8,40,40
+96,Real Madrid,17,40,41
+97,Real Madrid,9,41,41
+98,Barcelona,14,41,45
+99,Real Madrid,31,45,45
+100,Barcelona,23,45,46
+101,Barcelona,4,46,46
+102,Real Madrid,5,46,46
+103,Real Madrid,11,46,47
+104,Barcelona,12,47,47
+105,Real Madrid,13,47,47
+106,Real Madrid,3,47,47
+107,Barcelona,33,47,48
+108,Real Madrid,16,48,48
+109,Barcelona,7,49,49
+110,Barcelona,2,49,49
+111,Real Madrid,16,49,49
+112,Barcelona,14,49,50
+113,Real Madrid,15,50,50
+114,Real Madrid,4,51,51
+115,Barcelona,44,51,52
+116,Real Madrid,2,52,52
+117,Barcelona,11,52,52
+118,Real Madrid,10,52,52
+119,Barcelona,14,52,53
+120,Real Madrid,7,53,53
+121,Barcelona,16,53,54
+122,Real Madrid,21,54,54
+123,Real Madrid,11,54,54
+124,Barcelona,7,55,55
+125,Real Madrid,4,55,55
+126,Barcelona,12,55,56
+127,Real Madrid,19,56,56
+128,Barcelona,30,56,56
+129,Barcelona,5,57,57
+130,Real Madrid,4,57,57
+131,Barcelona,15,57,57
+132,Real Madrid,5,57,57
+133,Barcelona,5,57,57
+134,Barcelona,4,58,58
+135,Real Madrid,11,58,58
+136,Real Madrid,8,58,58
+137,Barcelona,25,58,59
+138,Barcelona,2,59,59
+139,Real Madrid,10,59,59
+140,Barcelona,11,59,59
+141,Real Madrid,32,59,60
+142,Barcelona,2,60,60
+143,Barcelona,8,60,61
+144,Barcelona,9,61,61
+145,Real Madrid,21,61,61
+146,Real Madrid,9,61,61
+147,Real Madrid,13,61,61
+148,Real Madrid,24,62,62
+149,Barcelona,4,62,63
+150,Real Madrid,23,63,63
+151,Real Madrid,2,63,63
+152,Barcelona,12,63,63
+153,Real Madrid,5,64,64
+154,Barcelona,29,64,64
+155,Real Madrid,5,65,65
+156,Barcelona,9,65,65
+157,Real Madrid,23,65,65
+158,Real Madrid,5,65,66
+159,Barcelona,9,66,66
+160,Real Madrid,18,66,66
+161,Barcelona,8,67,67
+162,Real Madrid,8,67,67
+163,Barcelona,9,67,68
+164,Barcelona,4,68,68
+165,Real Madrid,27,68,68
+166,Real Madrid,9,68,69
+167,Real Madrid,5,69,69
+168,Barcelona,4,69,69
+169,Real Madrid,7,69,69
+170,Barcelona,8,70,70
+171,Real Madrid,5,70,70
+172,Real Madrid,60,70,71
+173,Real Madrid,15,72,72
+174,Real Madrid,5,72,72
+175,Barcelona,15,72,73
+176,Barcelona,14,73,73
+177,Real Madrid,12,73,73
+178,Real Madrid,35,73,74
+179,Real Madrid,16,74,75
+180,Barcelona,16,75,75
+181,Barcelona,12,75,75
+182,Real Madrid,19,75,76
+183,Barcelona,3,76,76
+184,Barcelona,5,76,76
+185,Real Madrid,9,77,77
+186,Real Madrid,21,77,77
+187,Real Madrid,11,77,78
+188,Barcelona,11,78,78
+189,Real Madrid,8,78,78
+190,Real Madrid,18,78,78
+191,Barcelona,8,78,78
+192,Real Madrid,21,78,79
+193,Barcelona,15,79,80
+194,Barcelona,37,80,81
+195,Real Madrid,13,81,81
+196,Barcelona,15,81,82
+197,Real Madrid,17,82,82
+198,Real Madrid,8,82,82
+199,Real Madrid,6,82,82
+200,Real Madrid,23,83,83
+201,Barcelona,16,83,83
+202,Real Madrid,21,83,84
+203,Barcelona,24,85,85
+204,Barcelona,17,86,86
+205,Barcelona,12,86,86
+206,Real Madrid,5,86,86
+207,Real Madrid,13,86,87
+208,Barcelona,17,87,87
+209,Barcelona,23,87,88

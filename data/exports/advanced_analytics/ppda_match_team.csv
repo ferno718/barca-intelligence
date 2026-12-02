@@ -1,0 +1,1051 @@
+match_id,season,defending_team,opposition_passes_in_zone,defensive_actions_in_zone,ppda,ppda_definition
+9575,2017/2018,Barcelona,152,15,10.133333333333333,passes / tackles + interceptions + fouls + duels
+9575,2017/2018,Real Betis,251,31,8.096774193548388,passes / tackles + interceptions + fouls + duels
+9581,2017/2018,Deportivo Alavés,245,46,5.326086956521739,passes / tackles + interceptions + fouls + duels
+9581,2017/2018,Barcelona,68,4,17.0,passes / tackles + interceptions + fouls + duels
+9592,2017/2018,Barcelona,36,6,6.0,passes / tackles + interceptions + fouls + duels
+9592,2017/2018,Espanyol,129,12,10.75,passes / tackles + interceptions + fouls + duels
+9602,2017/2018,Getafe,176,5,35.2,passes / tackles + interceptions + fouls + duels
+9602,2017/2018,Barcelona,148,13,11.384615384615385,passes / tackles + interceptions + fouls + duels
+9609,2017/2018,Barcelona,164,26,6.3076923076923075,passes / tackles + interceptions + fouls + duels
+9609,2017/2018,Eibar,103,12,8.583333333333334,passes / tackles + interceptions + fouls + duels
+9620,2017/2018,Girona,181,13,13.923076923076923,passes / tackles + interceptions + fouls + duels
+9620,2017/2018,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+9636,2017/2018,Barcelona,225,10,22.5,passes / tackles + interceptions + fouls + duels
+9636,2017/2018,Las Palmas,119,18,6.611111111111111,passes / tackles + interceptions + fouls + duels
+9642,2017/2018,Atlético Madrid,0,0,,passes / tackles + interceptions + fouls + duels
+9642,2017/2018,Barcelona,152,11,13.818181818181818,passes / tackles + interceptions + fouls + duels
+9650,2017/2018,Barcelona,109,4,27.25,passes / tackles + interceptions + fouls + duels
+9650,2017/2018,Málaga,193,2,96.5,passes / tackles + interceptions + fouls + duels
+9661,2017/2018,Athletic Club,119,7,17.0,passes / tackles + interceptions + fouls + duels
+9661,2017/2018,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+9673,2017/2018,Barcelona,91,7,13.0,passes / tackles + interceptions + fouls + duels
+9673,2017/2018,Sevilla,0,0,,passes / tackles + interceptions + fouls + duels
+9682,2017/2018,Leganés,107,10,10.7,passes / tackles + interceptions + fouls + duels
+9682,2017/2018,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+9695,2017/2018,Valencia,337,30,11.233333333333333,passes / tackles + interceptions + fouls + duels
+9695,2017/2018,Barcelona,41,7,5.857142857142857,passes / tackles + interceptions + fouls + duels
+9700,2017/2018,Barcelona,144,12,12.0,passes / tackles + interceptions + fouls + duels
+9700,2017/2018,Celta Vigo,141,12,11.75,passes / tackles + interceptions + fouls + duels
+9717,2017/2018,Villarreal,0,0,,passes / tackles + interceptions + fouls + duels
+9717,2017/2018,Barcelona,79,8,9.875,passes / tackles + interceptions + fouls + duels
+9726,2017/2018,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+9726,2017/2018,RC Deportivo La Coruña,0,0,,passes / tackles + interceptions + fouls + duels
+9736,2017/2018,Real Madrid,144,4,36.0,passes / tackles + interceptions + fouls + duels
+9736,2017/2018,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+9742,2017/2018,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+9742,2017/2018,Levante UD,162,20,8.1,passes / tackles + interceptions + fouls + duels
+9754,2017/2018,Real Sociedad,119,6,19.833333333333332,passes / tackles + interceptions + fouls + duels
+9754,2017/2018,Barcelona,94,11,8.545454545454545,passes / tackles + interceptions + fouls + duels
+9765,2017/2018,Real Betis,157,12,13.083333333333334,passes / tackles + interceptions + fouls + duels
+9765,2017/2018,Barcelona,139,4,34.75,passes / tackles + interceptions + fouls + duels
+9774,2017/2018,Barcelona,87,5,17.4,passes / tackles + interceptions + fouls + duels
+9774,2017/2018,Deportivo Alavés,0,0,,passes / tackles + interceptions + fouls + duels
+9783,2017/2018,Espanyol,187,9,20.77777777777778,passes / tackles + interceptions + fouls + duels
+9783,2017/2018,Barcelona,94,8,11.75,passes / tackles + interceptions + fouls + duels
+9794,2017/2018,Barcelona,42,1,42.0,passes / tackles + interceptions + fouls + duels
+9794,2017/2018,Getafe,244,8,30.5,passes / tackles + interceptions + fouls + duels
+9799,2017/2018,Eibar,170,29,5.862068965517241,passes / tackles + interceptions + fouls + duels
+9799,2017/2018,Barcelona,189,39,4.846153846153846,passes / tackles + interceptions + fouls + duels
+9811,2017/2018,Barcelona,93,4,23.25,passes / tackles + interceptions + fouls + duels
+9811,2017/2018,Girona,306,18,17.0,passes / tackles + interceptions + fouls + duels
+9827,2017/2018,Las Palmas,294,35,8.4,passes / tackles + interceptions + fouls + duels
+9827,2017/2018,Barcelona,40,2,20.0,passes / tackles + interceptions + fouls + duels
+9837,2017/2018,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+9837,2017/2018,Atlético Madrid,100,10,10.0,passes / tackles + interceptions + fouls + duels
+9855,2017/2018,Barcelona,188,22,8.545454545454545,passes / tackles + interceptions + fouls + duels
+9855,2017/2018,Athletic Club,78,19,4.105263157894737,passes / tackles + interceptions + fouls + duels
+9860,2017/2018,Sevilla,220,5,44.0,passes / tackles + interceptions + fouls + duels
+9860,2017/2018,Barcelona,212,13,16.307692307692307,passes / tackles + interceptions + fouls + duels
+9870,2017/2018,Barcelona,128,18,7.111111111111111,passes / tackles + interceptions + fouls + duels
+9870,2017/2018,Leganés,0,0,,passes / tackles + interceptions + fouls + duels
+9880,2017/2018,Barcelona,214,13,16.46153846153846,passes / tackles + interceptions + fouls + duels
+9880,2017/2018,Valencia,0,0,,passes / tackles + interceptions + fouls + duels
+9889,2017/2018,Celta Vigo,129,7,18.428571428571427,passes / tackles + interceptions + fouls + duels
+9889,2017/2018,Barcelona,186,2,93.0,passes / tackles + interceptions + fouls + duels
+9912,2017/2018,RC Deportivo La Coruña,218,3,72.66666666666667,passes / tackles + interceptions + fouls + duels
+9912,2017/2018,Barcelona,133,3,44.333333333333336,passes / tackles + interceptions + fouls + duels
+9924,2017/2018,Barcelona,89,6,14.833333333333334,passes / tackles + interceptions + fouls + duels
+9924,2017/2018,Real Madrid,201,24,8.375,passes / tackles + interceptions + fouls + duels
+9928,2017/2018,Barcelona,102,5,20.4,passes / tackles + interceptions + fouls + duels
+9928,2017/2018,Villarreal,0,0,,passes / tackles + interceptions + fouls + duels
+9948,2017/2018,Barcelona,161,13,12.384615384615385,passes / tackles + interceptions + fouls + duels
+9948,2017/2018,Real Sociedad,153,21,7.285714285714286,passes / tackles + interceptions + fouls + duels
+15946,2018/2019,Barcelona,73,5,14.6,passes / tackles + interceptions + fouls + duels
+15946,2018/2019,Deportivo Alavés,278,47,5.914893617021277,passes / tackles + interceptions + fouls + duels
+15956,2018/2019,Real Valladolid,208,21,9.904761904761905,passes / tackles + interceptions + fouls + duels
+15956,2018/2019,Barcelona,33,4,8.25,passes / tackles + interceptions + fouls + duels
+15973,2018/2019,Barcelona,136,4,34.0,passes / tackles + interceptions + fouls + duels
+15973,2018/2019,Huesca,0,0,,passes / tackles + interceptions + fouls + duels
+15978,2018/2019,Real Sociedad,346,38,9.105263157894736,passes / tackles + interceptions + fouls + duels
+15978,2018/2019,Barcelona,55,6,9.166666666666666,passes / tackles + interceptions + fouls + duels
+15986,2018/2019,Barcelona,128,12,10.666666666666666,passes / tackles + interceptions + fouls + duels
+15986,2018/2019,Girona,91,21,4.333333333333333,passes / tackles + interceptions + fouls + duels
+15998,2018/2019,Leganés,280,3,93.33333333333333,passes / tackles + interceptions + fouls + duels
+15998,2018/2019,Barcelona,43,3,14.333333333333334,passes / tackles + interceptions + fouls + duels
+16010,2018/2019,Barcelona,44,9,4.888888888888889,passes / tackles + interceptions + fouls + duels
+16010,2018/2019,Athletic Club,0,0,,passes / tackles + interceptions + fouls + duels
+16023,2018/2019,Valencia,478,18,26.555555555555557,passes / tackles + interceptions + fouls + duels
+16023,2018/2019,Barcelona,149,1,149.0,passes / tackles + interceptions + fouls + duels
+16029,2018/2019,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+16029,2018/2019,Sevilla,112,9,12.444444444444445,passes / tackles + interceptions + fouls + duels
+16056,2018/2019,Barcelona,120,8,15.0,passes / tackles + interceptions + fouls + duels
+16056,2018/2019,Real Betis,153,12,12.75,passes / tackles + interceptions + fouls + duels
+16073,2018/2019,Atlético Madrid,440,16,27.5,passes / tackles + interceptions + fouls + duels
+16073,2018/2019,Barcelona,189,7,27.0,passes / tackles + interceptions + fouls + duels
+16079,2018/2019,Barcelona,59,10,5.9,passes / tackles + interceptions + fouls + duels
+16079,2018/2019,Villarreal,149,16,9.3125,passes / tackles + interceptions + fouls + duels
+16086,2018/2019,Espanyol,258,26,9.923076923076923,passes / tackles + interceptions + fouls + duels
+16086,2018/2019,Barcelona,93,14,6.642857142857143,passes / tackles + interceptions + fouls + duels
+16095,2018/2019,Levante UD,70,5,14.0,passes / tackles + interceptions + fouls + duels
+16095,2018/2019,Barcelona,183,19,9.631578947368421,passes / tackles + interceptions + fouls + duels
+16109,2018/2019,Barcelona,140,5,28.0,passes / tackles + interceptions + fouls + duels
+16109,2018/2019,Celta Vigo,162,18,9.0,passes / tackles + interceptions + fouls + duels
+16120,2018/2019,Getafe,298,13,22.923076923076923,passes / tackles + interceptions + fouls + duels
+16120,2018/2019,Barcelona,40,2,20.0,passes / tackles + interceptions + fouls + duels
+16131,2018/2019,Barcelona,152,30,5.066666666666666,passes / tackles + interceptions + fouls + duels
+16131,2018/2019,Eibar,175,22,7.954545454545454,passes / tackles + interceptions + fouls + duels
+16136,2018/2019,Barcelona,98,14,7.0,passes / tackles + interceptions + fouls + duels
+16136,2018/2019,Leganés,361,38,9.5,passes / tackles + interceptions + fouls + duels
+16149,2018/2019,Girona,0,0,,passes / tackles + interceptions + fouls + duels
+16149,2018/2019,Barcelona,190,17,11.176470588235293,passes / tackles + interceptions + fouls + duels
+16157,2018/2019,Barcelona,154,8,19.25,passes / tackles + interceptions + fouls + duels
+16157,2018/2019,Valencia,0,0,,passes / tackles + interceptions + fouls + duels
+16173,2018/2019,Athletic Club,0,0,,passes / tackles + interceptions + fouls + duels
+16173,2018/2019,Barcelona,76,4,19.0,passes / tackles + interceptions + fouls + duels
+16182,2018/2019,Barcelona,162,13,12.461538461538462,passes / tackles + interceptions + fouls + duels
+16182,2018/2019,Real Valladolid,315,39,8.076923076923077,passes / tackles + interceptions + fouls + duels
+16190,2018/2019,Sevilla,151,7,21.571428571428573,passes / tackles + interceptions + fouls + duels
+16190,2018/2019,Barcelona,84,3,28.0,passes / tackles + interceptions + fouls + duels
+16196,2018/2019,Real Madrid,160,6,26.666666666666668,passes / tackles + interceptions + fouls + duels
+16196,2018/2019,Barcelona,275,7,39.285714285714285,passes / tackles + interceptions + fouls + duels
+16205,2018/2019,Barcelona,114,10,11.4,passes / tackles + interceptions + fouls + duels
+16205,2018/2019,Rayo Vallecano,204,29,7.0344827586206895,passes / tackles + interceptions + fouls + duels
+16215,2018/2019,Real Betis,0,0,,passes / tackles + interceptions + fouls + duels
+16215,2018/2019,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+16231,2018/2019,Barcelona,147,16,9.1875,passes / tackles + interceptions + fouls + duels
+16231,2018/2019,Espanyol,222,9,24.666666666666668,passes / tackles + interceptions + fouls + duels
+16240,2018/2019,Villarreal,135,16,8.4375,passes / tackles + interceptions + fouls + duels
+16240,2018/2019,Barcelona,26,5,5.2,passes / tackles + interceptions + fouls + duels
+16248,2018/2019,Barcelona,209,12,17.416666666666668,passes / tackles + interceptions + fouls + duels
+16248,2018/2019,Atlético Madrid,275,6,45.833333333333336,passes / tackles + interceptions + fouls + duels
+16265,2018/2019,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+16265,2018/2019,Real Sociedad,174,10,17.4,passes / tackles + interceptions + fouls + duels
+16275,2018/2019,Deportivo Alavés,172,7,24.571428571428573,passes / tackles + interceptions + fouls + duels
+16275,2018/2019,Barcelona,34,7,4.857142857142857,passes / tackles + interceptions + fouls + duels
+16289,2018/2019,Barcelona,168,16,10.5,passes / tackles + interceptions + fouls + duels
+16289,2018/2019,Levante UD,0,0,,passes / tackles + interceptions + fouls + duels
+16306,2018/2019,Barcelona,73,5,14.6,passes / tackles + interceptions + fouls + duels
+16306,2018/2019,Getafe,491,16,30.6875,passes / tackles + interceptions + fouls + duels
+16317,2018/2019,Eibar,233,23,10.130434782608695,passes / tackles + interceptions + fouls + duels
+16317,2018/2019,Barcelona,102,14,7.285714285714286,passes / tackles + interceptions + fouls + duels
+68313,2004/2005,Barcelona,88,12,7.333333333333333,passes / tackles + interceptions + fouls + duels
+68313,2004/2005,Osasuna,118,7,16.857142857142858,passes / tackles + interceptions + fouls + duels
+68314,2004/2005,Barcelona,41,6,6.833333333333333,passes / tackles + interceptions + fouls + duels
+68314,2004/2005,Málaga,0,0,,passes / tackles + interceptions + fouls + duels
+68315,2004/2005,Barcelona,46,5,9.2,passes / tackles + interceptions + fouls + duels
+68315,2004/2005,Levante UD,0,0,,passes / tackles + interceptions + fouls + duels
+68316,2004/2005,Barcelona,79,14,5.642857142857143,passes / tackles + interceptions + fouls + duels
+68316,2004/2005,Albacete,275,40,6.875,passes / tackles + interceptions + fouls + duels
+68317,2005/2006,Barcelona,60,10,6.0,passes / tackles + interceptions + fouls + duels
+68317,2005/2006,Real Zaragoza,107,3,35.666666666666664,passes / tackles + interceptions + fouls + duels
+68318,2005/2006,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+68318,2005/2006,Osasuna,0,0,,passes / tackles + interceptions + fouls + duels
+68319,2005/2006,Real Madrid,0,0,,passes / tackles + interceptions + fouls + duels
+68319,2005/2006,Barcelona,212,10,21.2,passes / tackles + interceptions + fouls + duels
+68320,2005/2006,Villarreal,0,0,,passes / tackles + interceptions + fouls + duels
+68320,2005/2006,Barcelona,190,11,17.272727272727273,passes / tackles + interceptions + fouls + duels
+68321,2005/2006,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+68321,2005/2006,Sevilla,0,0,,passes / tackles + interceptions + fouls + duels
+68322,2005/2006,Cádiz,203,13,15.615384615384615,passes / tackles + interceptions + fouls + duels
+68322,2005/2006,Barcelona,103,7,14.714285714285714,passes / tackles + interceptions + fouls + duels
+68323,2005/2006,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+68323,2005/2006,Celta Vigo,0,0,,passes / tackles + interceptions + fouls + duels
+68324,2005/2006,Barcelona,105,23,4.565217391304348,passes / tackles + interceptions + fouls + duels
+68324,2005/2006,Deportivo Alavés,109,16,6.8125,passes / tackles + interceptions + fouls + duels
+68325,2005/2006,Mallorca,0,0,,passes / tackles + interceptions + fouls + duels
+68325,2005/2006,Barcelona,88,5,17.6,passes / tackles + interceptions + fouls + duels
+68326,2006/2007,Celta Vigo,154,4,38.5,passes / tackles + interceptions + fouls + duels
+68326,2006/2007,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+68327,2006/2007,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+68327,2006/2007,Osasuna,0,0,,passes / tackles + interceptions + fouls + duels
+68328,2006/2007,Barcelona,51,6,8.5,passes / tackles + interceptions + fouls + duels
+68328,2006/2007,Valencia,309,23,13.434782608695652,passes / tackles + interceptions + fouls + duels
+68329,2006/2007,Barcelona,73,17,4.294117647058823,passes / tackles + interceptions + fouls + duels
+68329,2006/2007,Sevilla,197,17,11.588235294117647,passes / tackles + interceptions + fouls + duels
+68330,2006/2007,Real Madrid,247,9,27.444444444444443,passes / tackles + interceptions + fouls + duels
+68330,2006/2007,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+68331,2006/2007,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+68331,2006/2007,Real Zaragoza,0,0,,passes / tackles + interceptions + fouls + duels
+68332,2006/2007,Valencia,0,0,,passes / tackles + interceptions + fouls + duels
+68332,2006/2007,Barcelona,46,5,9.2,passes / tackles + interceptions + fouls + duels
+68333,2006/2007,Barcelona,74,16,4.625,passes / tackles + interceptions + fouls + duels
+68333,2006/2007,Athletic Club,127,10,12.7,passes / tackles + interceptions + fouls + duels
+68334,2006/2007,Sevilla,259,8,32.375,passes / tackles + interceptions + fouls + duels
+68334,2006/2007,Barcelona,169,17,9.941176470588236,passes / tackles + interceptions + fouls + duels
+68335,2006/2007,Barcelona,83,9,9.222222222222221,passes / tackles + interceptions + fouls + duels
+68335,2006/2007,Real Madrid,0,0,,passes / tackles + interceptions + fouls + duels
+68336,2006/2007,Gimnàstic Tarragona,138,5,27.6,passes / tackles + interceptions + fouls + duels
+68336,2006/2007,Barcelona,71,4,17.75,passes / tackles + interceptions + fouls + duels
+68339,2005/2006,Getafe,0,0,,passes / tackles + interceptions + fouls + duels
+68339,2005/2006,Barcelona,97,12,8.083333333333334,passes / tackles + interceptions + fouls + duels
+68340,2006/2007,Racing Santander,77,8,9.625,passes / tackles + interceptions + fouls + duels
+68340,2006/2007,Barcelona,56,10,5.6,passes / tackles + interceptions + fouls + duels
+68341,2006/2007,Recreativo Huelva,136,9,15.11111111111111,passes / tackles + interceptions + fouls + duels
+68341,2006/2007,Barcelona,154,17,9.058823529411764,passes / tackles + interceptions + fouls + duels
+68342,2005/2006,Barcelona,92,7,13.142857142857142,passes / tackles + interceptions + fouls + duels
+68342,2005/2006,Athletic Club,0,0,,passes / tackles + interceptions + fouls + duels
+68347,2006/2007,Athletic Club,0,0,,passes / tackles + interceptions + fouls + duels
+68347,2006/2007,Barcelona,63,1,63.0,passes / tackles + interceptions + fouls + duels
+68348,2005/2006,Espanyol,144,8,18.0,passes / tackles + interceptions + fouls + duels
+68348,2005/2006,Barcelona,134,7,19.142857142857142,passes / tackles + interceptions + fouls + duels
+68350,2005/2006,Barcelona,52,3,17.333333333333332,passes / tackles + interceptions + fouls + duels
+68350,2005/2006,Atlético Madrid,0,0,,passes / tackles + interceptions + fouls + duels
+68351,2005/2006,Real Zaragoza,0,0,,passes / tackles + interceptions + fouls + duels
+68351,2005/2006,Barcelona,192,20,9.6,passes / tackles + interceptions + fouls + duels
+68352,2004/2005,Barcelona,76,8,9.5,passes / tackles + interceptions + fouls + duels
+68352,2004/2005,Getafe,199,10,19.9,passes / tackles + interceptions + fouls + duels
+68353,2004/2005,Espanyol,244,30,8.133333333333333,passes / tackles + interceptions + fouls + duels
+68353,2004/2005,Barcelona,106,5,21.2,passes / tackles + interceptions + fouls + duels
+68354,2005/2006,Barcelona,89,9,9.88888888888889,passes / tackles + interceptions + fouls + duels
+68354,2005/2006,Racing Santander,197,7,28.142857142857142,passes / tackles + interceptions + fouls + duels
+68356,2007/2008,Espanyol,216,11,19.636363636363637,passes / tackles + interceptions + fouls + duels
+68356,2007/2008,Barcelona,106,1,106.0,passes / tackles + interceptions + fouls + duels
+68358,2007/2008,Recreativo Huelva,212,21,10.095238095238095,passes / tackles + interceptions + fouls + duels
+68358,2007/2008,Barcelona,75,15,5.0,passes / tackles + interceptions + fouls + duels
+68359,2007/2008,Barcelona,36,5,7.2,passes / tackles + interceptions + fouls + duels
+68359,2007/2008,Espanyol,265,29,9.137931034482758,passes / tackles + interceptions + fouls + duels
+68360,2007/2008,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+68360,2007/2008,Levante UD,0,0,,passes / tackles + interceptions + fouls + duels
+68361,2007/2008,Real Madrid,191,6,31.833333333333332,passes / tackles + interceptions + fouls + duels
+68361,2007/2008,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+68363,2007/2008,Real Valladolid,106,8,13.25,passes / tackles + interceptions + fouls + duels
+68363,2007/2008,Barcelona,72,2,36.0,passes / tackles + interceptions + fouls + duels
+68364,2007/2008,Villarreal,260,8,32.5,passes / tackles + interceptions + fouls + duels
+68364,2007/2008,Barcelona,216,13,16.615384615384617,passes / tackles + interceptions + fouls + duels
+68365,2007/2008,Atlético Madrid,107,9,11.88888888888889,passes / tackles + interceptions + fouls + duels
+68365,2007/2008,Barcelona,135,14,9.642857142857142,passes / tackles + interceptions + fouls + duels
+68366,2007/2008,Barcelona,101,5,20.2,passes / tackles + interceptions + fouls + duels
+68366,2007/2008,Mallorca,102,6,17.0,passes / tackles + interceptions + fouls + duels
+69138,2008/2009,Sporting Gijón,158,13,12.153846153846153,passes / tackles + interceptions + fouls + duels
+69138,2008/2009,Barcelona,44,1,44.0,passes / tackles + interceptions + fouls + duels
+69139,2008/2009,Barcelona,54,12,4.5,passes / tackles + interceptions + fouls + duels
+69139,2008/2009,Espanyol,0,0,,passes / tackles + interceptions + fouls + duels
+69141,2007/2008,Barcelona,102,3,34.0,passes / tackles + interceptions + fouls + duels
+69141,2007/2008,Valencia,0,0,,passes / tackles + interceptions + fouls + duels
+69142,2008/2009,Barcelona,66,5,13.2,passes / tackles + interceptions + fouls + duels
+69142,2008/2009,Málaga,312,40,7.8,passes / tackles + interceptions + fouls + duels
+69144,2007/2008,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69144,2007/2008,Atlético Madrid,104,6,17.333333333333332,passes / tackles + interceptions + fouls + duels
+69145,2007/2008,Valencia,146,10,14.6,passes / tackles + interceptions + fouls + duels
+69145,2007/2008,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69146,2007/2008,Sevilla,0,0,,passes / tackles + interceptions + fouls + duels
+69146,2007/2008,Barcelona,173,15,11.533333333333333,passes / tackles + interceptions + fouls + duels
+69147,2008/2009,CD Numancia de Soria,0,0,,passes / tackles + interceptions + fouls + duels
+69147,2008/2009,Barcelona,96,6,16.0,passes / tackles + interceptions + fouls + duels
+69148,2007/2008,Barcelona,159,25,6.36,passes / tackles + interceptions + fouls + duels
+69148,2007/2008,Sevilla,0,0,,passes / tackles + interceptions + fouls + duels
+69149,2008/2009,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69149,2008/2009,Valencia,0,0,,passes / tackles + interceptions + fouls + duels
+69151,2007/2008,Levante UD,76,3,25.333333333333332,passes / tackles + interceptions + fouls + duels
+69151,2007/2008,Barcelona,160,34,4.705882352941177,passes / tackles + interceptions + fouls + duels
+69153,2004/2005,Albacete,185,8,23.125,passes / tackles + interceptions + fouls + duels
+69153,2004/2005,Barcelona,110,5,22.0,passes / tackles + interceptions + fouls + duels
+69154,2006/2007,Barcelona,61,7,8.714285714285714,passes / tackles + interceptions + fouls + duels
+69154,2006/2007,Racing Santander,108,7,15.428571428571429,passes / tackles + interceptions + fouls + duels
+69155,2006/2007,Villarreal,0,0,,passes / tackles + interceptions + fouls + duels
+69155,2006/2007,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69156,2006/2007,Barcelona,53,11,4.818181818181818,passes / tackles + interceptions + fouls + duels
+69156,2006/2007,Levante UD,249,14,17.785714285714285,passes / tackles + interceptions + fouls + duels
+69157,2006/2007,Barcelona,107,6,17.833333333333332,passes / tackles + interceptions + fouls + duels
+69157,2006/2007,Getafe,174,12,14.5,passes / tackles + interceptions + fouls + duels
+69158,2007/2008,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69158,2007/2008,Almería,153,23,6.6521739130434785,passes / tackles + interceptions + fouls + duels
+69159,2006/2007,Barcelona,116,9,12.88888888888889,passes / tackles + interceptions + fouls + duels
+69159,2006/2007,Mallorca,0,0,,passes / tackles + interceptions + fouls + duels
+69160,2006/2007,Real Sociedad,129,7,18.428571428571427,passes / tackles + interceptions + fouls + duels
+69160,2006/2007,Barcelona,94,1,94.0,passes / tackles + interceptions + fouls + duels
+69162,2006/2007,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69162,2006/2007,Real Betis,0,0,,passes / tackles + interceptions + fouls + duels
+69164,2005/2006,Barcelona,45,1,45.0,passes / tackles + interceptions + fouls + duels
+69164,2005/2006,Málaga,0,0,,passes / tackles + interceptions + fouls + duels
+69165,2006/2007,Barcelona,62,4,15.5,passes / tackles + interceptions + fouls + duels
+69165,2006/2007,Espanyol,145,24,6.041666666666667,passes / tackles + interceptions + fouls + duels
+69166,2007/2008,Barcelona,39,5,7.8,passes / tackles + interceptions + fouls + duels
+69166,2007/2008,Real Betis,147,23,6.391304347826087,passes / tackles + interceptions + fouls + duels
+69169,2007/2008,Barcelona,88,16,5.5,passes / tackles + interceptions + fouls + duels
+69169,2007/2008,Athletic Club,0,0,,passes / tackles + interceptions + fouls + duels
+69170,2007/2008,Barcelona,92,5,18.4,passes / tackles + interceptions + fouls + duels
+69170,2007/2008,RC Deportivo La Coruña,371,12,30.916666666666668,passes / tackles + interceptions + fouls + duels
+69171,2008/2009,Sevilla,0,0,,passes / tackles + interceptions + fouls + duels
+69171,2008/2009,Barcelona,56,7,8.0,passes / tackles + interceptions + fouls + duels
+69172,2005/2006,Barcelona,91,6,15.166666666666666,passes / tackles + interceptions + fouls + duels
+69172,2005/2006,Real Betis,244,6,40.666666666666664,passes / tackles + interceptions + fouls + duels
+69173,2007/2008,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69173,2007/2008,Racing Santander,125,7,17.857142857142858,passes / tackles + interceptions + fouls + duels
+69174,2006/2007,RC Deportivo La Coruña,201,14,14.357142857142858,passes / tackles + interceptions + fouls + duels
+69174,2006/2007,Barcelona,175,20,8.75,passes / tackles + interceptions + fouls + duels
+69175,2006/2007,Barcelona,69,3,23.0,passes / tackles + interceptions + fouls + duels
+69175,2006/2007,RC Deportivo La Coruña,272,7,38.857142857142854,passes / tackles + interceptions + fouls + duels
+69176,2006/2007,Atlético Madrid,0,0,,passes / tackles + interceptions + fouls + duels
+69176,2006/2007,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69177,2008/2009,Almería,0,0,,passes / tackles + interceptions + fouls + duels
+69177,2008/2009,Barcelona,118,9,13.11111111111111,passes / tackles + interceptions + fouls + duels
+69178,2007/2008,Getafe,216,14,15.428571428571429,passes / tackles + interceptions + fouls + duels
+69178,2007/2008,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69179,2006/2007,Real Zaragoza,106,9,11.777777777777779,passes / tackles + interceptions + fouls + duels
+69179,2006/2007,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69180,2007/2008,Racing Santander,365,14,26.071428571428573,passes / tackles + interceptions + fouls + duels
+69180,2007/2008,Barcelona,57,5,11.4,passes / tackles + interceptions + fouls + duels
+69181,2007/2008,Athletic Club,127,11,11.545454545454545,passes / tackles + interceptions + fouls + duels
+69181,2007/2008,Barcelona,105,14,7.5,passes / tackles + interceptions + fouls + duels
+69182,2007/2008,Real Zaragoza,0,0,,passes / tackles + interceptions + fouls + duels
+69182,2007/2008,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69183,2008/2009,Barcelona,166,6,27.666666666666668,passes / tackles + interceptions + fouls + duels
+69183,2008/2009,RC Deportivo La Coruña,152,3,50.666666666666664,passes / tackles + interceptions + fouls + duels
+69184,2007/2008,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69184,2007/2008,Recreativo Huelva,194,29,6.689655172413793,passes / tackles + interceptions + fouls + duels
+69185,2008/2009,Atlético Madrid,109,6,18.166666666666668,passes / tackles + interceptions + fouls + duels
+69185,2008/2009,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69186,2007/2008,Real Murcia CF,265,12,22.083333333333332,passes / tackles + interceptions + fouls + duels
+69186,2007/2008,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69187,2007/2008,Barcelona,50,6,8.333333333333334,passes / tackles + interceptions + fouls + duels
+69187,2007/2008,Osasuna,286,9,31.77777777777778,passes / tackles + interceptions + fouls + duels
+69189,2008/2009,Barcelona,102,10,10.2,passes / tackles + interceptions + fouls + duels
+69189,2008/2009,CD Numancia de Soria,230,2,115.0,passes / tackles + interceptions + fouls + duels
+69195,2008/2009,Real Betis,243,4,60.75,passes / tackles + interceptions + fouls + duels
+69195,2008/2009,Barcelona,86,6,14.333333333333334,passes / tackles + interceptions + fouls + duels
+69207,2008/2009,Barcelona,81,4,20.25,passes / tackles + interceptions + fouls + duels
+69207,2008/2009,Real Betis,0,0,,passes / tackles + interceptions + fouls + duels
+69209,2008/2009,Racing Santander,171,17,10.058823529411764,passes / tackles + interceptions + fouls + duels
+69209,2008/2009,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69210,2009/2010,Real Valladolid,0,0,,passes / tackles + interceptions + fouls + duels
+69210,2009/2010,Barcelona,92,10,9.2,passes / tackles + interceptions + fouls + duels
+69211,2008/2009,Espanyol,91,17,5.352941176470588,passes / tackles + interceptions + fouls + duels
+69211,2008/2009,Barcelona,76,7,10.857142857142858,passes / tackles + interceptions + fouls + duels
+69212,2008/2009,Barcelona,75,5,15.0,passes / tackles + interceptions + fouls + duels
+69212,2008/2009,Atlético Madrid,146,8,18.25,passes / tackles + interceptions + fouls + duels
+69213,2009/2010,Espanyol,135,7,19.285714285714285,passes / tackles + interceptions + fouls + duels
+69213,2009/2010,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69214,2009/2010,Barcelona,67,2,33.5,passes / tackles + interceptions + fouls + duels
+69214,2009/2010,Xerez,157,4,39.25,passes / tackles + interceptions + fouls + duels
+69215,2008/2009,Barcelona,78,11,7.090909090909091,passes / tackles + interceptions + fouls + duels
+69215,2008/2009,Racing Santander,157,26,6.038461538461538,passes / tackles + interceptions + fouls + duels
+69216,2008/2009,Barcelona,51,4,12.75,passes / tackles + interceptions + fouls + duels
+69216,2008/2009,Athletic Club,291,31,9.387096774193548,passes / tackles + interceptions + fouls + duels
+69217,2008/2009,Barcelona,85,7,12.142857142857142,passes / tackles + interceptions + fouls + duels
+69217,2008/2009,Villarreal,0,0,,passes / tackles + interceptions + fouls + duels
+69218,2009/2010,RC Deportivo La Coruña,0,0,,passes / tackles + interceptions + fouls + duels
+69218,2009/2010,Barcelona,125,9,13.88888888888889,passes / tackles + interceptions + fouls + duels
+69219,2009/2010,Tenerife,226,18,12.555555555555555,passes / tackles + interceptions + fouls + duels
+69219,2009/2010,Barcelona,72,11,6.545454545454546,passes / tackles + interceptions + fouls + duels
+69220,2009/2010,Sporting Gijón,168,11,15.272727272727273,passes / tackles + interceptions + fouls + duels
+69220,2009/2010,Barcelona,70,3,23.333333333333332,passes / tackles + interceptions + fouls + duels
+69221,2009/2010,Barcelona,109,9,12.11111111111111,passes / tackles + interceptions + fouls + duels
+69221,2009/2010,RC Deportivo La Coruña,0,0,,passes / tackles + interceptions + fouls + duels
+69222,2008/2009,Barcelona,121,7,17.285714285714285,passes / tackles + interceptions + fouls + duels
+69222,2008/2009,Recreativo Huelva,227,35,6.485714285714286,passes / tackles + interceptions + fouls + duels
+69223,2008/2009,Getafe,180,19,9.473684210526315,passes / tackles + interceptions + fouls + duels
+69223,2008/2009,Barcelona,66,6,11.0,passes / tackles + interceptions + fouls + duels
+69224,2009/2010,Barcelona,164,13,12.615384615384615,passes / tackles + interceptions + fouls + duels
+69224,2009/2010,Valencia,0,0,,passes / tackles + interceptions + fouls + duels
+69225,2008/2009,Barcelona,116,14,8.285714285714286,passes / tackles + interceptions + fouls + duels
+69225,2008/2009,Real Madrid,0,0,,passes / tackles + interceptions + fouls + duels
+69226,2009/2010,Almería,0,0,,passes / tackles + interceptions + fouls + duels
+69226,2009/2010,Barcelona,97,11,8.818181818181818,passes / tackles + interceptions + fouls + duels
+69227,2009/2010,Real Zaragoza,0,0,,passes / tackles + interceptions + fouls + duels
+69227,2009/2010,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69228,2008/2009,Villarreal,0,0,,passes / tackles + interceptions + fouls + duels
+69228,2008/2009,Barcelona,123,5,24.6,passes / tackles + interceptions + fouls + duels
+69229,2009/2010,Getafe,0,0,,passes / tackles + interceptions + fouls + duels
+69229,2009/2010,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69230,2008/2009,Osasuna,298,26,11.461538461538462,passes / tackles + interceptions + fouls + duels
+69230,2008/2009,Barcelona,51,6,8.5,passes / tackles + interceptions + fouls + duels
+69231,2008/2009,Barcelona,103,8,12.875,passes / tackles + interceptions + fouls + duels
+69231,2008/2009,Sporting Gijón,183,3,61.0,passes / tackles + interceptions + fouls + duels
+69232,2008/2009,Barcelona,142,12,11.833333333333334,passes / tackles + interceptions + fouls + duels
+69232,2008/2009,Almería,304,14,21.714285714285715,passes / tackles + interceptions + fouls + duels
+69233,2009/2010,Barcelona,78,9,8.666666666666666,passes / tackles + interceptions + fouls + duels
+69233,2009/2010,Racing Santander,0,0,,passes / tackles + interceptions + fouls + duels
+69234,2010/2011,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69234,2010/2011,Espanyol,364,34,10.705882352941176,passes / tackles + interceptions + fouls + duels
+69235,2008/2009,Málaga,184,13,14.153846153846153,passes / tackles + interceptions + fouls + duels
+69235,2008/2009,Barcelona,132,7,18.857142857142858,passes / tackles + interceptions + fouls + duels
+69236,2010/2011,Barcelona,110,6,18.333333333333332,passes / tackles + interceptions + fouls + duels
+69236,2010/2011,Mallorca,208,6,34.666666666666664,passes / tackles + interceptions + fouls + duels
+69237,2009/2010,Atlético Madrid,108,8,13.5,passes / tackles + interceptions + fouls + duels
+69237,2009/2010,Barcelona,55,18,3.0555555555555554,passes / tackles + interceptions + fouls + duels
+69238,2009/2010,Barcelona,123,5,24.6,passes / tackles + interceptions + fouls + duels
+69238,2009/2010,Málaga,229,7,32.714285714285715,passes / tackles + interceptions + fouls + duels
+69239,2009/2010,Sevilla,127,19,6.684210526315789,passes / tackles + interceptions + fouls + duels
+69239,2009/2010,Barcelona,122,10,12.2,passes / tackles + interceptions + fouls + duels
+69240,2009/2010,Barcelona,150,2,75.0,passes / tackles + interceptions + fouls + duels
+69240,2009/2010,Getafe,0,0,,passes / tackles + interceptions + fouls + duels
+69241,2009/2010,Barcelona,81,3,27.0,passes / tackles + interceptions + fouls + duels
+69241,2009/2010,Tenerife,0,0,,passes / tackles + interceptions + fouls + duels
+69242,2009/2010,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69242,2009/2010,Real Valladolid,0,0,,passes / tackles + interceptions + fouls + duels
+69243,2009/2010,Barcelona,126,7,18.0,passes / tackles + interceptions + fouls + duels
+69243,2009/2010,Sevilla,204,3,68.0,passes / tackles + interceptions + fouls + duels
+69244,2009/2010,Villarreal,0,0,,passes / tackles + interceptions + fouls + duels
+69244,2009/2010,Barcelona,95,4,23.75,passes / tackles + interceptions + fouls + duels
+69245,2010/2011,Real Madrid,378,18,21.0,passes / tackles + interceptions + fouls + duels
+69245,2010/2011,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69246,2010/2011,Real Sociedad,363,17,21.352941176470587,passes / tackles + interceptions + fouls + duels
+69246,2010/2011,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69247,2009/2010,Barcelona,62,1,62.0,passes / tackles + interceptions + fouls + duels
+69247,2009/2010,Athletic Club,0,0,,passes / tackles + interceptions + fouls + duels
+69248,2010/2011,Sporting Gijón,116,24,4.833333333333333,passes / tackles + interceptions + fouls + duels
+69248,2010/2011,Barcelona,75,6,12.5,passes / tackles + interceptions + fouls + duels
+69249,2008/2009,Real Madrid,0,0,,passes / tackles + interceptions + fouls + duels
+69249,2008/2009,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69250,2009/2010,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69250,2009/2010,Mallorca,147,5,29.4,passes / tackles + interceptions + fouls + duels
+69251,2008/2009,Valencia,193,6,32.166666666666664,passes / tackles + interceptions + fouls + duels
+69251,2008/2009,Barcelona,134,9,14.88888888888889,passes / tackles + interceptions + fouls + duels
+69252,2009/2010,Valencia,152,5,30.4,passes / tackles + interceptions + fouls + duels
+69252,2009/2010,Barcelona,89,3,29.666666666666668,passes / tackles + interceptions + fouls + duels
+69253,2009/2010,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69253,2009/2010,Real Zaragoza,218,14,15.571428571428571,passes / tackles + interceptions + fouls + duels
+69254,2009/2010,Racing Santander,356,24,14.833333333333334,passes / tackles + interceptions + fouls + duels
+69254,2009/2010,Barcelona,49,6,8.166666666666666,passes / tackles + interceptions + fouls + duels
+69255,2009/2010,Málaga,131,5,26.2,passes / tackles + interceptions + fouls + duels
+69255,2009/2010,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69256,2009/2010,Barcelona,115,13,8.846153846153847,passes / tackles + interceptions + fouls + duels
+69256,2009/2010,Almería,0,0,,passes / tackles + interceptions + fouls + duels
+69257,2009/2010,Barcelona,59,4,14.75,passes / tackles + interceptions + fouls + duels
+69257,2009/2010,Osasuna,127,9,14.11111111111111,passes / tackles + interceptions + fouls + duels
+69259,2009/2010,Real Madrid,109,11,9.909090909090908,passes / tackles + interceptions + fouls + duels
+69259,2009/2010,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69260,2010/2011,Barcelona,101,3,33.666666666666664,passes / tackles + interceptions + fouls + duels
+69260,2010/2011,Valencia,0,0,,passes / tackles + interceptions + fouls + duels
+69262,2009/2010,Barcelona,82,7,11.714285714285714,passes / tackles + interceptions + fouls + duels
+69262,2009/2010,Real Madrid,0,0,,passes / tackles + interceptions + fouls + duels
+69263,2010/2011,Real Zaragoza,176,9,19.555555555555557,passes / tackles + interceptions + fouls + duels
+69263,2010/2011,Barcelona,62,3,20.666666666666668,passes / tackles + interceptions + fouls + duels
+69264,2011/2012,Real Sociedad,259,7,37.0,passes / tackles + interceptions + fouls + duels
+69264,2011/2012,Barcelona,54,3,18.0,passes / tackles + interceptions + fouls + duels
+69265,2011/2012,Sporting Gijón,195,15,13.0,passes / tackles + interceptions + fouls + duels
+69265,2011/2012,Barcelona,40,4,10.0,passes / tackles + interceptions + fouls + duels
+69267,2009/2010,Xerez,129,8,16.125,passes / tackles + interceptions + fouls + duels
+69267,2009/2010,Barcelona,51,10,5.1,passes / tackles + interceptions + fouls + duels
+69268,2011/2012,Barcelona,42,9,4.666666666666667,passes / tackles + interceptions + fouls + duels
+69268,2011/2012,Villarreal,335,33,10.151515151515152,passes / tackles + interceptions + fouls + duels
+69269,2010/2011,Atlético Madrid,146,16,9.125,passes / tackles + interceptions + fouls + duels
+69269,2010/2011,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69270,2010/2011,Getafe,321,19,16.894736842105264,passes / tackles + interceptions + fouls + duels
+69270,2010/2011,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69271,2010/2011,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69271,2010/2011,Osasuna,314,27,11.62962962962963,passes / tackles + interceptions + fouls + duels
+69272,2010/2011,Levante UD,195,2,97.5,passes / tackles + interceptions + fouls + duels
+69272,2010/2011,Barcelona,100,3,33.333333333333336,passes / tackles + interceptions + fouls + duels
+69273,2008/2009,Real Valladolid,172,11,15.636363636363637,passes / tackles + interceptions + fouls + duels
+69273,2008/2009,Barcelona,90,5,18.0,passes / tackles + interceptions + fouls + duels
+69274,2010/2011,Valencia,129,8,16.125,passes / tackles + interceptions + fouls + duels
+69274,2010/2011,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69275,2010/2011,Espanyol,154,11,14.0,passes / tackles + interceptions + fouls + duels
+69275,2010/2011,Barcelona,90,4,22.5,passes / tackles + interceptions + fouls + duels
+69276,2010/2011,Barcelona,140,8,17.5,passes / tackles + interceptions + fouls + duels
+69276,2010/2011,Atlético Madrid,150,11,13.636363636363637,passes / tackles + interceptions + fouls + duels
+69277,2009/2010,Osasuna,285,13,21.923076923076923,passes / tackles + interceptions + fouls + duels
+69277,2009/2010,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69278,2010/2011,Barcelona,59,6,9.833333333333334,passes / tackles + interceptions + fouls + duels
+69278,2010/2011,Málaga,179,13,13.76923076923077,passes / tackles + interceptions + fouls + duels
+69279,2008/2009,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69279,2008/2009,Real Valladolid,233,12,19.416666666666668,passes / tackles + interceptions + fouls + duels
+69280,2010/2011,RC Deportivo La Coruña,538,6,89.66666666666667,passes / tackles + interceptions + fouls + duels
+69280,2010/2011,Barcelona,156,8,19.5,passes / tackles + interceptions + fouls + duels
+69282,2010/2011,Barcelona,86,7,12.285714285714286,passes / tackles + interceptions + fouls + duels
+69282,2010/2011,Athletic Club,140,21,6.666666666666667,passes / tackles + interceptions + fouls + duels
+69283,2010/2011,Mallorca,205,6,34.166666666666664,passes / tackles + interceptions + fouls + duels
+69283,2010/2011,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69285,2008/2009,Recreativo Huelva,281,31,9.064516129032258,passes / tackles + interceptions + fouls + duels
+69285,2008/2009,Barcelona,112,8,14.0,passes / tackles + interceptions + fouls + duels
+69286,2010/2011,Racing Santander,144,10,14.4,passes / tackles + interceptions + fouls + duels
+69286,2010/2011,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69287,2010/2011,Barcelona,85,7,12.142857142857142,passes / tackles + interceptions + fouls + duels
+69287,2010/2011,Hércules,0,0,,passes / tackles + interceptions + fouls + duels
+69288,2009/2010,Athletic Club,314,13,24.153846153846153,passes / tackles + interceptions + fouls + duels
+69288,2009/2010,Barcelona,147,8,18.375,passes / tackles + interceptions + fouls + duels
+69289,2010/2011,Barcelona,104,12,8.666666666666666,passes / tackles + interceptions + fouls + duels
+69289,2010/2011,Sevilla,0,0,,passes / tackles + interceptions + fouls + duels
+69291,2010/2011,Sevilla,171,19,9.0,passes / tackles + interceptions + fouls + duels
+69291,2010/2011,Barcelona,91,7,13.0,passes / tackles + interceptions + fouls + duels
+69292,2009/2010,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69292,2009/2010,Atlético Madrid,106,6,17.666666666666668,passes / tackles + interceptions + fouls + duels
+69293,2011/2012,Barcelona,44,4,11.0,passes / tackles + interceptions + fouls + duels
+69293,2011/2012,Racing Santander,256,4,64.0,passes / tackles + interceptions + fouls + duels
+69295,2010/2011,Barcelona,68,10,6.8,passes / tackles + interceptions + fouls + duels
+69295,2010/2011,Racing Santander,330,35,9.428571428571429,passes / tackles + interceptions + fouls + duels
+69296,2010/2011,Hércules,0,0,,passes / tackles + interceptions + fouls + duels
+69296,2010/2011,Barcelona,134,10,13.4,passes / tackles + interceptions + fouls + duels
+69297,2011/2012,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69297,2011/2012,Atlético Madrid,405,32,12.65625,passes / tackles + interceptions + fouls + duels
+69298,2009/2010,Mallorca,0,0,,passes / tackles + interceptions + fouls + duels
+69298,2009/2010,Barcelona,54,8,6.75,passes / tackles + interceptions + fouls + duels
+69299,2010/2011,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69299,2010/2011,Real Madrid,0,0,,passes / tackles + interceptions + fouls + duels
+69300,2010/2011,Barcelona,61,8,7.625,passes / tackles + interceptions + fouls + duels
+69300,2010/2011,Real Zaragoza,134,32,4.1875,passes / tackles + interceptions + fouls + duels
+69302,2010/2011,Barcelona,131,9,14.555555555555555,passes / tackles + interceptions + fouls + duels
+69302,2010/2011,Real Sociedad,0,0,,passes / tackles + interceptions + fouls + duels
+69303,2010/2011,Barcelona,83,8,10.375,passes / tackles + interceptions + fouls + duels
+69303,2010/2011,Getafe,136,18,7.555555555555555,passes / tackles + interceptions + fouls + duels
+69304,2010/2011,Villarreal,0,0,,passes / tackles + interceptions + fouls + duels
+69304,2010/2011,Barcelona,73,7,10.428571428571429,passes / tackles + interceptions + fouls + duels
+69305,2010/2011,Barcelona,107,11,9.727272727272727,passes / tackles + interceptions + fouls + duels
+69305,2010/2011,Almería,0,0,,passes / tackles + interceptions + fouls + duels
+69306,2010/2011,Almería,0,0,,passes / tackles + interceptions + fouls + duels
+69306,2010/2011,Barcelona,43,4,10.75,passes / tackles + interceptions + fouls + duels
+69307,2010/2011,Osasuna,203,8,25.375,passes / tackles + interceptions + fouls + duels
+69307,2010/2011,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69308,2010/2011,Barcelona,56,14,4.0,passes / tackles + interceptions + fouls + duels
+69308,2010/2011,Villarreal,280,47,5.957446808510638,passes / tackles + interceptions + fouls + duels
+69312,2011/2012,Espanyol,0,0,,passes / tackles + interceptions + fouls + duels
+69312,2011/2012,Barcelona,166,16,10.375,passes / tackles + interceptions + fouls + duels
+69314,2011/2012,Barcelona,92,14,6.571428571428571,passes / tackles + interceptions + fouls + duels
+69314,2011/2012,Mallorca,251,38,6.605263157894737,passes / tackles + interceptions + fouls + duels
+69315,2011/2012,Getafe,65,18,3.611111111111111,passes / tackles + interceptions + fouls + duels
+69315,2011/2012,Barcelona,91,7,13.0,passes / tackles + interceptions + fouls + duels
+69316,2011/2012,Barcelona,142,6,23.666666666666668,passes / tackles + interceptions + fouls + duels
+69316,2011/2012,Real Sociedad,350,31,11.290322580645162,passes / tackles + interceptions + fouls + duels
+69318,2011/2012,Granada,128,19,6.7368421052631575,passes / tackles + interceptions + fouls + duels
+69318,2011/2012,Barcelona,101,5,20.2,passes / tackles + interceptions + fouls + duels
+69319,2011/2012,Real Betis,143,9,15.88888888888889,passes / tackles + interceptions + fouls + duels
+69319,2011/2012,Barcelona,71,5,14.2,passes / tackles + interceptions + fouls + duels
+69320,2011/2012,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69320,2011/2012,Espanyol,164,21,7.809523809523809,passes / tackles + interceptions + fouls + duels
+69322,2011/2012,Racing Santander,116,14,8.285714285714286,passes / tackles + interceptions + fouls + duels
+69322,2011/2012,Barcelona,109,12,9.083333333333334,passes / tackles + interceptions + fouls + duels
+69323,2011/2012,Barcelona,42,7,6.0,passes / tackles + interceptions + fouls + duels
+69323,2011/2012,Athletic Club,235,38,6.184210526315789,passes / tackles + interceptions + fouls + duels
+69324,2011/2012,Barcelona,78,8,9.75,passes / tackles + interceptions + fouls + duels
+69324,2011/2012,Real Madrid,398,16,24.875,passes / tackles + interceptions + fouls + duels
+69325,2011/2012,Mallorca,169,10,16.9,passes / tackles + interceptions + fouls + duels
+69325,2011/2012,Barcelona,181,5,36.2,passes / tackles + interceptions + fouls + duels
+69326,2011/2012,Sevilla,174,10,17.4,passes / tackles + interceptions + fouls + duels
+69326,2011/2012,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69327,2011/2012,Barcelona,64,4,16.0,passes / tackles + interceptions + fouls + duels
+69327,2011/2012,Real Betis,259,6,43.166666666666664,passes / tackles + interceptions + fouls + duels
+69328,2011/2012,Barcelona,141,14,10.071428571428571,passes / tackles + interceptions + fouls + duels
+69328,2011/2012,Valencia,97,18,5.388888888888889,passes / tackles + interceptions + fouls + duels
+69329,2011/2012,Barcelona,91,11,8.272727272727273,passes / tackles + interceptions + fouls + duels
+69329,2011/2012,Sevilla,236,35,6.742857142857143,passes / tackles + interceptions + fouls + duels
+69330,2011/2012,Athletic Club,149,9,16.555555555555557,passes / tackles + interceptions + fouls + duels
+69330,2011/2012,Barcelona,75,3,25.0,passes / tackles + interceptions + fouls + duels
+69331,2011/2012,Barcelona,125,8,15.625,passes / tackles + interceptions + fouls + duels
+69331,2011/2012,Real Zaragoza,0,0,,passes / tackles + interceptions + fouls + duels
+69332,2011/2012,Barcelona,79,7,11.285714285714286,passes / tackles + interceptions + fouls + duels
+69332,2011/2012,Rayo Vallecano,0,0,,passes / tackles + interceptions + fouls + duels
+69333,2011/2012,Barcelona,135,10,13.5,passes / tackles + interceptions + fouls + duels
+69333,2011/2012,Levante UD,253,4,63.25,passes / tackles + interceptions + fouls + duels
+69334,2011/2012,Real Madrid,174,9,19.333333333333332,passes / tackles + interceptions + fouls + duels
+69334,2011/2012,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69335,2011/2012,Málaga,216,7,30.857142857142858,passes / tackles + interceptions + fouls + duels
+69335,2011/2012,Barcelona,73,3,24.333333333333332,passes / tackles + interceptions + fouls + duels
+69336,2011/2012,Osasuna,0,0,,passes / tackles + interceptions + fouls + duels
+69336,2011/2012,Barcelona,34,1,34.0,passes / tackles + interceptions + fouls + duels
+69337,2011/2012,Atlético Madrid,407,15,27.133333333333333,passes / tackles + interceptions + fouls + duels
+69337,2011/2012,Barcelona,58,2,29.0,passes / tackles + interceptions + fouls + duels
+69338,2011/2012,Villarreal,194,9,21.555555555555557,passes / tackles + interceptions + fouls + duels
+69338,2011/2012,Barcelona,60,4,15.0,passes / tackles + interceptions + fouls + duels
+69340,2011/2012,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+69340,2011/2012,Málaga,0,0,,passes / tackles + interceptions + fouls + duels
+69343,2011/2012,Barcelona,88,8,11.0,passes / tackles + interceptions + fouls + duels
+69343,2011/2012,Getafe,108,15,7.2,passes / tackles + interceptions + fouls + duels
+70219,2011/2012,Real Zaragoza,366,8,45.75,passes / tackles + interceptions + fouls + duels
+70219,2011/2012,Barcelona,70,2,35.0,passes / tackles + interceptions + fouls + duels
+70220,2011/2012,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+70220,2011/2012,Osasuna,451,22,20.5,passes / tackles + interceptions + fouls + duels
+70221,2011/2012,Levante UD,254,4,63.5,passes / tackles + interceptions + fouls + duels
+70221,2011/2012,Barcelona,120,9,13.333333333333334,passes / tackles + interceptions + fouls + duels
+70223,2011/2012,Valencia,173,13,13.307692307692308,passes / tackles + interceptions + fouls + duels
+70223,2011/2012,Barcelona,75,1,75.0,passes / tackles + interceptions + fouls + duels
+70224,2011/2012,Rayo Vallecano,0,0,,passes / tackles + interceptions + fouls + duels
+70224,2011/2012,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+70225,2011/2012,Barcelona,76,3,25.333333333333332,passes / tackles + interceptions + fouls + duels
+70225,2011/2012,Granada,335,28,11.964285714285714,passes / tackles + interceptions + fouls + duels
+70256,2012/2013,Celta Vigo,349,18,19.38888888888889,passes / tackles + interceptions + fouls + duels
+70256,2012/2013,Barcelona,80,4,20.0,passes / tackles + interceptions + fouls + duels
+70259,2012/2013,Barcelona,119,10,11.9,passes / tackles + interceptions + fouls + duels
+70259,2012/2013,Real Sociedad,346,23,15.043478260869565,passes / tackles + interceptions + fouls + duels
+70260,2012/2013,Barcelona,28,1,28.0,passes / tackles + interceptions + fouls + duels
+70260,2012/2013,Osasuna,201,19,10.578947368421053,passes / tackles + interceptions + fouls + duels
+70262,2012/2013,Osasuna,304,15,20.266666666666666,passes / tackles + interceptions + fouls + duels
+70262,2012/2013,Barcelona,62,3,20.666666666666668,passes / tackles + interceptions + fouls + duels
+70263,2012/2013,Barcelona,77,8,9.625,passes / tackles + interceptions + fouls + duels
+70263,2012/2013,Athletic Club,134,16,8.375,passes / tackles + interceptions + fouls + duels
+70264,2014/2015,Getafe,127,30,4.233333333333333,passes / tackles + interceptions + fouls + duels
+70264,2014/2015,Barcelona,94,8,11.75,passes / tackles + interceptions + fouls + duels
+70270,2012/2013,Barcelona,103,11,9.363636363636363,passes / tackles + interceptions + fouls + duels
+70270,2012/2013,Granada,85,17,5.0,passes / tackles + interceptions + fouls + duels
+70271,2012/2013,Barcelona,136,14,9.714285714285714,passes / tackles + interceptions + fouls + duels
+70271,2012/2013,Sevilla,134,21,6.380952380952381,passes / tackles + interceptions + fouls + duels
+70272,2012/2013,Real Madrid,360,19,18.94736842105263,passes / tackles + interceptions + fouls + duels
+70272,2012/2013,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+70273,2014/2015,Barcelona,74,12,6.166666666666667,passes / tackles + interceptions + fouls + duels
+70273,2014/2015,Athletic Club,0,0,,passes / tackles + interceptions + fouls + duels
+70275,2012/2013,Sevilla,0,0,,passes / tackles + interceptions + fouls + duels
+70275,2012/2013,Barcelona,126,7,18.0,passes / tackles + interceptions + fouls + duels
+70276,2012/2013,Rayo Vallecano,0,0,,passes / tackles + interceptions + fouls + duels
+70276,2012/2013,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+70277,2013/2014,Barcelona,65,5,13.0,passes / tackles + interceptions + fouls + duels
+70277,2013/2014,Levante UD,253,46,5.5,passes / tackles + interceptions + fouls + duels
+70280,2012/2013,Levante UD,0,0,,passes / tackles + interceptions + fouls + duels
+70280,2012/2013,Barcelona,37,2,18.5,passes / tackles + interceptions + fouls + duels
+70281,2012/2013,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+70281,2012/2013,Real Betis,206,7,29.428571428571427,passes / tackles + interceptions + fouls + duels
+70282,2012/2013,Valencia,191,7,27.285714285714285,passes / tackles + interceptions + fouls + duels
+70282,2012/2013,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+70283,2013/2014,Barcelona,129,7,18.428571428571427,passes / tackles + interceptions + fouls + duels
+70283,2013/2014,Espanyol,194,5,38.8,passes / tackles + interceptions + fouls + duels
+70284,2012/2013,Atlético Madrid,332,12,27.666666666666668,passes / tackles + interceptions + fouls + duels
+70284,2012/2013,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+70286,2012/2013,Barcelona,151,12,12.583333333333334,passes / tackles + interceptions + fouls + duels
+70286,2012/2013,Valencia,156,8,19.5,passes / tackles + interceptions + fouls + duels
+70287,2012/2013,Real Sociedad,383,13,29.46153846153846,passes / tackles + interceptions + fouls + duels
+70287,2012/2013,Barcelona,92,3,30.666666666666668,passes / tackles + interceptions + fouls + duels
+70288,2013/2014,Levante UD,238,5,47.6,passes / tackles + interceptions + fouls + duels
+70288,2013/2014,Barcelona,114,5,22.8,passes / tackles + interceptions + fouls + duels
+70289,2013/2014,Villarreal,93,16,5.8125,passes / tackles + interceptions + fouls + duels
+70289,2013/2014,Barcelona,101,11,9.181818181818182,passes / tackles + interceptions + fouls + duels
+70291,2013/2014,Barcelona,104,14,7.428571428571429,passes / tackles + interceptions + fouls + duels
+70291,2013/2014,Málaga,122,16,7.625,passes / tackles + interceptions + fouls + duels
+70292,2012/2013,Getafe,0,0,,passes / tackles + interceptions + fouls + duels
+70292,2012/2013,Barcelona,143,9,15.88888888888889,passes / tackles + interceptions + fouls + duels
+70293,2013/2014,Barcelona,131,7,18.714285714285715,passes / tackles + interceptions + fouls + duels
+70293,2013/2014,Real Madrid,0,0,,passes / tackles + interceptions + fouls + duels
+70294,2012/2013,Granada,462,11,42.0,passes / tackles + interceptions + fouls + duels
+70294,2012/2013,Barcelona,155,3,51.666666666666664,passes / tackles + interceptions + fouls + duels
+70295,2012/2013,Real Betis,133,11,12.090909090909092,passes / tackles + interceptions + fouls + duels
+70295,2012/2013,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+70296,2012/2013,Barcelona,121,11,11.0,passes / tackles + interceptions + fouls + duels
+70296,2012/2013,Atlético Madrid,187,18,10.38888888888889,passes / tackles + interceptions + fouls + duels
+70297,2012/2013,Barcelona,56,4,14.0,passes / tackles + interceptions + fouls + duels
+70297,2012/2013,Getafe,171,26,6.576923076923077,passes / tackles + interceptions + fouls + duels
+70298,2013/2014,Valencia,195,8,24.375,passes / tackles + interceptions + fouls + duels
+70298,2013/2014,Barcelona,200,10,20.0,passes / tackles + interceptions + fouls + duels
+70300,2012/2013,Barcelona,64,5,12.8,passes / tackles + interceptions + fouls + duels
+70300,2012/2013,Real Madrid,216,11,19.636363636363637,passes / tackles + interceptions + fouls + duels
+70301,2013/2014,Barcelona,145,6,24.166666666666668,passes / tackles + interceptions + fouls + duels
+70301,2013/2014,Sevilla,116,13,8.923076923076923,passes / tackles + interceptions + fouls + duels
+70302,2013/2014,Rayo Vallecano,97,13,7.461538461538462,passes / tackles + interceptions + fouls + duels
+70302,2013/2014,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+70303,2014/2015,Barcelona,165,5,33.0,passes / tackles + interceptions + fouls + duels
+70303,2014/2015,Atlético Madrid,331,11,30.09090909090909,passes / tackles + interceptions + fouls + duels
+70304,2012/2013,RC Deportivo La Coruña,0,0,,passes / tackles + interceptions + fouls + duels
+70304,2012/2013,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+70305,2012/2013,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+70305,2012/2013,RC Deportivo La Coruña,229,5,45.8,passes / tackles + interceptions + fouls + duels
+70306,2013/2014,Espanyol,381,25,15.24,passes / tackles + interceptions + fouls + duels
+70306,2013/2014,Barcelona,73,2,36.5,passes / tackles + interceptions + fouls + duels
+70307,2012/2013,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+70307,2012/2013,Rayo Vallecano,0,0,,passes / tackles + interceptions + fouls + duels
+70308,2012/2013,Barcelona,151,5,30.2,passes / tackles + interceptions + fouls + duels
+70308,2012/2013,Celta Vigo,0,0,,passes / tackles + interceptions + fouls + duels
+70309,2012/2013,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+70309,2012/2013,Real Zaragoza,0,0,,passes / tackles + interceptions + fouls + duels
+265830,2013/2014,Atlético Madrid,457,19,24.05263157894737,passes / tackles + interceptions + fouls + duels
+265830,2013/2014,Barcelona,168,6,28.0,passes / tackles + interceptions + fouls + duels
+265835,2014/2015,Barcelona,124,9,13.777777777777779,passes / tackles + interceptions + fouls + duels
+265835,2014/2015,Sevilla,135,16,8.4375,passes / tackles + interceptions + fouls + duels
+265837,2013/2014,Real Sociedad,200,7,28.571428571428573,passes / tackles + interceptions + fouls + duels
+265837,2013/2014,Barcelona,59,3,19.666666666666668,passes / tackles + interceptions + fouls + duels
+265839,2015/2016,Barcelona,138,10,13.8,passes / tackles + interceptions + fouls + duels
+265839,2015/2016,Sevilla,320,25,12.8,passes / tackles + interceptions + fouls + duels
+265857,2013/2014,Real Madrid,0,0,,passes / tackles + interceptions + fouls + duels
+265857,2013/2014,Barcelona,68,2,34.0,passes / tackles + interceptions + fouls + duels
+265866,2014/2015,Córdoba CF,334,31,10.774193548387096,passes / tackles + interceptions + fouls + duels
+265866,2014/2015,Barcelona,121,4,30.25,passes / tackles + interceptions + fouls + duels
+265894,2015/2016,Málaga,143,6,23.833333333333332,passes / tackles + interceptions + fouls + duels
+265894,2015/2016,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+265896,2014/2015,Barcelona,76,9,8.444444444444445,passes / tackles + interceptions + fouls + duels
+265896,2014/2015,Eibar,85,22,3.8636363636363638,passes / tackles + interceptions + fouls + duels
+265918,2013/2014,Barcelona,169,13,13.0,passes / tackles + interceptions + fouls + duels
+265918,2013/2014,Rayo Vallecano,264,23,11.478260869565217,passes / tackles + interceptions + fouls + duels
+265944,2015/2016,Barcelona,119,8,14.875,passes / tackles + interceptions + fouls + duels
+265944,2015/2016,Sporting Gijón,227,7,32.42857142857143,passes / tackles + interceptions + fouls + duels
+265952,2016/2017,Barcelona,109,6,18.166666666666668,passes / tackles + interceptions + fouls + duels
+265952,2016/2017,Sporting Gijón,0,0,,passes / tackles + interceptions + fouls + duels
+265958,2015/2016,Barcelona,106,10,10.6,passes / tackles + interceptions + fouls + duels
+265958,2015/2016,Espanyol,97,23,4.217391304347826,passes / tackles + interceptions + fouls + duels
+265963,2014/2015,Barcelona,151,8,18.875,passes / tackles + interceptions + fouls + duels
+265963,2014/2015,Getafe,221,3,73.66666666666667,passes / tackles + interceptions + fouls + duels
+266015,2012/2013,Real Valladolid,0,0,,passes / tackles + interceptions + fouls + duels
+266015,2012/2013,Barcelona,65,6,10.833333333333334,passes / tackles + interceptions + fouls + duels
+266033,2016/2017,Valencia,0,0,,passes / tackles + interceptions + fouls + duels
+266033,2016/2017,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+266045,2014/2015,Barcelona,76,1,76.0,passes / tackles + interceptions + fouls + duels
+266045,2014/2015,Real Sociedad,171,3,57.0,passes / tackles + interceptions + fouls + duels
+266056,2015/2016,Eibar,250,18,13.88888888888889,passes / tackles + interceptions + fouls + duels
+266056,2015/2016,Barcelona,153,24,6.375,passes / tackles + interceptions + fouls + duels
+266066,2013/2014,Barcelona,118,10,11.8,passes / tackles + interceptions + fouls + duels
+266066,2013/2014,Almería,0,0,,passes / tackles + interceptions + fouls + duels
+266074,2013/2014,Barcelona,55,1,55.0,passes / tackles + interceptions + fouls + duels
+266074,2013/2014,Osasuna,0,0,,passes / tackles + interceptions + fouls + duels
+266106,2015/2016,Villarreal,205,6,34.166666666666664,passes / tackles + interceptions + fouls + duels
+266106,2015/2016,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+266117,2014/2015,Barcelona,96,21,4.571428571428571,passes / tackles + interceptions + fouls + duels
+266117,2014/2015,Granada,197,30,6.566666666666666,passes / tackles + interceptions + fouls + duels
+266142,2014/2015,Sevilla,187,7,26.714285714285715,passes / tackles + interceptions + fouls + duels
+266142,2014/2015,Barcelona,65,4,16.25,passes / tackles + interceptions + fouls + duels
+266148,2014/2015,Barcelona,93,11,8.454545454545455,passes / tackles + interceptions + fouls + duels
+266148,2014/2015,Málaga,0,0,,passes / tackles + interceptions + fouls + duels
+266149,2015/2016,Barcelona,91,3,30.333333333333332,passes / tackles + interceptions + fouls + duels
+266149,2015/2016,Athletic Club,267,3,89.0,passes / tackles + interceptions + fouls + duels
+266160,2015/2016,Levante UD,418,9,46.44444444444444,passes / tackles + interceptions + fouls + duels
+266160,2015/2016,Barcelona,164,8,20.5,passes / tackles + interceptions + fouls + duels
+266166,2015/2016,Atlético Madrid,203,7,29.0,passes / tackles + interceptions + fouls + duels
+266166,2015/2016,Barcelona,110,1,110.0,passes / tackles + interceptions + fouls + duels
+266191,2016/2017,Real Sociedad,187,14,13.357142857142858,passes / tackles + interceptions + fouls + duels
+266191,2016/2017,Barcelona,113,19,5.947368421052632,passes / tackles + interceptions + fouls + duels
+266201,2013/2014,Elche,128,8,16.0,passes / tackles + interceptions + fouls + duels
+266201,2013/2014,Barcelona,99,10,9.9,passes / tackles + interceptions + fouls + duels
+266230,2014/2015,RC Deportivo La Coruña,259,5,51.8,passes / tackles + interceptions + fouls + duels
+266230,2014/2015,Barcelona,160,9,17.77777777777778,passes / tackles + interceptions + fouls + duels
+266236,2015/2016,Athletic Club,110,7,15.714285714285714,passes / tackles + interceptions + fouls + duels
+266236,2015/2016,Barcelona,50,13,3.8461538461538463,passes / tackles + interceptions + fouls + duels
+266240,2014/2015,Real Sociedad,338,30,11.266666666666667,passes / tackles + interceptions + fouls + duels
+266240,2014/2015,Barcelona,117,13,9.0,passes / tackles + interceptions + fouls + duels
+266254,2015/2016,Barcelona,56,5,11.2,passes / tackles + interceptions + fouls + duels
+266254,2015/2016,Celta Vigo,0,0,,passes / tackles + interceptions + fouls + duels
+266256,2013/2014,Barcelona,223,8,27.875,passes / tackles + interceptions + fouls + duels
+266256,2013/2014,Atlético Madrid,344,17,20.235294117647058,passes / tackles + interceptions + fouls + duels
+266273,2016/2017,Deportivo Alavés,148,16,9.25,passes / tackles + interceptions + fouls + duels
+266273,2016/2017,Barcelona,36,6,6.0,passes / tackles + interceptions + fouls + duels
+266274,2013/2014,Barcelona,72,3,24.0,passes / tackles + interceptions + fouls + duels
+266274,2013/2014,Celta Vigo,0,0,,passes / tackles + interceptions + fouls + duels
+266280,2016/2017,Barcelona,49,6,8.166666666666666,passes / tackles + interceptions + fouls + duels
+266280,2016/2017,Sevilla,119,18,6.611111111111111,passes / tackles + interceptions + fouls + duels
+266299,2016/2017,Barcelona,88,3,29.333333333333332,passes / tackles + interceptions + fouls + duels
+266299,2016/2017,Celta Vigo,0,0,,passes / tackles + interceptions + fouls + duels
+266310,2015/2016,RC Deportivo La Coruña,406,7,58.0,passes / tackles + interceptions + fouls + duels
+266310,2015/2016,Barcelona,99,7,14.142857142857142,passes / tackles + interceptions + fouls + duels
+266320,2014/2015,Barcelona,115,7,16.428571428571427,passes / tackles + interceptions + fouls + duels
+266320,2014/2015,Espanyol,310,2,155.0,passes / tackles + interceptions + fouls + duels
+266357,2016/2017,Osasuna,170,19,8.947368421052632,passes / tackles + interceptions + fouls + duels
+266357,2016/2017,Barcelona,37,3,12.333333333333334,passes / tackles + interceptions + fouls + duels
+266406,2014/2015,Villarreal,0,0,,passes / tackles + interceptions + fouls + duels
+266406,2014/2015,Barcelona,104,8,13.0,passes / tackles + interceptions + fouls + duels
+266420,2013/2014,Almería,0,0,,passes / tackles + interceptions + fouls + duels
+266420,2013/2014,Barcelona,89,4,22.25,passes / tackles + interceptions + fouls + duels
+266424,2015/2016,Real Madrid,144,3,48.0,passes / tackles + interceptions + fouls + duels
+266424,2015/2016,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+266433,2012/2013,Barcelona,111,6,18.5,passes / tackles + interceptions + fouls + duels
+266433,2012/2013,Espanyol,0,0,,passes / tackles + interceptions + fouls + duels
+266440,2016/2017,Barcelona,109,5,21.8,passes / tackles + interceptions + fouls + duels
+266440,2016/2017,Valencia,276,18,15.333333333333334,passes / tackles + interceptions + fouls + duels
+266462,2013/2014,Osasuna,222,9,24.666666666666668,passes / tackles + interceptions + fouls + duels
+266462,2013/2014,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+266467,2015/2016,Celta Vigo,243,11,22.09090909090909,passes / tackles + interceptions + fouls + duels
+266467,2015/2016,Barcelona,69,9,7.666666666666667,passes / tackles + interceptions + fouls + duels
+266477,2016/2017,Villarreal,114,25,4.56,passes / tackles + interceptions + fouls + duels
+266477,2016/2017,Barcelona,94,7,13.428571428571429,passes / tackles + interceptions + fouls + duels
+266490,2015/2016,Barcelona,112,15,7.466666666666667,passes / tackles + interceptions + fouls + duels
+266490,2015/2016,Levante UD,111,13,8.538461538461538,passes / tackles + interceptions + fouls + duels
+266491,2013/2014,Barcelona,100,6,16.666666666666668,passes / tackles + interceptions + fouls + duels
+266491,2013/2014,Getafe,0,0,,passes / tackles + interceptions + fouls + duels
+266498,2015/2016,Barcelona,43,4,10.75,passes / tackles + interceptions + fouls + duels
+266498,2015/2016,Getafe,0,0,,passes / tackles + interceptions + fouls + duels
+266516,2016/2017,Real Betis,294,13,22.615384615384617,passes / tackles + interceptions + fouls + duels
+266516,2016/2017,Barcelona,89,5,17.8,passes / tackles + interceptions + fouls + duels
+266525,2014/2015,Barcelona,81,6,13.5,passes / tackles + interceptions + fouls + duels
+266525,2014/2015,Valencia,135,9,15.0,passes / tackles + interceptions + fouls + duels
+266528,2016/2017,Barcelona,62,5,12.4,passes / tackles + interceptions + fouls + duels
+266528,2016/2017,Espanyol,0,0,,passes / tackles + interceptions + fouls + duels
+266531,2014/2015,Espanyol,0,0,,passes / tackles + interceptions + fouls + duels
+266531,2014/2015,Barcelona,50,7,7.142857142857143,passes / tackles + interceptions + fouls + duels
+266557,2015/2016,Barcelona,121,8,15.125,passes / tackles + interceptions + fouls + duels
+266557,2015/2016,Valencia,0,0,,passes / tackles + interceptions + fouls + duels
+266560,2014/2015,Valencia,232,3,77.33333333333333,passes / tackles + interceptions + fouls + duels
+266560,2014/2015,Barcelona,145,8,18.125,passes / tackles + interceptions + fouls + duels
+266603,2013/2014,Real Valladolid,253,5,50.6,passes / tackles + interceptions + fouls + duels
+266603,2013/2014,Barcelona,36,5,7.2,passes / tackles + interceptions + fouls + duels
+266613,2013/2014,Barcelona,145,12,12.083333333333334,passes / tackles + interceptions + fouls + duels
+266613,2013/2014,Valencia,0,0,,passes / tackles + interceptions + fouls + duels
+266620,2015/2016,Barcelona,68,9,7.555555555555555,passes / tackles + interceptions + fouls + duels
+266620,2015/2016,Granada,0,0,,passes / tackles + interceptions + fouls + duels
+266631,2014/2015,Atlético Madrid,406,23,17.652173913043477,passes / tackles + interceptions + fouls + duels
+266631,2014/2015,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+266653,2015/2016,Rayo Vallecano,118,15,7.866666666666666,passes / tackles + interceptions + fouls + duels
+266653,2015/2016,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+266664,2015/2016,Real Sociedad,353,17,20.764705882352942,passes / tackles + interceptions + fouls + duels
+266664,2015/2016,Barcelona,109,14,7.785714285714286,passes / tackles + interceptions + fouls + duels
+266669,2016/2017,Barcelona,95,10,9.5,passes / tackles + interceptions + fouls + duels
+266669,2016/2017,Deportivo Alavés,0,0,,passes / tackles + interceptions + fouls + duels
+266670,2015/2016,Espanyol,356,13,27.384615384615383,passes / tackles + interceptions + fouls + duels
+266670,2015/2016,Barcelona,69,5,13.8,passes / tackles + interceptions + fouls + duels
+266724,2012/2013,Mallorca,322,7,46.0,passes / tackles + interceptions + fouls + duels
+266724,2012/2013,Barcelona,106,6,17.666666666666668,passes / tackles + interceptions + fouls + duels
+266731,2016/2017,Eibar,206,14,14.714285714285714,passes / tackles + interceptions + fouls + duels
+266731,2016/2017,Barcelona,76,17,4.470588235294118,passes / tackles + interceptions + fouls + duels
+266741,2014/2015,Barcelona,92,6,15.333333333333334,passes / tackles + interceptions + fouls + duels
+266741,2014/2015,Levante UD,0,0,,passes / tackles + interceptions + fouls + duels
+266770,2014/2015,Levante UD,0,0,,passes / tackles + interceptions + fouls + duels
+266770,2014/2015,Barcelona,107,8,13.375,passes / tackles + interceptions + fouls + duels
+266794,2014/2015,Elche,243,7,34.714285714285715,passes / tackles + interceptions + fouls + duels
+266794,2014/2015,Barcelona,68,5,13.6,passes / tackles + interceptions + fouls + duels
+266815,2015/2016,Sporting Gijón,470,18,26.11111111111111,passes / tackles + interceptions + fouls + duels
+266815,2015/2016,Barcelona,50,6,8.333333333333334,passes / tackles + interceptions + fouls + duels
+266827,2012/2013,Málaga,219,4,54.75,passes / tackles + interceptions + fouls + duels
+266827,2012/2013,Barcelona,106,4,26.5,passes / tackles + interceptions + fouls + duels
+266838,2014/2015,Málaga,144,7,20.571428571428573,passes / tackles + interceptions + fouls + duels
+266838,2014/2015,Barcelona,117,6,19.5,passes / tackles + interceptions + fouls + duels
+266846,2014/2015,Barcelona,103,9,11.444444444444445,passes / tackles + interceptions + fouls + duels
+266846,2014/2015,Córdoba CF,0,0,,passes / tackles + interceptions + fouls + duels
+266871,2014/2015,Athletic Club,157,8,19.625,passes / tackles + interceptions + fouls + duels
+266871,2014/2015,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+266874,2016/2017,Barcelona,84,4,21.0,passes / tackles + interceptions + fouls + duels
+266874,2016/2017,Athletic Club,0,0,,passes / tackles + interceptions + fouls + duels
+266883,2013/2014,Real Betis,216,22,9.818181818181818,passes / tackles + interceptions + fouls + duels
+266883,2013/2014,Barcelona,101,11,9.181818181818182,passes / tackles + interceptions + fouls + duels
+266885,2015/2016,Barcelona,232,22,10.545454545454545,passes / tackles + interceptions + fouls + duels
+266885,2015/2016,Real Sociedad,0,0,,passes / tackles + interceptions + fouls + duels
+266892,2016/2017,Athletic Club,211,18,11.722222222222221,passes / tackles + interceptions + fouls + duels
+266892,2016/2017,Barcelona,150,18,8.333333333333334,passes / tackles + interceptions + fouls + duels
+266916,2014/2015,Barcelona,89,4,22.25,passes / tackles + interceptions + fouls + duels
+266916,2014/2015,Rayo Vallecano,0,0,,passes / tackles + interceptions + fouls + duels
+266921,2014/2015,Barcelona,28,7,4.0,passes / tackles + interceptions + fouls + duels
+266921,2014/2015,Elche,361,26,13.884615384615385,passes / tackles + interceptions + fouls + duels
+266929,2014/2015,Celta Vigo,292,16,18.25,passes / tackles + interceptions + fouls + duels
+266929,2014/2015,Barcelona,68,4,17.0,passes / tackles + interceptions + fouls + duels
+266952,2016/2017,Barcelona,150,12,12.5,passes / tackles + interceptions + fouls + duels
+266952,2016/2017,Villarreal,137,30,4.566666666666666,passes / tackles + interceptions + fouls + duels
+266961,2015/2016,Barcelona,158,6,26.333333333333332,passes / tackles + interceptions + fouls + duels
+266961,2015/2016,RC Deportivo La Coruña,263,7,37.57142857142857,passes / tackles + interceptions + fouls + duels
+266967,2014/2015,Eibar,239,5,47.8,passes / tackles + interceptions + fouls + duels
+266967,2014/2015,Barcelona,70,4,17.5,passes / tackles + interceptions + fouls + duels
+266986,2015/2016,Real Betis,93,13,7.153846153846154,passes / tackles + interceptions + fouls + duels
+266986,2015/2016,Barcelona,75,11,6.818181818181818,passes / tackles + interceptions + fouls + duels
+266989,2016/2017,Sevilla,111,18,6.166666666666667,passes / tackles + interceptions + fouls + duels
+266989,2016/2017,Barcelona,82,6,13.666666666666666,passes / tackles + interceptions + fouls + duels
+267039,2016/2017,Las Palmas,207,11,18.818181818181817,passes / tackles + interceptions + fouls + duels
+267039,2016/2017,Barcelona,137,7,19.571428571428573,passes / tackles + interceptions + fouls + duels
+267058,2016/2017,Barcelona,90,7,12.857142857142858,passes / tackles + interceptions + fouls + duels
+267058,2016/2017,Granada,249,40,6.225,passes / tackles + interceptions + fouls + duels
+267076,2016/2017,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+267076,2016/2017,Real Madrid,165,8,20.625,passes / tackles + interceptions + fouls + duels
+267077,2016/2017,Espanyol,0,0,,passes / tackles + interceptions + fouls + duels
+267077,2016/2017,Barcelona,67,5,13.4,passes / tackles + interceptions + fouls + duels
+267085,2014/2015,Real Madrid,172,5,34.4,passes / tackles + interceptions + fouls + duels
+267085,2014/2015,Barcelona,88,4,22.0,passes / tackles + interceptions + fouls + duels
+267101,2016/2017,Barcelona,84,11,7.636363636363637,passes / tackles + interceptions + fouls + duels
+267101,2016/2017,Osasuna,95,17,5.588235294117647,passes / tackles + interceptions + fouls + duels
+267138,2013/2014,Granada,228,2,114.0,passes / tackles + interceptions + fouls + duels
+267138,2013/2014,Barcelona,68,5,13.6,passes / tackles + interceptions + fouls + duels
+267183,2014/2015,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+267183,2014/2015,Real Madrid,155,6,25.833333333333332,passes / tackles + interceptions + fouls + duels
+267192,2013/2014,Celta Vigo,152,13,11.692307692307692,passes / tackles + interceptions + fouls + duels
+267192,2013/2014,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+267197,2014/2015,Barcelona,129,4,32.25,passes / tackles + interceptions + fouls + duels
+267197,2014/2015,RC Deportivo La Coruña,384,4,96.0,passes / tackles + interceptions + fouls + duels
+267212,2016/2017,Leganés,74,16,4.625,passes / tackles + interceptions + fouls + duels
+267212,2016/2017,Barcelona,143,16,8.9375,passes / tackles + interceptions + fouls + duels
+267220,2016/2017,Barcelona,146,15,9.733333333333333,passes / tackles + interceptions + fouls + duels
+267220,2016/2017,Atlético Madrid,344,21,16.38095238095238,passes / tackles + interceptions + fouls + duels
+267273,2015/2016,Las Palmas,178,4,44.5,passes / tackles + interceptions + fouls + duels
+267273,2015/2016,Barcelona,264,10,26.4,passes / tackles + interceptions + fouls + duels
+267274,2015/2016,Valencia,217,10,21.7,passes / tackles + interceptions + fouls + duels
+267274,2015/2016,Barcelona,61,8,7.625,passes / tackles + interceptions + fouls + duels
+267301,2014/2015,Barcelona,120,8,15.0,passes / tackles + interceptions + fouls + duels
+267301,2014/2015,Celta Vigo,350,19,18.42105263157895,passes / tackles + interceptions + fouls + duels
+267327,2015/2016,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+267327,2015/2016,Real Betis,0,0,,passes / tackles + interceptions + fouls + duels
+267343,2014/2015,Granada,224,14,16.0,passes / tackles + interceptions + fouls + duels
+267343,2014/2015,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+267368,2013/2014,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+267368,2013/2014,Real Betis,336,16,21.0,passes / tackles + interceptions + fouls + duels
+267373,2016/2017,Barcelona,124,4,31.0,passes / tackles + interceptions + fouls + duels
+267373,2016/2017,Real Sociedad,0,0,,passes / tackles + interceptions + fouls + duels
+267395,2016/2017,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+267395,2016/2017,Las Palmas,137,12,11.416666666666666,passes / tackles + interceptions + fouls + duels
+267400,2014/2015,Barcelona,116,11,10.545454545454545,passes / tackles + interceptions + fouls + duels
+267400,2014/2015,Almería,0,0,,passes / tackles + interceptions + fouls + duels
+267422,2015/2016,Barcelona,110,8,13.75,passes / tackles + interceptions + fouls + duels
+267422,2015/2016,Málaga,199,10,19.9,passes / tackles + interceptions + fouls + duels
+267432,2016/2017,Barcelona,50,2,25.0,passes / tackles + interceptions + fouls + duels
+267432,2016/2017,Eibar,317,14,22.642857142857142,passes / tackles + interceptions + fouls + duels
+267464,2016/2017,Atlético Madrid,215,16,13.4375,passes / tackles + interceptions + fouls + duels
+267464,2016/2017,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+267492,2016/2017,Barcelona,112,13,8.615384615384615,passes / tackles + interceptions + fouls + duels
+267492,2016/2017,RC Deportivo La Coruña,0,0,,passes / tackles + interceptions + fouls + duels
+267499,2014/2015,Almería,378,8,47.25,passes / tackles + interceptions + fouls + duels
+267499,2014/2015,Barcelona,115,10,11.5,passes / tackles + interceptions + fouls + duels
+267502,2012/2013,Athletic Club,0,0,,passes / tackles + interceptions + fouls + duels
+267502,2012/2013,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+267506,2015/2016,Granada,0,0,,passes / tackles + interceptions + fouls + duels
+267506,2015/2016,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+267520,2013/2014,Barcelona,124,12,10.333333333333334,passes / tackles + interceptions + fouls + duels
+267520,2013/2014,Real Sociedad,160,19,8.421052631578947,passes / tackles + interceptions + fouls + duels
+267533,2015/2016,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+267533,2015/2016,Real Madrid,150,11,13.636363636363637,passes / tackles + interceptions + fouls + duels
+267561,2014/2015,Rayo Vallecano,150,10,15.0,passes / tackles + interceptions + fouls + duels
+267561,2014/2015,Barcelona,81,7,11.571428571428571,passes / tackles + interceptions + fouls + duels
+267567,2013/2014,Barcelona,124,2,62.0,passes / tackles + interceptions + fouls + duels
+267567,2013/2014,Athletic Club,255,15,17.0,passes / tackles + interceptions + fouls + duels
+267569,2016/2017,Real Madrid,135,7,19.285714285714285,passes / tackles + interceptions + fouls + duels
+267569,2016/2017,Barcelona,118,4,29.5,passes / tackles + interceptions + fouls + duels
+267576,2015/2016,Barcelona,91,4,22.75,passes / tackles + interceptions + fouls + duels
+267576,2015/2016,Atlético Madrid,399,20,19.95,passes / tackles + interceptions + fouls + duels
+267590,2016/2017,Málaga,0,0,,passes / tackles + interceptions + fouls + duels
+267590,2016/2017,Barcelona,104,18,5.777777777777778,passes / tackles + interceptions + fouls + duels
+267596,2016/2017,Barcelona,52,5,10.4,passes / tackles + interceptions + fouls + duels
+267596,2016/2017,Leganés,338,29,11.655172413793103,passes / tackles + interceptions + fouls + duels
+267597,2014/2015,Barcelona,144,8,18.0,passes / tackles + interceptions + fouls + duels
+267597,2014/2015,Villarreal,0,0,,passes / tackles + interceptions + fouls + duels
+267611,2015/2016,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+267611,2015/2016,Las Palmas,0,0,,passes / tackles + interceptions + fouls + duels
+267660,2016/2017,RC Deportivo La Coruña,239,4,59.75,passes / tackles + interceptions + fouls + duels
+267660,2016/2017,Barcelona,135,8,16.875,passes / tackles + interceptions + fouls + duels
+267670,2016/2017,Barcelona,120,11,10.909090909090908,passes / tackles + interceptions + fouls + duels
+267670,2016/2017,Real Betis,336,22,15.272727272727273,passes / tackles + interceptions + fouls + duels
+267675,2013/2014,Sevilla,123,9,13.666666666666666,passes / tackles + interceptions + fouls + duels
+267675,2013/2014,Barcelona,71,11,6.454545454545454,passes / tackles + interceptions + fouls + duels
+303377,2019/2020,Barcelona,79,16,4.9375,passes / tackles + interceptions + fouls + duels
+303377,2019/2020,Getafe,236,32,7.375,passes / tackles + interceptions + fouls + duels
+303400,2019/2020,Valencia,190,11,17.272727272727273,passes / tackles + interceptions + fouls + duels
+303400,2019/2020,Barcelona,90,14,6.428571428571429,passes / tackles + interceptions + fouls + duels
+303421,2019/2020,Deportivo Alavés,211,14,15.071428571428571,passes / tackles + interceptions + fouls + duels
+303421,2019/2020,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+303430,2019/2020,Barcelona,67,6,11.166666666666666,passes / tackles + interceptions + fouls + duels
+303430,2019/2020,Villarreal,0,0,,passes / tackles + interceptions + fouls + duels
+303451,2019/2020,Barcelona,149,12,12.416666666666666,passes / tackles + interceptions + fouls + duels
+303451,2019/2020,Mallorca,246,25,9.84,passes / tackles + interceptions + fouls + duels
+303470,2019/2020,Real Madrid,124,7,17.714285714285715,passes / tackles + interceptions + fouls + duels
+303470,2019/2020,Barcelona,149,4,37.25,passes / tackles + interceptions + fouls + duels
+303473,2019/2020,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+303473,2019/2020,Sevilla,301,16,18.8125,passes / tackles + interceptions + fouls + duels
+303479,2019/2020,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+303479,2019/2020,Real Sociedad,159,8,19.875,passes / tackles + interceptions + fouls + duels
+303487,2019/2020,Barcelona,94,7,13.428571428571429,passes / tackles + interceptions + fouls + duels
+303487,2019/2020,Celta Vigo,161,16,10.0625,passes / tackles + interceptions + fouls + duels
+303493,2019/2020,Barcelona,67,3,22.333333333333332,passes / tackles + interceptions + fouls + duels
+303493,2019/2020,Athletic Club,220,4,55.0,passes / tackles + interceptions + fouls + duels
+303504,2019/2020,Levante UD,169,2,84.5,passes / tackles + interceptions + fouls + duels
+303504,2019/2020,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+303516,2019/2020,Celta Vigo,153,18,8.5,passes / tackles + interceptions + fouls + duels
+303516,2019/2020,Barcelona,42,6,7.0,passes / tackles + interceptions + fouls + duels
+303517,2019/2020,Barcelona,53,8,6.625,passes / tackles + interceptions + fouls + duels
+303517,2019/2020,Deportivo Alavés,324,22,14.727272727272727,passes / tackles + interceptions + fouls + duels
+303524,2019/2020,Atlético Madrid,0,0,,passes / tackles + interceptions + fouls + duels
+303524,2019/2020,Barcelona,180,12,15.0,passes / tackles + interceptions + fouls + duels
+303532,2019/2020,Barcelona,24,5,4.8,passes / tackles + interceptions + fouls + duels
+303532,2019/2020,Leganés,350,31,11.290322580645162,passes / tackles + interceptions + fouls + duels
+303548,2019/2020,Mallorca,153,8,19.125,passes / tackles + interceptions + fouls + duels
+303548,2019/2020,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+303596,2019/2020,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+303596,2019/2020,Real Madrid,250,17,14.705882352941176,passes / tackles + interceptions + fouls + duels
+303600,2019/2020,Barcelona,165,5,33.0,passes / tackles + interceptions + fouls + duels
+303600,2019/2020,Real Valladolid,0,0,,passes / tackles + interceptions + fouls + duels
+303610,2019/2020,Barcelona,45,4,11.25,passes / tackles + interceptions + fouls + duels
+303610,2019/2020,Granada,620,20,31.0,passes / tackles + interceptions + fouls + duels
+303615,2019/2020,Barcelona,104,4,26.0,passes / tackles + interceptions + fouls + duels
+303615,2019/2020,Espanyol,0,0,,passes / tackles + interceptions + fouls + duels
+303634,2019/2020,Barcelona,80,8,10.0,passes / tackles + interceptions + fouls + duels
+303634,2019/2020,Osasuna,0,0,,passes / tackles + interceptions + fouls + duels
+303652,2019/2020,Espanyol,222,3,74.0,passes / tackles + interceptions + fouls + duels
+303652,2019/2020,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+303664,2019/2020,Real Sociedad,150,6,25.0,passes / tackles + interceptions + fouls + duels
+303664,2019/2020,Barcelona,148,4,37.0,passes / tackles + interceptions + fouls + duels
+303666,2019/2020,Granada,0,0,,passes / tackles + interceptions + fouls + duels
+303666,2019/2020,Barcelona,39,3,13.0,passes / tackles + interceptions + fouls + duels
+303674,2019/2020,Sevilla,174,11,15.818181818181818,passes / tackles + interceptions + fouls + duels
+303674,2019/2020,Barcelona,84,3,28.0,passes / tackles + interceptions + fouls + duels
+303680,2019/2020,Real Valladolid,334,15,22.266666666666666,passes / tackles + interceptions + fouls + duels
+303680,2019/2020,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+303682,2019/2020,Barcelona,94,3,31.333333333333332,passes / tackles + interceptions + fouls + duels
+303682,2019/2020,Levante UD,198,9,22.0,passes / tackles + interceptions + fouls + duels
+303696,2019/2020,Barcelona,127,12,10.583333333333334,passes / tackles + interceptions + fouls + duels
+303696,2019/2020,Atlético Madrid,158,11,14.363636363636363,passes / tackles + interceptions + fouls + duels
+303700,2019/2020,Eibar,229,11,20.818181818181817,passes / tackles + interceptions + fouls + duels
+303700,2019/2020,Barcelona,89,14,6.357142857142857,passes / tackles + interceptions + fouls + duels
+303707,2019/2020,Real Betis,190,12,15.833333333333334,passes / tackles + interceptions + fouls + duels
+303707,2019/2020,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+303715,2019/2020,Leganés,217,7,31.0,passes / tackles + interceptions + fouls + duels
+303715,2019/2020,Barcelona,106,5,21.2,passes / tackles + interceptions + fouls + duels
+303725,2019/2020,Villarreal,206,8,25.75,passes / tackles + interceptions + fouls + duels
+303725,2019/2020,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+303731,2019/2020,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+303731,2019/2020,Eibar,144,11,13.090909090909092,passes / tackles + interceptions + fouls + duels
+3764440,2020/2021,Barcelona,60,4,15.0,passes / tackles + interceptions + fouls + duels
+3764440,2020/2021,Elche,150,19,7.894736842105263,passes / tackles + interceptions + fouls + duels
+3764661,2020/2021,Athletic Club,301,14,21.5,passes / tackles + interceptions + fouls + duels
+3764661,2020/2021,Barcelona,77,3,25.666666666666668,passes / tackles + interceptions + fouls + duels
+3773369,2020/2021,Barcelona,171,15,11.4,passes / tackles + interceptions + fouls + duels
+3773369,2020/2021,Huesca,123,16,7.6875,passes / tackles + interceptions + fouls + duels
+3773372,2020/2021,Barcelona,108,8,13.5,passes / tackles + interceptions + fouls + duels
+3773372,2020/2021,Atlético Madrid,0,0,,passes / tackles + interceptions + fouls + duels
+3773377,2020/2021,Barcelona,125,6,20.833333333333332,passes / tackles + interceptions + fouls + duels
+3773377,2020/2021,Valencia,0,0,,passes / tackles + interceptions + fouls + duels
+3773386,2020/2021,Deportivo Alavés,160,20,8.0,passes / tackles + interceptions + fouls + duels
+3773386,2020/2021,Barcelona,69,6,11.5,passes / tackles + interceptions + fouls + duels
+3773387,2020/2021,Levante UD,295,12,24.583333333333332,passes / tackles + interceptions + fouls + duels
+3773387,2020/2021,Barcelona,87,9,9.666666666666666,passes / tackles + interceptions + fouls + duels
+3773403,2020/2021,Barcelona,293,9,32.55555555555556,passes / tackles + interceptions + fouls + duels
+3773403,2020/2021,Athletic Club,364,21,17.333333333333332,passes / tackles + interceptions + fouls + duels
+3773415,2020/2021,Barcelona,80,8,10.0,passes / tackles + interceptions + fouls + duels
+3773415,2020/2021,Cádiz,0,0,,passes / tackles + interceptions + fouls + duels
+3773428,2020/2021,Cádiz,686,8,85.75,passes / tackles + interceptions + fouls + duels
+3773428,2020/2021,Barcelona,85,7,12.142857142857142,passes / tackles + interceptions + fouls + duels
+3773457,2020/2021,Barcelona,111,13,8.538461538461538,passes / tackles + interceptions + fouls + duels
+3773457,2020/2021,Celta Vigo,299,44,6.795454545454546,passes / tackles + interceptions + fouls + duels
+3773466,2020/2021,Celta Vigo,90,6,15.0,passes / tackles + interceptions + fouls + duels
+3773466,2020/2021,Barcelona,71,2,35.5,passes / tackles + interceptions + fouls + duels
+3773474,2020/2021,Barcelona,153,14,10.928571428571429,passes / tackles + interceptions + fouls + duels
+3773474,2020/2021,Real Valladolid,0,0,,passes / tackles + interceptions + fouls + duels
+3773477,2020/2021,Barcelona,48,2,24.0,passes / tackles + interceptions + fouls + duels
+3773477,2020/2021,Real Betis,255,13,19.615384615384617,passes / tackles + interceptions + fouls + duels
+3773497,2020/2021,Real Madrid,337,20,16.85,passes / tackles + interceptions + fouls + duels
+3773497,2020/2021,Barcelona,144,11,13.090909090909092,passes / tackles + interceptions + fouls + duels
+3773523,2020/2021,Barcelona,67,6,11.166666666666666,passes / tackles + interceptions + fouls + duels
+3773523,2020/2021,Real Sociedad,90,9,10.0,passes / tackles + interceptions + fouls + duels
+3773526,2020/2021,Barcelona,117,12,9.75,passes / tackles + interceptions + fouls + duels
+3773526,2020/2021,Deportivo Alavés,174,26,6.6923076923076925,passes / tackles + interceptions + fouls + duels
+3773547,2020/2021,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+3773547,2020/2021,Osasuna,0,0,,passes / tackles + interceptions + fouls + duels
+3773552,2020/2021,Huesca,258,27,9.555555555555555,passes / tackles + interceptions + fouls + duels
+3773552,2020/2021,Barcelona,117,12,9.75,passes / tackles + interceptions + fouls + duels
+3773565,2020/2021,Granada,0,0,,passes / tackles + interceptions + fouls + duels
+3773565,2020/2021,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+3773571,2020/2021,Real Valladolid,177,14,12.642857142857142,passes / tackles + interceptions + fouls + duels
+3773571,2020/2021,Barcelona,71,9,7.888888888888889,passes / tackles + interceptions + fouls + duels
+3773585,2020/2021,Barcelona,88,3,29.333333333333332,passes / tackles + interceptions + fouls + duels
+3773585,2020/2021,Real Madrid,150,14,10.714285714285714,passes / tackles + interceptions + fouls + duels
+3773586,2020/2021,Barcelona,87,8,10.875,passes / tackles + interceptions + fouls + duels
+3773586,2020/2021,Granada,0,0,,passes / tackles + interceptions + fouls + duels
+3773587,2020/2021,Getafe,296,14,21.142857142857142,passes / tackles + interceptions + fouls + duels
+3773587,2020/2021,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+3773593,2020/2021,Barcelona,94,2,47.0,passes / tackles + interceptions + fouls + duels
+3773593,2020/2021,Villarreal,142,7,20.285714285714285,passes / tackles + interceptions + fouls + duels
+3773597,2020/2021,Real Sociedad,368,27,13.62962962962963,passes / tackles + interceptions + fouls + duels
+3773597,2020/2021,Barcelona,42,4,10.5,passes / tackles + interceptions + fouls + duels
+3773625,2020/2021,Sevilla,152,16,9.5,passes / tackles + interceptions + fouls + duels
+3773625,2020/2021,Barcelona,119,6,19.833333333333332,passes / tackles + interceptions + fouls + duels
+3773631,2020/2021,Real Betis,0,0,,passes / tackles + interceptions + fouls + duels
+3773631,2020/2021,Barcelona,107,8,13.375,passes / tackles + interceptions + fouls + duels
+3773656,2020/2021,Atlético Madrid,158,3,52.666666666666664,passes / tackles + interceptions + fouls + duels
+3773656,2020/2021,Barcelona,291,10,29.1,passes / tackles + interceptions + fouls + duels
+3773660,2020/2021,Barcelona,147,4,36.75,passes / tackles + interceptions + fouls + duels
+3773660,2020/2021,Levante UD,81,21,3.857142857142857,passes / tackles + interceptions + fouls + duels
+3773661,2020/2021,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+3773661,2020/2021,Getafe,464,15,30.933333333333334,passes / tackles + interceptions + fouls + duels
+3773665,2020/2021,Osasuna,0,0,,passes / tackles + interceptions + fouls + duels
+3773665,2020/2021,Barcelona,83,3,27.666666666666668,passes / tackles + interceptions + fouls + duels
+3773672,2020/2021,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+3773672,2020/2021,Sevilla,319,12,26.583333333333332,passes / tackles + interceptions + fouls + duels
+3773689,2020/2021,Villarreal,0,0,,passes / tackles + interceptions + fouls + duels
+3773689,2020/2021,Barcelona,89,4,22.25,passes / tackles + interceptions + fouls + duels
+3773695,2020/2021,Valencia,121,10,12.1,passes / tackles + interceptions + fouls + duels
+3773695,2020/2021,Barcelona,133,15,8.866666666666667,passes / tackles + interceptions + fouls + duels
+3825617,2015/2016,Sevilla,128,10,12.8,passes / tackles + interceptions + fouls + duels
+3825617,2015/2016,Barcelona,58,3,19.333333333333332,passes / tackles + interceptions + fouls + duels
+3825627,2015/2016,Barcelona,298,31,9.612903225806452,passes / tackles + interceptions + fouls + duels
+3825627,2015/2016,Rayo Vallecano,216,24,9.0,passes / tackles + interceptions + fouls + duels
+3825637,2015/2016,Barcelona,0,0,,passes / tackles + interceptions + fouls + duels
+3825637,2015/2016,Eibar,120,7,17.142857142857142,passes / tackles + interceptions + fouls + duels
+3825645,2015/2016,Getafe,317,26,12.192307692307692,passes / tackles + interceptions + fouls + duels
+3825645,2015/2016,Barcelona,47,5,9.4,passes / tackles + interceptions + fouls + duels
+3825660,2015/2016,Barcelona,161,17,9.470588235294118,passes / tackles + interceptions + fouls + duels
+3825660,2015/2016,Villarreal,0,0,,passes / tackles + interceptions + fouls + duels
+3888713,1973/1974,Real Madrid,0,0,,passes / tackles + interceptions + fouls + duels
+3888713,1973/1974,Barcelona,180,11,16.363636363636363,passes / tackles + interceptions + fouls + duels

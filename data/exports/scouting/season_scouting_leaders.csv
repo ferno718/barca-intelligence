@@ -1,0 +1,901 @@
+season,metric,rank,player,team,value,events
+1973/1974,progressive_passes_per_100_events,1,Pere Valentí Mora Mariné,Barcelona,17.59259259259259,108
+1973/1974,progressive_passes_per_100_events,2,Juan Manuel Asensi Ripoll,Barcelona,10.32258064516129,155
+1973/1974,progressive_passes_per_100_events,3,Jesus Antonio de la Cruz Gallego,Barcelona,8.49056603773585,106
+1973/1974,progressive_passes_per_100_events,4,Hugo Alejandro Sotil Yerén,Barcelona,8.02919708029197,137
+1973/1974,progressive_passes_per_100_events,5,Johan Cruyff,Barcelona,7.109004739336493,211
+1973/1974,progressive_passes_per_100_events,6,Marcial Manuel Pina Morales,Barcelona,5.960264900662252,151
+1973/1974,progressive_passes_per_100_events,7,Carles Rexach i Cerdà,Barcelona,4.790419161676647,167
+1973/1974,progressive_passes_per_100_events,8,Juan Carlos Pérez López,Barcelona,3.2,125
+1973/1974,progressive_passes_per_100_events,9,Amancio Amaro Varela,Real Madrid,0.0,150
+1973/1974,progressive_passes_per_100_events,10,Benito Rubiñán Soutullo,Real Madrid,0.0,140
+1973/1974,progressive_carries_per_100_events,1,Jesus Antonio de la Cruz Gallego,Barcelona,6.60377358490566,106
+1973/1974,progressive_carries_per_100_events,2,Carles Rexach i Cerdà,Barcelona,6.58682634730539,167
+1973/1974,progressive_carries_per_100_events,3,Marcial Manuel Pina Morales,Barcelona,5.298013245033113,151
+1973/1974,progressive_carries_per_100_events,4,Johan Cruyff,Barcelona,5.213270142180095,211
+1973/1974,progressive_carries_per_100_events,5,Juan Manuel Asensi Ripoll,Barcelona,3.225806451612903,155
+1973/1974,progressive_carries_per_100_events,6,Hugo Alejandro Sotil Yerén,Barcelona,2.9197080291970803,137
+1973/1974,progressive_carries_per_100_events,7,Pere Valentí Mora Mariné,Barcelona,2.7777777777777777,108
+1973/1974,progressive_carries_per_100_events,8,Juan Carlos Pérez López,Barcelona,1.6,125
+1973/1974,progressive_carries_per_100_events,9,Amancio Amaro Varela,Real Madrid,0.0,150
+1973/1974,progressive_carries_per_100_events,10,Benito Rubiñán Soutullo,Real Madrid,0.0,140
+1973/1974,shots_per_100_events,1,Carles Rexach i Cerdà,Barcelona,2.9940119760479043,167
+1973/1974,shots_per_100_events,2,José Martínez Sánchez,Real Madrid,2.4390243902439024,164
+1973/1974,shots_per_100_events,3,Johan Cruyff,Barcelona,2.3696682464454977,211
+1973/1974,shots_per_100_events,4,Marcial Manuel Pina Morales,Barcelona,1.9867549668874174,151
+1973/1974,shots_per_100_events,5,Juan Manuel Asensi Ripoll,Barcelona,1.935483870967742,155
+1973/1974,shots_per_100_events,6,Juan Carlos Pérez López,Barcelona,1.6,125
+1973/1974,shots_per_100_events,7,Hugo Alejandro Sotil Yerén,Barcelona,1.4598540145985401,137
+1973/1974,shots_per_100_events,8,Manuel Velázquez Villaverde,Real Madrid,1.1049723756906076,181
+1973/1974,shots_per_100_events,9,Jesus Antonio de la Cruz Gallego,Barcelona,0.9433962264150944,106
+1973/1974,shots_per_100_events,10,Amancio Amaro Varela,Real Madrid,0.0,150
+1973/1974,xg_per_100_events,1,Hugo Alejandro Sotil Yerén,Barcelona,0.3822365036496351,137
+1973/1974,xg_per_100_events,2,Johan Cruyff,Barcelona,0.3661209274881516,211
+1973/1974,xg_per_100_events,3,Juan Carlos Pérez López,Barcelona,0.2696402376,125
+1973/1974,xg_per_100_events,4,Juan Manuel Asensi Ripoll,Barcelona,0.26592011612903227,155
+1973/1974,xg_per_100_events,5,Manuel Velázquez Villaverde,Real Madrid,0.2394438784530387,181
+1973/1974,xg_per_100_events,6,Carles Rexach i Cerdà,Barcelona,0.14900781257485032,167
+1973/1974,xg_per_100_events,7,José Martínez Sánchez,Real Madrid,0.10202990243902438,164
+1973/1974,xg_per_100_events,8,Marcial Manuel Pina Morales,Barcelona,0.07309582649006623,151
+1973/1974,xg_per_100_events,9,Jesus Antonio de la Cruz Gallego,Barcelona,0.033235188679245284,106
+1973/1974,xg_per_100_events,10,Amancio Amaro Varela,Real Madrid,0.0,150
+1973/1974,xt_added_per_100_events,1,Johan Cruyff,Barcelona,0.08465143262263487,211
+1973/1974,xt_added_per_100_events,2,Marcial Manuel Pina Morales,Barcelona,0.0456687348862834,151
+1973/1974,xt_added_per_100_events,3,Juan Manuel Asensi Ripoll,Barcelona,0.030873300803020285,155
+1973/1974,xt_added_per_100_events,4,Jesus Antonio de la Cruz Gallego,Barcelona,0.02391934770236848,106
+1973/1974,xt_added_per_100_events,5,Hugo Alejandro Sotil Yerén,Barcelona,0.013404560861022985,137
+1973/1974,xt_added_per_100_events,6,Carles Rexach i Cerdà,Barcelona,0.007341407723459856,167
+1973/1974,xt_added_per_100_events,7,Amancio Amaro Varela,Real Madrid,0.0,150
+1973/1974,xt_added_per_100_events,8,Günter Netzer,Real Madrid,0.0,262
+1973/1974,xt_added_per_100_events,9,Benito Rubiñán Soutullo,Real Madrid,0.0,140
+1973/1974,xt_added_per_100_events,10,José Martínez Sánchez,Real Madrid,0.0,164
+2004/2005,progressive_passes_per_100_events,1,Óscar Montiel Marín,Albacete,16.260162601626014,123
+2004/2005,progressive_passes_per_100_events,2,Víctor Valdés Arribas,Barcelona,11.724137931034482,435
+2004/2005,progressive_passes_per_100_events,3,David García De La Cruz,Espanyol,9.565217391304348,115
+2004/2005,progressive_passes_per_100_events,4,Francisco Peña Romero,Albacete,7.4074074074074066,243
+2004/2005,progressive_passes_per_100_events,5,Idriss Carlos Kameni,Espanyol,6.9306930693069315,101
+2004/2005,progressive_passes_per_100_events,6,Thiago Motta,Barcelona,6.870229007633588,131
+2004/2005,progressive_passes_per_100_events,7,Oleguer Presas Renom,Barcelona,6.47279549718574,1066
+2004/2005,progressive_passes_per_100_events,8,David Sánchez Rodríguez,Albacete,6.329113924050633,158
+2004/2005,progressive_passes_per_100_events,9,Rafael Márquez Álvarez,Barcelona,5.866425992779783,1108
+2004/2005,progressive_passes_per_100_events,10,José Romero Urtasun,Osasuna,5.405405405405405,111
+2004/2005,progressive_carries_per_100_events,1,Iván De la Peña López,Espanyol,3.361344537815126,119
+2004/2005,progressive_carries_per_100_events,2,Juliano Haus Belletti,Barcelona,2.909090909090909,1100
+2004/2005,progressive_carries_per_100_events,3,David Sánchez Rodríguez,Albacete,2.5316455696202533,158
+2004/2005,progressive_carries_per_100_events,4,Ludovic Giuly,Barcelona,2.247191011235955,356
+2004/2005,progressive_carries_per_100_events,5,Francisco Peña Romero,Albacete,2.05761316872428,243
+2004/2005,progressive_carries_per_100_events,6,Xavier Hernández Creus,Barcelona,1.688048615800135,1481
+2004/2005,progressive_carries_per_100_events,7,Ronaldo de Assis Moreira,Barcelona,1.6862170087976538,1364
+2004/2005,progressive_carries_per_100_events,8,Lionel Andrés Messi Cuccittini,Barcelona,1.675977653631285,179
+2004/2005,progressive_carries_per_100_events,9,Oleguer Presas Renom,Barcelona,1.594746716697936,1066
+2004/2005,progressive_carries_per_100_events,10,Damià Abella Pérez,Barcelona,1.593625498007968,251
+2004/2005,shots_per_100_events,1,Lionel Andrés Messi Cuccittini,Barcelona,3.35195530726257,179
+2004/2005,shots_per_100_events,2,Samuel Eto''o Fils,Barcelona,2.6474127557160045,831
+2004/2005,shots_per_100_events,3,Mark Dennis González Hoffmann,Albacete,2.262443438914027,221
+2004/2005,shots_per_100_events,4,Mauricio Roberto Pochettino Trossero,Espanyol,1.7391304347826086,115
+2004/2005,shots_per_100_events,5,Iván De la Peña López,Espanyol,1.680672268907563,119
+2004/2005,shots_per_100_events,6,Ronaldo de Assis Moreira,Barcelona,1.6129032258064515,1364
+2004/2005,shots_per_100_events,7,"Antonio Pacheco D""Agosti",Albacete,1.2539184952978055,319
+2004/2005,shots_per_100_events,8,Ludovic Giuly,Barcelona,1.1235955056179776,356
+2004/2005,shots_per_100_events,9,Victoriano Rivas Álvaro,Getafe,1.0,100
+2004/2005,shots_per_100_events,10,Mario Gutiérrez Cotelo,Getafe,0.9615384615384616,208
+2004/2005,xg_per_100_events,1,Samuel Eto''o Fils,Barcelona,0.34888752891696756,831
+2004/2005,xg_per_100_events,2,Lionel Andrés Messi Cuccittini,Barcelona,0.3211786960893855,179
+2004/2005,xg_per_100_events,3,"Antonio Pacheco D""Agosti",Albacete,0.2960237326018809,319
+2004/2005,xg_per_100_events,4,Mauricio Roberto Pochettino Trossero,Espanyol,0.22457755304347826,115
+2004/2005,xg_per_100_events,5,Ludovic Giuly,Barcelona,0.16951178483146065,356
+2004/2005,xg_per_100_events,6,Ronaldo de Assis Moreira,Barcelona,0.15651233476539586,1364
+2004/2005,xg_per_100_events,7,Mark Dennis González Hoffmann,Albacete,0.1548505109049774,221
+2004/2005,xg_per_100_events,8,Victoriano Rivas Álvaro,Getafe,0.13607468,100
+2004/2005,xg_per_100_events,9,Andrés Iniesta Luján,Barcelona,0.07855188158116064,1189
+2004/2005,xg_per_100_events,10,Felix Dja Ettien Yohou,Levante UD,0.06333710655737705,122
+2004/2005,xt_added_per_100_events,1,Mauricio Roberto Pochettino Trossero,Espanyol,0.1315904884871069,115
+2004/2005,xt_added_per_100_events,2,Mikel Aguirregomezkorta Larrea,Albacete,0.07092084332555565,104
+2004/2005,xt_added_per_100_events,3,Ángel Manuel Vivar Dorado,Getafe,0.04505491015217038,128
+2004/2005,xt_added_per_100_events,4,Óscar Montiel Marín,Albacete,0.03551885907306247,123
+2004/2005,xt_added_per_100_events,5,David Belenguer Reverter,Getafe,0.03498405024626225,100
+2004/2005,xt_added_per_100_events,6,Mark Dennis González Hoffmann,Albacete,0.031959272125706165,221
+2004/2005,xt_added_per_100_events,7,Gaspar Gálvez Burgos,Albacete,0.026522673781197638,201
+2004/2005,xt_added_per_100_events,8,David Sánchez Rodríguez,Albacete,0.025464928271764727,158
+2004/2005,xt_added_per_100_events,9,"Antonio Pacheco D""Agosti",Albacete,0.023174083441783455,319
+2004/2005,xt_added_per_100_events,10,Jaime Sánchez Fernández,Albacete,0.022467264341742323,126
+2005/2006,progressive_passes_per_100_events,1,Alejandro Varela López,Cádiz,16.666666666666664,114
+2005/2006,progressive_passes_per_100_events,2,Víctor Valdés Arribas,Barcelona,12.595419847328243,1048
+2005/2006,progressive_passes_per_100_events,3,Juan Alberto Andreu Alvarado,Real Betis,11.538461538461538,104
+2005/2006,progressive_passes_per_100_events,4,Didier Domi,Espanyol,8.411214953271028,107
+2005/2006,progressive_passes_per_100_events,5,Oscar López Hernández,Real Betis,6.944444444444445,144
+2005/2006,progressive_passes_per_100_events,6,Rafael Márquez Álvarez,Barcelona,6.610299769408147,2602
+2005/2006,progressive_passes_per_100_events,7,Andrés José Fleurquin Rubio,Cádiz,6.451612903225806,155
+2005/2006,progressive_passes_per_100_events,8,Pablo Pinillos Caro,Racing Santander,5.88235294117647,102
+2005/2006,progressive_passes_per_100_events,9,Alberto Rivera Pizarro,Real Betis,5.851063829787234,188
+2005/2006,progressive_passes_per_100_events,10,Joaquín Sánchez Rodríguez,Real Betis,5.747126436781609,174
+2005/2006,progressive_carries_per_100_events,1,Joaquín Sánchez Rodríguez,Real Betis,4.597701149425287,174
+2005/2006,progressive_carries_per_100_events,2,Juan Alberto Andreu Alvarado,Real Betis,3.8461538461538463,104
+2005/2006,progressive_carries_per_100_events,3,Óscar Serrano Rodriguez,Racing Santander,3.5398230088495577,113
+2005/2006,progressive_carries_per_100_events,4,Rafael Márquez Álvarez,Barcelona,2.2674865488086087,2602
+2005/2006,progressive_carries_per_100_events,5,Lionel Andrés Messi Cuccittini,Barcelona,2.0408163265306123,2107
+2005/2006,progressive_carries_per_100_events,6,Santiago Ezquerro Marín,Barcelona,1.9801980198019802,101
+2005/2006,progressive_carries_per_100_events,7,Ludovic Giuly,Barcelona,1.8475750577367205,866
+2005/2006,progressive_carries_per_100_events,8,Anderson Luís de Souza,Barcelona,1.7769002961500493,3039
+2005/2006,progressive_carries_per_100_events,9,Alejandro Varela López,Cádiz,1.7543859649122806,114
+2005/2006,progressive_carries_per_100_events,10,Ronaldo de Assis Moreira,Barcelona,1.7342739564961789,3402
+2005/2006,shots_per_100_events,1,Fernando Llorente Torres,Athletic Club,4.716981132075472,106
+2005/2006,shots_per_100_events,2,Henrik Larsson,Barcelona,3.0666666666666664,750
+2005/2006,shots_per_100_events,3,Fernando José Torres Sanz,Atlético Madrid,2.73224043715847,183
+2005/2006,shots_per_100_events,4,Ludovic Giuly,Barcelona,2.655889145496536,866
+2005/2006,shots_per_100_events,5,Samuel Eto''o Fils,Barcelona,2.5854513584574934,2282
+2005/2006,shots_per_100_events,6,Fredson Câmara Pereira,Espanyol,2.34375,128
+2005/2006,shots_per_100_events,7,Jonathan Sesma González,Cádiz,1.9736842105263157,152
+2005/2006,shots_per_100_events,8,Lionel Andrés Messi Cuccittini,Barcelona,1.8035121025154248,2107
+2005/2006,shots_per_100_events,9,Sávio Bortolini Pimentel,Real Zaragoza,1.7543859649122806,171
+2005/2006,shots_per_100_events,10,Luciano Martín Galletti,Atlético Madrid,1.7543859649122806,171
+2005/2006,xg_per_100_events,1,Henrik Larsson,Barcelona,0.7983061668,750
+2005/2006,xg_per_100_events,2,Maximiliano Rubén Rodríguez,Atlético Madrid,0.7823371788617886,123
+2005/2006,xg_per_100_events,3,Fernando Llorente Torres,Athletic Club,0.6447580047169812,106
+2005/2006,xg_per_100_events,4,Frédéric Oumar Kanouté,Sevilla,0.43952150153846153,195
+2005/2006,xg_per_100_events,5,Ludovic Giuly,Barcelona,0.42641268718244807,866
+2005/2006,xg_per_100_events,6,Fernando José Torres Sanz,Atlético Madrid,0.4238792510928962,183
+2005/2006,xg_per_100_events,7,Samuel Eto''o Fils,Barcelona,0.4002803057230499,2282
+2005/2006,xg_per_100_events,8,Valmiro Lópes Rocha,Osasuna,0.36791770491803283,122
+2005/2006,xg_per_100_events,9,Jonathan Sesma González,Cádiz,0.2968072125,152
+2005/2006,xg_per_100_events,10,Luís Eduardo Schmidt,Real Betis,0.2673248796992482,133
+2005/2006,xt_added_per_100_events,1,Iván De la Peña López,Espanyol,0.14638398361174965,122
+2005/2006,xt_added_per_100_events,2,Daniel Martín Alexandre,Real Betis,0.10936584046036828,100
+2005/2006,xt_added_per_100_events,3,Enrique Fernando Ortiz Moruno,Cádiz,0.09928432432230662,174
+2005/2006,xt_added_per_100_events,4,Luís Eduardo Schmidt,Real Betis,0.08803790710550041,133
+2005/2006,xt_added_per_100_events,5,David Coromina Pararols,Deportivo Alavés,0.0599969113703014,100
+2005/2006,xt_added_per_100_events,6,Alejandro Varela López,Cádiz,0.04459833589932799,114
+2005/2006,xt_added_per_100_events,7,Ludovic Giuly,Barcelona,0.03786987264128007,866
+2005/2006,xt_added_per_100_events,8,Pablo Pinillos Caro,Racing Santander,0.031997796495988516,102
+2005/2006,xt_added_per_100_events,9,Henrik Larsson,Barcelona,0.025840004114408996,750
+2005/2006,xt_added_per_100_events,10,Santiago Ezquerro Marín,Barcelona,0.02494554876550234,101
+2006/2007,progressive_passes_per_100_events,1,Andrés Palop Cervera,Sevilla,22.5,160
+2006/2007,progressive_passes_per_100_events,2,Dudú Aouate,RC Deportivo La Coruña,16.296296296296298,135
+2006/2007,progressive_passes_per_100_events,3,Juan Manuel Delgado Moreno,RC Deportivo La Coruña,15.384615384615385,104
+2006/2007,progressive_passes_per_100_events,4,David Castedo Escudero,Sevilla,13.91304347826087,115
+2006/2007,progressive_passes_per_100_events,5,Pedro Mario Álvarez Abrante,Recreativo Huelva,13.861386138613863,101
+2006/2007,progressive_passes_per_100_events,6,Francisco Javier Vicente Navarro,Sevilla,13.333333333333334,120
+2006/2007,progressive_passes_per_100_events,7,Iñaki Descarga Retegi,Levante UD,12.871287128712872,101
+2006/2007,progressive_passes_per_100_events,8,Rubén Martín Pulido,Getafe,12.8,125
+2006/2007,progressive_passes_per_100_events,9,Iker Casillas Fernández,Real Madrid,12.5,128
+2006/2007,progressive_passes_per_100_events,10,Alberto Lopo García,RC Deportivo La Coruña,11.428571428571429,175
+2006/2007,progressive_carries_per_100_events,1,Fabián Larry Estoyanoff Poggio,RC Deportivo La Coruña,5.9760956175298805,251
+2006/2007,progressive_carries_per_100_events,2,Adriano Correia Claro,Sevilla,5.714285714285714,210
+2006/2007,progressive_carries_per_100_events,3,Gustavo Adrián López Pablo,Celta Vigo,5.185185185185185,135
+2006/2007,progressive_carries_per_100_events,4,Daniel Alves da Silva,Sevilla,5.0691244239631335,434
+2006/2007,progressive_carries_per_100_events,5,Francisco Javier Vicente Navarro,Sevilla,5.0,120
+2006/2007,progressive_carries_per_100_events,6,Cosmin Marius Contra,Getafe,4.022988505747127,174
+2006/2007,progressive_carries_per_100_events,7,Róbson de Souza,Real Madrid,3.8327526132404177,287
+2006/2007,progressive_carries_per_100_events,8,Rahamat Riga Mustapha,Levante UD,3.7037037037037033,135
+2006/2007,progressive_carries_per_100_events,9,Diego Camacho Quesada,Levante UD,3.4782608695652173,115
+2006/2007,progressive_carries_per_100_events,10,Antonio Puerta Pérez,Sevilla,3.361344537815126,119
+2006/2007,shots_per_100_events,1,Raúl Tamudo Montero,Espanyol,5.172413793103448,116
+2006/2007,shots_per_100_events,2,Ruud van Nistelrooy,Real Madrid,4.6875,256
+2006/2007,shots_per_100_events,3,Iván Sánchez Rico Soto,RC Deportivo La Coruña,3.827751196172249,209
+2006/2007,shots_per_100_events,4,Javier García Portillo,Gimnàstic Tarragona,3.7383177570093453,107
+2006/2007,shots_per_100_events,5,Fernando José Torres Sanz,Atlético Madrid,3.314917127071823,181
+2006/2007,shots_per_100_events,6,Sávio Bortolini Pimentel,Real Sociedad,2.9629629629629632,135
+2006/2007,shots_per_100_events,7,Sergio García De La Fuente,Real Zaragoza,2.7027027027027026,111
+2006/2007,shots_per_100_events,8,Sergio González Soriano,RC Deportivo La Coruña,2.6490066225165565,151
+2006/2007,shots_per_100_events,9,Eiður Smári Guðjohnsen,Barcelona,2.553191489361702,705
+2006/2007,shots_per_100_events,10,Samuel Eto''o Fils,Barcelona,2.4501225061253065,2857
+2006/2007,xg_per_100_events,1,Ruud van Nistelrooy,Real Madrid,0.7690823156250001,256
+2006/2007,xg_per_100_events,2,Raúl Tamudo Montero,Espanyol,0.7278305775862068,116
+2006/2007,xg_per_100_events,3,João Fernando Nelo,Celta Vigo,0.5694722666666667,105
+2006/2007,xg_per_100_events,4,Jonás Manuel Gutiérrez,Mallorca,0.5615992493150685,146
+2006/2007,xg_per_100_events,5,Gabriel Alejandro Milito,Real Zaragoza,0.4587853161764705,204
+2006/2007,xg_per_100_events,6,Javier Pedro Saviola Fernández,Barcelona,0.44198220127737226,548
+2006/2007,xg_per_100_events,7,Frédéric Oumar Kanouté,Sevilla,0.40410924234234236,333
+2006/2007,xg_per_100_events,8,Samuel Eto''o Fils,Barcelona,0.3545468912950648,2857
+2006/2007,xg_per_100_events,9,Eiður Smári Guðjohnsen,Barcelona,0.3345444919148936,705
+2006/2007,xg_per_100_events,10,Fabián Larry Estoyanoff Poggio,RC Deportivo La Coruña,0.31668835219123503,251
+2006/2007,xt_added_per_100_events,1,Antonio Puerta Pérez,Sevilla,0.08472140768028358,119
+2006/2007,xt_added_per_100_events,2,Sávio Bortolini Pimentel,Real Sociedad,0.07267033950210029,135
+2006/2007,xt_added_per_100_events,3,Joan Verdú Fernández,RC Deportivo La Coruña,0.06883645074136995,362
+2006/2007,xt_added_per_100_events,4,Juan Manuel Gómez Sánchez,Recreativo Huelva,0.062276563087577244,102
+2006/2007,xt_added_per_100_events,5,Rahamat Riga Mustapha,Levante UD,0.058309379234138294,135
+2006/2007,xt_added_per_100_events,6,Fabián Larry Estoyanoff Poggio,RC Deportivo La Coruña,0.057573457131934506,251
+2006/2007,xt_added_per_100_events,7,Raúl Albiol i Tortajada,Valencia,0.05733354920256492,134
+2006/2007,xt_added_per_100_events,8,Diego Camacho Quesada,Levante UD,0.05569116184101678,115
+2006/2007,xt_added_per_100_events,9,Jose Luis Martí Soler,Sevilla,0.047786276951158634,175
+2006/2007,xt_added_per_100_events,10,João Fernando Nelo,Celta Vigo,0.04411779351484797,105
+2007/2008,progressive_passes_per_100_events,1,David Cortés Caballero,Getafe,13.761467889908257,109
+2007/2008,progressive_passes_per_100_events,2,Marc Torrejón Moya,Espanyol,13.20754716981132,159
+2007/2008,progressive_passes_per_100_events,3,Manuel Pablo García Díaz,RC Deportivo La Coruña,12.82051282051282,117
+2007/2008,progressive_passes_per_100_events,4,Francisco Puñal Martínez,Osasuna,12.173913043478262,115
+2007/2008,progressive_passes_per_100_events,5,Pablo Pinillos Caro,Racing Santander,11.570247933884298,121
+2007/2008,progressive_passes_per_100_events,6,Stéphane Jean François Pignol,Real Murcia CF,11.304347826086957,115
+2007/2008,progressive_passes_per_100_events,7,Daniel Jarque Gonzalez,Espanyol,10.471204188481675,191
+2007/2008,progressive_passes_per_100_events,8,Christian Abbiati,Atlético Madrid,10.416666666666668,144
+2007/2008,progressive_passes_per_100_events,9,Javier Rodríguez Venta,Villarreal,10.0,140
+2007/2008,progressive_passes_per_100_events,10,Álvaro Mejía Pérez,Real Murcia CF,9.937888198757763,161
+2007/2008,progressive_carries_per_100_events,1,Pablo Pinillos Caro,Racing Santander,6.6115702479338845,121
+2007/2008,progressive_carries_per_100_events,2,Daniel Aquino Pintos,Real Murcia CF,5.932203389830509,118
+2007/2008,progressive_carries_per_100_events,3,Óscar Serrano Rodriguez,Racing Santander,5.633802816901409,213
+2007/2008,progressive_carries_per_100_events,4,Clemente Juan Rodríguez,Espanyol,5.517241379310345,145
+2007/2008,progressive_carries_per_100_events,5,José Antonio Reyes Calderón,Atlético Madrid,5.454545454545454,110
+2007/2008,progressive_carries_per_100_events,6,Manuel Pablo García Díaz,RC Deportivo La Coruña,5.128205128205128,117
+2007/2008,progressive_carries_per_100_events,7,Marcelo Vieira da Silva Júnior,Real Madrid,4.761904761904762,126
+2007/2008,progressive_carries_per_100_events,8,Joan Capdevila Méndez,Villarreal,4.580152671755725,131
+2007/2008,progressive_carries_per_100_events,9,Marc Torrejón Moya,Espanyol,4.40251572327044,159
+2007/2008,progressive_carries_per_100_events,10,Pablo Hernández Domínguez,Getafe,4.316546762589928,139
+2007/2008,shots_per_100_events,1,Diego Alberto Milito,Real Zaragoza,4.375,160
+2007/2008,shots_per_100_events,2,Diego Ángel Capel Trinidad,Sevilla,4.0,100
+2007/2008,shots_per_100_events,3,Arjen Robben,Real Madrid,3.8461538461538463,130
+2007/2008,shots_per_100_events,4,Ricardo de Oliveira,Real Zaragoza,3.4782608695652173,115
+2007/2008,shots_per_100_events,5,Ikechukwu Uche,Getafe,2.9940119760479043,167
+2007/2008,shots_per_100_events,6,Markel Susaeta Laskurain,Athletic Club,2.9787234042553195,235
+2007/2008,shots_per_100_events,7,Iván Daniel Alonso Vallejo,Real Murcia CF,2.923976608187134,171
+2007/2008,shots_per_100_events,8,Pierre Achille Webó Kouamo,Mallorca,2.857142857142857,140
+2007/2008,shots_per_100_events,9,Óscar Serrano Rodriguez,Racing Santander,2.8169014084507045,213
+2007/2008,shots_per_100_events,10,Daniel González Güiza,Mallorca,2.7777777777777777,108
+2007/2008,xg_per_100_events,1,Diego Alberto Milito,Real Zaragoza,0.8866959493750002,160
+2007/2008,xg_per_100_events,2,Diego Ángel Capel Trinidad,Sevilla,0.872857428,100
+2007/2008,xg_per_100_events,3,Marcos Antonio Senna da Silva,Villarreal,0.721918711790393,229
+2007/2008,xg_per_100_events,4,Iván Daniel Alonso Vallejo,Real Murcia CF,0.6434222649122807,171
+2007/2008,xg_per_100_events,5,Samuel Eto''o Fils,Barcelona,0.4231852281967213,1525
+2007/2008,xg_per_100_events,6,Francisco Jiménez Tejada,RC Deportivo La Coruña,0.37384223015873014,126
+2007/2008,xg_per_100_events,7,Diego Forlán Corazo,Atlético Madrid,0.3705780282051282,234
+2007/2008,xg_per_100_events,8,Rahamat Riga Mustapha,Levante UD,0.34328378988326846,257
+2007/2008,xg_per_100_events,9,Frédéric Oumar Kanouté,Sevilla,0.33567052519083973,262
+2007/2008,xg_per_100_events,10,Florent Sinama-Pongolle,Recreativo Huelva,0.29472983984375,256
+2007/2008,xt_added_per_100_events,1,Santiago Wilmer Acasiete Ariadela,Almería,0.1192274898428805,127
+2007/2008,xt_added_per_100_events,2,Enrique de Lucas Martínez,Real Murcia CF,0.10122327142914889,176
+2007/2008,xt_added_per_100_events,3,Carlos García Badías,Almería,0.07419033194710378,135
+2007/2008,xt_added_per_100_events,4,Daniel Aquino Pintos,Real Murcia CF,0.07133148625731833,118
+2007/2008,xt_added_per_100_events,5,Francisco Puñal Martínez,Osasuna,0.06810640862552428,115
+2007/2008,xt_added_per_100_events,6,Juan Francisco Torres Belén,Osasuna,0.06121288126957005,129
+2007/2008,xt_added_per_100_events,7,Jonathan Sesma González,Real Valladolid,0.04865878208047782,147
+2007/2008,xt_added_per_100_events,8,José Maria Gutiérrez Hernández,Real Madrid,0.046334630541125174,165
+2007/2008,xt_added_per_100_events,9,Francisco Peña Romero,Real Murcia CF,0.042977970046568795,152
+2007/2008,xt_added_per_100_events,10,Javier Camuñas Gallego,Recreativo Huelva,0.042107113024865535,262
+2008/2009,progressive_passes_per_100_events,1,Sergio Asenjo Andrés,Real Valladolid,14.5985401459854,137
+2008/2009,progressive_passes_per_100_events,2,Víctor Valdés Arribas,Barcelona,14.45587439090417,1847
+2008/2009,progressive_passes_per_100_events,3,Javier Calleja Revilla,Málaga,13.008130081300814,123
+2008/2009,progressive_passes_per_100_events,4,Alberto Marcos Rey,Real Valladolid,9.95475113122172,221
+2008/2009,progressive_passes_per_100_events,5,José Martín Cáceres Silva,Barcelona,9.430051813471502,965
+2008/2009,progressive_passes_per_100_events,6,Borja Fernández Fernández,Real Valladolid,9.022556390977442,133
+2008/2009,progressive_passes_per_100_events,7,Jesús Gámez Duarte,Málaga,8.88888888888889,225
+2008/2009,progressive_passes_per_100_events,8,Gerard Piqué Bernabéu,Barcelona,8.188446438586652,3566
+2008/2009,progressive_passes_per_100_events,9,Iago Bouzón Amodeo,Recreativo Huelva,7.857142857142857,140
+2008/2009,progressive_passes_per_100_events,10,Rafael Márquez Álvarez,Barcelona,7.819044959508517,3581
+2008/2009,progressive_carries_per_100_events,1,Andoni Iraola Sagarna,Athletic Club,3.7037037037037033,135
+2008/2009,progressive_carries_per_100_events,2,Cristian Hidalgo González,RC Deportivo La Coruña,3.571428571428571,112
+2008/2009,progressive_carries_per_100_events,3,Simão Pedro Fonseca Sabrosa,Atlético Madrid,3.2432432432432434,185
+2008/2009,progressive_carries_per_100_events,4,Juan Francisco Torres Belén,Osasuna,3.1446540880503147,159
+2008/2009,progressive_carries_per_100_events,5,Gerard Piqué Bernabéu,Barcelona,3.0005608524957936,3566
+2008/2009,progressive_carries_per_100_events,6,José Martín Cáceres Silva,Barcelona,2.901554404145078,965
+2008/2009,progressive_carries_per_100_events,7,Markel Susaeta Laskurain,Athletic Club,2.803738317757009,107
+2008/2009,progressive_carries_per_100_events,8,Rafael Márquez Álvarez,Barcelona,2.764590896397654,3581
+2008/2009,progressive_carries_per_100_events,9,Luis Morán Sánchez,Sporting Gijón,2.727272727272727,110
+2008/2009,progressive_carries_per_100_events,10,Pedro López Muñoz,Real Valladolid,2.681992337164751,261
+2008/2009,shots_per_100_events,1,Luís Fabiano Clemente,Sevilla,5.042016806722689,119
+2008/2009,shots_per_100_events,2,Diego Forlán Corazo,Atlético Madrid,3.0303030303030303,165
+2008/2009,shots_per_100_events,3,Maximiliano Rubén Rodríguez,Atlético Madrid,3.0120481927710845,166
+2008/2009,shots_per_100_events,4,Francisco José Maldonado Collantes,Sporting Gijón,2.9702970297029703,101
+2008/2009,shots_per_100_events,5,Sergio Leonel Agüero del Castillo,Atlético Madrid,2.941176470588235,272
+2008/2009,shots_per_100_events,6,Bojan Krkíc Pérez,Barcelona,2.865329512893983,698
+2008/2009,shots_per_100_events,7,Samuel Eto''o Fils,Barcelona,2.7323737496950473,4099
+2008/2009,shots_per_100_events,8,Thierry Henry,Barcelona,2.677165354330709,3175
+2008/2009,shots_per_100_events,9,David Villa Sánchez,Valencia,2.4390243902439024,246
+2008/2009,shots_per_100_events,10,Jonathan Pereira Rodríguez,Racing Santander,2.4096385542168677,166
+2008/2009,xg_per_100_events,1,Diego Forlán Corazo,Atlético Madrid,0.8344753115151515,165
+2008/2009,xg_per_100_events,2,Nikola Žigić,Racing Santander,0.6741578552845527,123
+2008/2009,xg_per_100_events,3,Joseba Llorente Etxarri,Villarreal,0.6085951666666667,144
+2008/2009,xg_per_100_events,4,Samuel Eto''o Fils,Barcelona,0.5381788084923153,4099
+2008/2009,xg_per_100_events,5,Sebastián Ricardo Nayar,Recreativo Huelva,0.4607164414285715,105
+2008/2009,xg_per_100_events,6,Luís Fabiano Clemente,Sevilla,0.4482969823529412,119
+2008/2009,xg_per_100_events,7,Sergio Leonel Agüero del Castillo,Atlético Madrid,0.41324680882352943,272
+2008/2009,xg_per_100_events,8,Iván De la Peña López,Espanyol,0.40932534126984127,126
+2008/2009,xg_per_100_events,9,Thierry Henry,Barcelona,0.376882094976378,3175
+2008/2009,xg_per_100_events,10,Ricardo de Oliveira,Real Betis,0.3406768352,125
+2008/2009,xt_added_per_100_events,1,Johnny Heitinga,Atlético Madrid,0.12877801719634066,251
+2008/2009,xt_added_per_100_events,2,Alain Nef,Recreativo Huelva,0.11224545053784371,115
+2008/2009,xt_added_per_100_events,3,Carlos Gurpegi Nausia,Athletic Club,0.11142230725468893,107
+2008/2009,xt_added_per_100_events,4,Hernán Darío Pellerano,Almería,0.08275511966646584,109
+2008/2009,xt_added_per_100_events,5,Simão Pedro Fonseca Sabrosa,Atlético Madrid,0.07775315909057531,185
+2008/2009,xt_added_per_100_events,6,David Cortés Caballero,Getafe,0.07704295499909261,168
+2008/2009,xt_added_per_100_events,7,José Manuel Casado Bizcocho,Recreativo Huelva,0.07148145564202575,119
+2008/2009,xt_added_per_100_events,8,Iago Bouzón Amodeo,Recreativo Huelva,0.06509891926966521,140
+2008/2009,xt_added_per_100_events,9,Sebastián Ricardo Nayar,Recreativo Huelva,0.060550392940166724,105
+2008/2009,xt_added_per_100_events,10,Francisco Javier Yeste Navarro,Athletic Club,0.05895731504070007,150
+2009/2010,progressive_passes_per_100_events,1,Ricardo López Felipe,Osasuna,15.432098765432098,162
+2009/2010,progressive_passes_per_100_events,2,Renan Brito Soares,Xerez,12.195121951219512,123
+2009/2010,progressive_passes_per_100_events,3,Sergio Aragoneses Almeida,Tenerife,10.077519379844961,129
+2009/2010,progressive_passes_per_100_events,4,Gustavo Adolfo Munúa Vera,Málaga,9.722222222222223,144
+2009/2010,progressive_passes_per_100_events,5,Gorka Iraizoz Moreno,Athletic Club,9.644670050761421,197
+2009/2010,progressive_passes_per_100_events,6,Ignacio Monreal Eraso,Osasuna,9.137055837563452,197
+2009/2010,progressive_passes_per_100_events,7,Víctor Valdés Arribas,Barcelona,9.0233186887462,2959
+2009/2010,progressive_passes_per_100_events,8,Ezequiel Marcelo Garay,Real Madrid,8.391608391608392,143
+2009/2010,progressive_passes_per_100_events,9,César Sánchez Domínguez,Valencia,7.462686567164178,201
+2009/2010,progressive_passes_per_100_events,10,Manuel Torres Caturla,Málaga,7.4074074074074066,162
+2009/2010,progressive_carries_per_100_events,1,Juan Francisco Torres Belén,Osasuna,4.424778761061947,226
+2009/2010,progressive_carries_per_100_events,2,Renan Brito Soares,Xerez,3.2520325203252036,123
+2009/2010,progressive_carries_per_100_events,3,Rafael Márquez Álvarez,Barcelona,3.0851063829787235,1880
+2009/2010,progressive_carries_per_100_events,4,Gorka Iraizoz Moreno,Athletic Club,3.0456852791878175,197
+2009/2010,progressive_carries_per_100_events,5,Gerard Piqué Bernabéu,Barcelona,2.7982026143790852,4896
+2009/2010,progressive_carries_per_100_events,6,Miguel Flaño Bezunartea,Osasuna,2.7027027027027026,111
+2009/2010,progressive_carries_per_100_events,7,Jesús Gámez Duarte,Málaga,2.608695652173913,115
+2009/2010,progressive_carries_per_100_events,8,Dídac Vilá Rosselló,Espanyol,2.608695652173913,115
+2009/2010,progressive_carries_per_100_events,9,Sérgio Paulo Barbosa Valente,Málaga,2.6058631921824107,307
+2009/2010,progressive_carries_per_100_events,10,Sergio Leonel Agüero del Castillo,Atlético Madrid,2.564102564102564,312
+2009/2010,shots_per_100_events,1,Roberto Soldado Rillo,Getafe,3.875968992248062,258
+2009/2010,shots_per_100_events,2,Pedro León Sánchez Gil,Getafe,3.4013605442176873,147
+2009/2010,shots_per_100_events,3,Vítor Hugo Gomes Passos,Real Valladolid,3.35195530726257,179
+2009/2010,shots_per_100_events,4,Aritz Aduriz Zubeldia,Mallorca,3.2520325203252036,123
+2009/2010,shots_per_100_events,5,Leandro Andrés Gioda,Xerez,2.631578947368421,114
+2009/2010,shots_per_100_events,6,Zlatan Ibrahimović,Barcelona,2.60596546310832,3185
+2009/2010,shots_per_100_events,7,Ángel Javier Arizmendi de Lucas,Real Zaragoza,2.5773195876288657,194
+2009/2010,shots_per_100_events,8,Mate Bilić,Sporting Gijón,2.5423728813559325,118
+2009/2010,shots_per_100_events,9,Frédéric Oumar Kanouté,Sevilla,2.5210084033613445,119
+2009/2010,shots_per_100_events,10,Luís Fabiano Clemente,Sevilla,2.479338842975207,121
+2009/2010,xg_per_100_events,1,Roberto Soldado Rillo,Getafe,0.5671018252713178,258
+2009/2010,xg_per_100_events,2,Alberto Mateus Contreiras Gonçalves,Real Valladolid,0.5469699603174603,126
+2009/2010,xg_per_100_events,3,Frédéric Oumar Kanouté,Sevilla,0.5159506773109244,119
+2009/2010,xg_per_100_events,4,Pierre Achille Webó Kouamo,Mallorca,0.39401957627118644,118
+2009/2010,xg_per_100_events,5,Fernando Llorente Torres,Athletic Club,0.378235608,250
+2009/2010,xg_per_100_events,6,Zlatan Ibrahimović,Barcelona,0.35524538639874415,3185
+2009/2010,xg_per_100_events,7,Luís Fabiano Clemente,Sevilla,0.34801900413223136,121
+2009/2010,xg_per_100_events,8,Alejandro Alfaro Ligero,Tenerife,0.3313272550359712,278
+2009/2010,xg_per_100_events,9,Mate Bilić,Sporting Gijón,0.32508968593220344,118
+2009/2010,xg_per_100_events,10,Nilmar Honorato da Silva,Villarreal,0.29725951481481483,135
+2009/2010,xt_added_per_100_events,1,Juan Luis Hens Lorite,Tenerife,0.08870240853094133,162
+2009/2010,xt_added_per_100_events,2,Rubén Martín Pulido,Real Zaragoza,0.06231739651450478,103
+2009/2010,xt_added_per_100_events,3,Emiliano Daniel Armenteros,Xerez,0.05055808282993675,112
+2009/2010,xt_added_per_100_events,4,Miguel Flaño Bezunartea,Osasuna,0.046605373650162124,111
+2009/2010,xt_added_per_100_events,5,Luís Fabiano Clemente,Sevilla,0.043636706905010085,121
+2009/2010,xt_added_per_100_events,6,Juan Francisco Torres Belén,Osasuna,0.041067240603202396,226
+2009/2010,xt_added_per_100_events,7,Masoud Shojaei Soleimani,Osasuna,0.040991831539492304,162
+2009/2010,xt_added_per_100_events,8,Simão Pedro Fonseca Sabrosa,Atlético Madrid,0.03831876595556881,324
+2009/2010,xt_added_per_100_events,9,Sergio Leonel Agüero del Castillo,Atlético Madrid,0.037441025663135355,312
+2009/2010,xt_added_per_100_events,10,Jérémy Mathieu,Valencia,0.03668201776893885,136
+2010/2011,progressive_passes_per_100_events,1,Ricardo López Felipe,Osasuna,18.01801801801802,111
+2010/2011,progressive_passes_per_100_events,2,Víctor Valdés Arribas,Barcelona,12.139303482587065,2010
+2010/2011,progressive_passes_per_100_events,3,Laureano Sanabria Ruiz,RC Deportivo La Coruña,10.79136690647482,139
+2010/2011,progressive_passes_per_100_events,4,Ignacio Monreal Eraso,Osasuna,10.784313725490197,204
+2010/2011,progressive_passes_per_100_events,5,Vicente Guaita Panadero,Valencia,9.803921568627452,102
+2010/2011,progressive_passes_per_100_events,6,Miguel Flaño Bezunartea,Osasuna,9.67741935483871,124
+2010/2011,progressive_passes_per_100_events,7,José Manuel Pinto Colorado,Barcelona,9.668508287292818,362
+2010/2011,progressive_passes_per_100_events,8,Manuel Pablo García Díaz,RC Deportivo La Coruña,9.022556390977442,133
+2010/2011,progressive_passes_per_100_events,9,Juan Carlos Valerón Santana,RC Deportivo La Coruña,9.0,100
+2010/2011,progressive_passes_per_100_events,10,Dudú Aouate,Mallorca,8.51063829787234,141
+2010/2011,progressive_carries_per_100_events,1,Manuel Pablo García Díaz,RC Deportivo La Coruña,3.7593984962406015,133
+2010/2011,progressive_carries_per_100_events,2,Antonio Baltasar Doblas Santana,Real Zaragoza,3.731343283582089,134
+2010/2011,progressive_carries_per_100_events,3,Gerard Piqué Bernabéu,Barcelona,2.988387978142076,5856
+2010/2011,progressive_carries_per_100_events,4,Nélson Augusto Tomar Marcos,Osasuna,2.803738317757009,214
+2010/2011,progressive_carries_per_100_events,5,Xabier Prieto Argarate,Real Sociedad,2.788844621513944,251
+2010/2011,progressive_carries_per_100_events,6,Gabriel Alejandro Milito,Barcelona,2.74765003615329,1383
+2010/2011,progressive_carries_per_100_events,7,Damià Abella Pérez,Osasuna,2.631578947368421,114
+2010/2011,progressive_carries_per_100_events,8,Raúl Tamudo Montero,Real Sociedad,2.586206896551724,116
+2010/2011,progressive_carries_per_100_events,9,Jonathan de Guzmán,Mallorca,2.5210084033613445,238
+2010/2011,progressive_carries_per_100_events,10,Enrique Sola Clemente,Osasuna,2.4390243902439024,123
+2010/2011,shots_per_100_events,1,Ángel Javier Arizmendi de Lucas,Getafe,4.477611940298507,134
+2010/2011,shots_per_100_events,2,Cristiano Ronaldo dos Santos Aveiro,Real Madrid,3.484320557491289,287
+2010/2011,shots_per_100_events,3,Pablo Daniel Osvaldo,Espanyol,3.389830508474576,236
+2010/2011,shots_per_100_events,4,Manuel del Moral Fernández,Getafe,3.211009174311927,218
+2010/2011,shots_per_100_events,5,David Villa Sánchez,Barcelona,2.8851107676455436,3882
+2010/2011,shots_per_100_events,6,Jesús Navas González,Sevilla,2.7027027027027026,111
+2010/2011,shots_per_100_events,7,Raúl Tamudo Montero,Real Sociedad,2.586206896551724,116
+2010/2011,shots_per_100_events,8,Felipe Salvador Caicedo Corozo,Levante UD,2.4,125
+2010/2011,shots_per_100_events,9,Pierre Achille Webó Kouamo,Mallorca,2.3255813953488373,215
+2010/2011,shots_per_100_events,10,Manuel Jesús Arana Rodríguez,Racing Santander,2.307692307692308,130
+2010/2011,xg_per_100_events,1,Manuel del Moral Fernández,Getafe,0.5947098077981651,218
+2010/2011,xg_per_100_events,2,Ángel Javier Arizmendi de Lucas,Getafe,0.4884858798507463,134
+2010/2011,xg_per_100_events,3,Jesús Navas González,Sevilla,0.47184307747747745,111
+2010/2011,xg_per_100_events,4,Damià Abella Pérez,Osasuna,0.46867337543859644,114
+2010/2011,xg_per_100_events,5,Adrián López Álvarez,RC Deportivo La Coruña,0.4602964680851063,141
+2010/2011,xg_per_100_events,6,Felipe Salvador Caicedo Corozo,Levante UD,0.40386736799999995,125
+2010/2011,xg_per_100_events,7,Cristiano Ronaldo dos Santos Aveiro,Real Madrid,0.3964235174216028,287
+2010/2011,xg_per_100_events,8,David Sergio Trézéguet,Hércules,0.37653609636363633,220
+2010/2011,xg_per_100_events,9,Raúl Tamudo Montero,Real Sociedad,0.3720061439655173,116
+2010/2011,xg_per_100_events,10,Pablo Daniel Osvaldo,Espanyol,0.3694725595762712,236
+2010/2011,xt_added_per_100_events,1,Juan Daniel Forlín,Espanyol,0.27908716549990065,144
+2010/2011,xt_added_per_100_events,2,Henrique Adriano Buss,Racing Santander,0.18626763548214764,246
+2010/2011,xt_added_per_100_events,3,Marc Torrejón Moya,Racing Santander,0.171773974711546,208
+2010/2011,xt_added_per_100_events,4,Alexis Ruano Delgado,Sevilla,0.1631019814591452,103
+2010/2011,xt_added_per_100_events,5,Gary Alexis Medel Soto,Sevilla,0.10473094106196187,126
+2010/2011,xt_added_per_100_events,6,Christian Fernández Salas,Racing Santander,0.09285770169896589,148
+2010/2011,xt_added_per_100_events,7,Víctor Ruíz Torre,Espanyol,0.09202480547958694,146
+2010/2011,xt_added_per_100_events,8,Ángel Domingo López Ruano,Villarreal,0.08825626072146874,147
+2010/2011,xt_added_per_100_events,9,Daniel Alberto Díaz,Getafe,0.07864136843762574,185
+2010/2011,xt_added_per_100_events,10,José Raúl Baena Urdiales,Espanyol,0.07696338259804131,156
+2011/2012,progressive_passes_per_100_events,1,Víctor Valdés Arribas,Barcelona,13.818783616052958,2417
+2011/2012,progressive_passes_per_100_events,2,Juan Francisco Torres Belén,Atlético Madrid,11.403508771929824,114
+2011/2012,progressive_passes_per_100_events,3,Iker Casillas Fernández,Real Madrid,11.194029850746269,134
+2011/2012,progressive_passes_per_100_events,4,Andrés Eduardo Fernández Moreno,Osasuna,9.352517985611511,139
+2011/2012,progressive_passes_per_100_events,5,Gustavo Adolfo Munúa Vera,Levante UD,9.210526315789473,152
+2011/2012,progressive_passes_per_100_events,6,João Victor de Albuquerque Bruno,Mallorca,8.053691275167784,149
+2011/2012,progressive_passes_per_100_events,7,Carlos Jorge Neto Martins,Granada,7.352941176470589,136
+2011/2012,progressive_passes_per_100_events,8,Íñigo Martínez Berridi,Real Sociedad,7.333333333333333,150
+2011/2012,progressive_passes_per_100_events,9,Francisco Javier Chica Torres,Real Betis,7.086614173228346,127
+2011/2012,progressive_passes_per_100_events,10,Gerard Piqué Bernabéu,Barcelona,6.867099419200547,2927
+2011/2012,progressive_carries_per_100_events,1,Franco Zuculini,Real Zaragoza,7.8431372549019605,102
+2011/2012,progressive_carries_per_100_events,2,Adrián López Álvarez,Atlético Madrid,6.111111111111111,180
+2011/2012,progressive_carries_per_100_events,3,Cristian Tello Herrera,Barcelona,5.3708439897698215,782
+2011/2012,progressive_carries_per_100_events,4,Cristiano Ronaldo dos Santos Aveiro,Real Madrid,4.545454545454546,308
+2011/2012,progressive_carries_per_100_events,5,Gerard Piqué Bernabéu,Barcelona,3.3481380252818584,2927
+2011/2012,progressive_carries_per_100_events,6,Filipe Luís Kasmirski,Atlético Madrid,3.2520325203252036,123
+2011/2012,progressive_carries_per_100_events,7,Juan Isaac Cuenca López,Barcelona,3.0617051342439945,2123
+2011/2012,progressive_carries_per_100_events,8,Carlos Alberto Vela Garrido,Real Sociedad,2.803738317757009,107
+2011/2012,progressive_carries_per_100_events,9,Christian Fernández Salas,Racing Santander,2.7027027027027026,111
+2011/2012,progressive_carries_per_100_events,10,Emilio Nsue López,Mallorca,2.643171806167401,227
+2011/2012,shots_per_100_events,1,Cristiano Ronaldo dos Santos Aveiro,Real Madrid,4.220779220779221,308
+2011/2012,shots_per_100_events,2,Imanol Agirretxe Arruti,Real Sociedad,3.125,128
+2011/2012,shots_per_100_events,3,José Salomón Rondón Giménez,Málaga,2.6143790849673203,153
+2011/2012,shots_per_100_events,4,Cristian Tello Herrera,Barcelona,2.557544757033248,782
+2011/2012,shots_per_100_events,5,David Villa Sánchez,Barcelona,2.5241276911655532,1347
+2011/2012,shots_per_100_events,6,Ángel Lafita Castillo,Real Zaragoza,2.450980392156863,204
+2011/2012,shots_per_100_events,7,Ruud van Nistelrooy,Málaga,2.380952380952381,126
+2011/2012,shots_per_100_events,8,Sami Khedira,Real Madrid,2.307692307692308,130
+2011/2012,shots_per_100_events,9,Manuel del Moral Fernández,Sevilla,2.293577981651376,218
+2011/2012,shots_per_100_events,10,Rubén Castro Martín,Real Betis,2.135231316725979,281
+2011/2012,xg_per_100_events,1,Guilherme Magdalena Siqueira,Granada,0.6903083700440529,227
+2011/2012,xg_per_100_events,2,Dejan Lekić,Osasuna,0.6719448514851486,101
+2011/2012,xg_per_100_events,3,José Javier Barkero Saludes,Levante UD,0.5636690647482014,139
+2011/2012,xg_per_100_events,4,Rubén Castro Martín,Real Betis,0.5449761953736655,281
+2011/2012,xg_per_100_events,5,Sami Khedira,Real Madrid,0.5071525461538462,130
+2011/2012,xg_per_100_events,6,Ángel Lafita Castillo,Real Zaragoza,0.4726473769607843,204
+2011/2012,xg_per_100_events,7,Roberto Soldado Rillo,Valencia,0.4630317208121827,197
+2011/2012,xg_per_100_events,8,Imanol Agirretxe Arruti,Real Sociedad,0.460015203125,128
+2011/2012,xg_per_100_events,9,Álvaro Vázquez García,Espanyol,0.4478570041666667,144
+2011/2012,xg_per_100_events,10,Ruud van Nistelrooy,Málaga,0.4170260952380952,126
+2011/2012,xt_added_per_100_events,1,Emir Spahić,Sevilla,0.25160415727750735,109
+2011/2012,xt_added_per_100_events,2,Íñigo Martínez Berridi,Real Sociedad,0.2318758583897484,150
+2011/2012,xt_added_per_100_events,3,Adil Rami,Valencia,0.16273179033818905,257
+2011/2012,xt_added_per_100_events,4,Daniel Alberto Díaz,Getafe,0.15615051999253482,133
+2011/2012,xt_added_per_100_events,5,Borja Ekiza Imaz,Athletic Club,0.14053387178237703,152
+2011/2012,xt_added_per_100_events,6,Javier Martínez Aginaga,Athletic Club,0.13943910918332472,307
+2011/2012,xt_added_per_100_events,7,Carlos Martínez Díez,Real Sociedad,0.13303130934782703,116
+2011/2012,xt_added_per_100_events,8,Pablo Cendrós López,Mallorca,0.116605383345418,162
+2011/2012,xt_added_per_100_events,9,Víctor Ruíz Torre,Valencia,0.11499663861565171,255
+2011/2012,xt_added_per_100_events,10,Diego Mainz García,Granada,0.11369930640756903,201
+2012/2013,progressive_passes_per_100_events,1,Claudio Andrés Bravo Muñoz,Real Sociedad,16.546762589928058,139
+2012/2013,progressive_passes_per_100_events,2,Thibaut Courtois,Atlético Madrid,14.545454545454545,110
+2012/2013,progressive_passes_per_100_events,3,Andrés Eduardo Fernández Moreno,Osasuna,11.475409836065573,183
+2012/2013,progressive_passes_per_100_events,4,Víctor Valdés Arribas,Barcelona,10.114942528735632,1740
+2012/2013,progressive_passes_per_100_events,5,Alberto De La Bella Madureño,Real Sociedad,9.836065573770492,183
+2012/2013,progressive_passes_per_100_events,6,Antonio Rodríguez Martínez,Granada,9.03954802259887,177
+2012/2013,progressive_passes_per_100_events,7,Weligton Róbson Pena de Oliveira,Málaga,8.928571428571429,112
+2012/2013,progressive_passes_per_100_events,8,Martín Gastón Demichelis,Málaga,8.904109589041095,146
+2012/2013,progressive_passes_per_100_events,9,Adrián San Miguel del Castillo,Real Betis,8.88888888888889,135
+2012/2013,progressive_passes_per_100_events,10,Javier Alejandro Mascherano,Barcelona,8.106543138390272,3454
+2012/2013,progressive_carries_per_100_events,1,Odion Jude Ighalo,Granada,5.839416058394161,137
+2012/2013,progressive_carries_per_100_events,2,Alberto De La Bella Madureño,Real Sociedad,5.46448087431694,183
+2012/2013,progressive_carries_per_100_events,3,Roland Conde Lamah,Osasuna,4.848484848484849,165
+2012/2013,progressive_carries_per_100_events,4,Eliseu Pereira dos Santos,Málaga,3.8095238095238098,105
+2012/2013,progressive_carries_per_100_events,5,Adrián López Álvarez,Atlético Madrid,3.65296803652968,219
+2012/2013,progressive_carries_per_100_events,6,Gonzalo Castro Irizábal,Real Sociedad,3.535353535353535,198
+2012/2013,progressive_carries_per_100_events,7,Joaquín Sánchez Rodríguez,Málaga,3.4482758620689653,174
+2012/2013,progressive_carries_per_100_events,8,Emiliano Adrián Insúa Zapata,Atlético Madrid,3.278688524590164,122
+2012/2013,progressive_carries_per_100_events,9,Jorge Molina Vidal,Real Betis,3.1847133757961785,157
+2012/2013,progressive_carries_per_100_events,10,Michael Essien,Real Madrid,2.9197080291970803,137
+2012/2013,shots_per_100_events,1,Cristiano Ronaldo dos Santos Aveiro,Real Madrid,6.134969325153374,163
+2012/2013,shots_per_100_events,2,Jorge Molina Vidal,Real Betis,3.821656050955414,157
+2012/2013,shots_per_100_events,3,Gonzalo Castro Irizábal,Real Sociedad,3.535353535353535,198
+2012/2013,shots_per_100_events,4,Iago Aspas Juncal,Celta Vigo,3.3333333333333335,150
+2012/2013,shots_per_100_events,5,José Javier Barkero Saludes,Levante UD,3.289473684210526,152
+2012/2013,shots_per_100_events,6,Alhassane Bangoura,Rayo Vallecano,2.7522935779816518,109
+2012/2013,shots_per_100_events,7,Diego Roberto Godín Leal,Atlético Madrid,2.7210884353741496,147
+2012/2013,shots_per_100_events,8,Radamel Falcao García Zárate,Atlético Madrid,2.7149321266968327,221
+2012/2013,shots_per_100_events,9,Iván Sánchez Rico Soto,RC Deportivo La Coruña,2.608695652173913,115
+2012/2013,shots_per_100_events,10,Álvaro González Soberón,Real Zaragoza,2.3622047244094486,127
+2012/2013,xg_per_100_events,1,José Javier Barkero Saludes,Levante UD,0.9221349855263159,152
+2012/2013,xg_per_100_events,2,Odion Jude Ighalo,Granada,0.6136412189781022,137
+2012/2013,xg_per_100_events,3,Karim Benzema,Real Madrid,0.4936455284090909,176
+2012/2013,xg_per_100_events,4,Radamel Falcao García Zárate,Atlético Madrid,0.4763253846153846,221
+2012/2013,xg_per_100_events,5,Víctor Casadesús Castaño,Mallorca,0.46636904761904757,168
+2012/2013,xg_per_100_events,6,Álvaro Negredo Sánchez,Sevilla,0.43962806720430103,186
+2012/2013,xg_per_100_events,7,Cristiano Ronaldo dos Santos Aveiro,Real Madrid,0.4234133650306749,163
+2012/2013,xg_per_100_events,8,Mario Bermejo Castanedo,Celta Vigo,0.36956221835443037,158
+2012/2013,xg_per_100_events,9,Luís Miguel Afonso Fernandes,RC Deportivo La Coruña,0.30897877665505225,287
+2012/2013,xg_per_100_events,10,Iago Aspas Juncal,Celta Vigo,0.30399277106666667,150
+2012/2013,xt_added_per_100_events,1,Federico Julián Fazio,Sevilla,0.17412277813920196,119
+2012/2013,xt_added_per_100_events,2,Carlos Martínez Díez,Real Sociedad,0.1291678775275665,136
+2012/2013,xt_added_per_100_events,3,Luka Modrić,Real Madrid,0.11614059524918478,136
+2012/2013,xt_added_per_100_events,4,Francisco Puñal Martínez,Osasuna,0.10651095390850872,116
+2012/2013,xt_added_per_100_events,5,Fernando Amorebieta Mardaras,Athletic Club,0.09244057902624918,131
+2012/2013,xt_added_per_100_events,6,Joaquín Navarro Jiménez,Mallorca,0.08880704662717848,102
+2012/2013,xt_added_per_100_events,7,Mikel González de Martín Martínez,Real Sociedad,0.07397054367244904,151
+2012/2013,xt_added_per_100_events,8,Fabián Ariel Orellana Valenzuela,Celta Vigo,0.06757007432464986,156
+2012/2013,xt_added_per_100_events,9,Manuel Agudo Durán,Granada,0.05733473080209309,113
+2012/2013,xt_added_per_100_events,10,Hedwiges Maduro,Sevilla,0.05664926153345713,282
+2013/2014,progressive_passes_per_100_events,1,José Manuel Pinto Colorado,Barcelona,14.695945945945946,592
+2013/2014,progressive_passes_per_100_events,2,Mikel San José Domínguez,Athletic Club,13.821138211382115,123
+2013/2014,progressive_passes_per_100_events,3,João Miranda de Souza Filho,Atlético Madrid,13.432835820895523,134
+2013/2014,progressive_passes_per_100_events,4,Francisco Casilla Cortés,Espanyol,12.804878048780488,164
+2013/2014,progressive_passes_per_100_events,5,Víctor Valdés Arribas,Barcelona,12.572909915748543,1543
+2013/2014,progressive_passes_per_100_events,6,Javier Alejandro Mascherano,Barcelona,11.13558492413118,4086
+2013/2014,progressive_passes_per_100_events,7,Javier López Rodríguez,Espanyol,10.0,120
+2013/2014,progressive_passes_per_100_events,8,Ignacio Pérez Santamaría,Real Betis,9.655172413793103,145
+2013/2014,progressive_passes_per_100_events,9,Ander Iturraspe Derteano,Athletic Club,9.565217391304348,115
+2013/2014,progressive_passes_per_100_events,10,Jordi Figueras Montel,Real Betis,9.345794392523365,214
+2013/2014,progressive_carries_per_100_events,1,Álvaro Vadillo Cifuentes,Real Betis,6.36042402826855,283
+2013/2014,progressive_carries_per_100_events,2,Mikel Balenziaga Oruesagasti,Athletic Club,4.195804195804196,143
+2013/2014,progressive_carries_per_100_events,3,Sergio García De La Fuente,Espanyol,4.180064308681672,311
+2013/2014,progressive_carries_per_100_events,4,Juan Francisco Moreno Fuertes,Real Betis,3.968253968253968,126
+2013/2014,progressive_carries_per_100_events,5,Diego da Silva Costa,Atlético Madrid,3.91304347826087,230
+2013/2014,progressive_carries_per_100_events,6,Arda Turan,Atlético Madrid,3.643724696356275,247
+2013/2014,progressive_carries_per_100_events,7,Iker Muniain Goñi,Athletic Club,3.6363636363636362,165
+2013/2014,progressive_carries_per_100_events,8,Juan Carlos Pérez López,Real Betis,3.289473684210526,304
+2013/2014,progressive_carries_per_100_events,9,Leonardo Carrilho Baptistão,Real Betis,3.2679738562091507,153
+2013/2014,progressive_carries_per_100_events,10,Antonio Rodríguez Dovale,Celta Vigo,3.2,125
+2013/2014,shots_per_100_events,1,Karim Benzema,Real Madrid,6.172839506172839,162
+2013/2014,shots_per_100_events,2,Aritz Aduriz Zubeldia,Athletic Club,5.357142857142857,112
+2013/2014,shots_per_100_events,3,Carlos Alberto Vela Garrido,Real Sociedad,3.4482758620689653,145
+2013/2014,shots_per_100_events,4,Jorge Molina Vidal,Real Betis,3.1645569620253164,158
+2013/2014,shots_per_100_events,5,Antoine Griezmann,Real Sociedad,2.7131782945736433,258
+2013/2014,shots_per_100_events,6,Raúl García Escudero,Atlético Madrid,2.7027027027027026,148
+2013/2014,shots_per_100_events,7,Pablo Sarabia García,Getafe,2.7027027027027026,148
+2013/2014,shots_per_100_events,8,Lionel Andrés Messi Cuccittini,Barcelona,2.5911708253358925,6252
+2013/2014,shots_per_100_events,9,Cristian Tello Herrera,Barcelona,2.3578363384188625,721
+2013/2014,shots_per_100_events,10,Hélder Manuel Marques Postiga,Valencia,2.2900763358778624,131
+2013/2014,xg_per_100_events,1,Karim Benzema,Real Madrid,0.8109988283950617,162
+2013/2014,xg_per_100_events,2,Jorge Molina Vidal,Real Betis,0.7271008879746836,158
+2013/2014,xg_per_100_events,3,Alberto De La Bella Madureño,Real Sociedad,0.5332398580246914,162
+2013/2014,xg_per_100_events,4,Sami Khedira,Real Madrid,0.38229227058823523,170
+2013/2014,xg_per_100_events,5,Lionel Andrés Messi Cuccittini,Barcelona,0.3784140691570697,6252
+2013/2014,xg_per_100_events,6,Cristiano Ronaldo dos Santos Aveiro,Real Madrid,0.35657616151079136,278
+2013/2014,xg_per_100_events,7,Hélder Manuel Marques Postiga,Valencia,0.3431820534351145,131
+2013/2014,xg_per_100_events,8,Youssef El-Arabi,Granada,0.3028015430232558,172
+2013/2014,xg_per_100_events,9,Aritz Aduriz Zubeldia,Athletic Club,0.3022185408928571,112
+2013/2014,xg_per_100_events,10,Carlos Alberto Vela Garrido,Real Sociedad,0.27662751448275863,145
+2013/2014,xt_added_per_100_events,1,Juan Torres Ruiz,Sevilla,0.22129794180503357,135
+2013/2014,xt_added_per_100_events,2,David Navarro Pedrós,Levante UD,0.18279240014814283,109
+2013/2014,xt_added_per_100_events,3,Saúl Ñíguez Esclapez,Rayo Vallecano,0.152988496362828,338
+2013/2014,xt_added_per_100_events,4,Juan Francisco García García,Levante UD,0.14585230825101275,144
+2013/2014,xt_added_per_100_events,5,Roberto Román Triguero,Rayo Vallecano,0.1023730981186072,137
+2013/2014,xt_added_per_100_events,6,Juan Rafael Fuentes Hernández,Espanyol,0.07446082967964039,159
+2013/2014,xt_added_per_100_events,7,José Ignacio Martínez García,Rayo Vallecano,0.07385670693503117,103
+2013/2014,xt_added_per_100_events,8,Jorge Resurrección Merodio,Atlético Madrid,0.05921532932833043,337
+2013/2014,xt_added_per_100_events,9,Juan Carlos Pérez López,Real Betis,0.057107465312519895,304
+2013/2014,xt_added_per_100_events,10,Diego da Silva Costa,Atlético Madrid,0.055552897710224994,230
+2014/2015,progressive_passes_per_100_events,1,Sergio Álvarez Conde,Celta Vigo,16.216216216216218,185
+2014/2015,progressive_passes_per_100_events,2,Claudio Andrés Bravo Muñoz,Barcelona,15.425971877584782,2418
+2014/2015,progressive_passes_per_100_events,3,Andreu Fontàs Prat,Celta Vigo,13.675213675213676,117
+2014/2015,progressive_passes_per_100_events,4,Thomas Vermaelen,Barcelona,12.582781456953644,151
+2014/2015,progressive_passes_per_100_events,5,Iker Casillas Fernández,Real Madrid,11.403508771929824,114
+2014/2015,progressive_passes_per_100_events,6,Javier Alejandro Mascherano,Barcelona,11.197916666666668,5760
+2014/2015,progressive_passes_per_100_events,7,Fabricio Martín Agosto Ramírez,RC Deportivo La Coruña,10.69182389937107,159
+2014/2015,progressive_passes_per_100_events,8,Hugo Mallo Novegil,Celta Vigo,10.526315789473683,266
+2014/2015,progressive_passes_per_100_events,9,Diego Alves Carreira,Valencia,10.377358490566039,106
+2014/2015,progressive_passes_per_100_events,10,Gerónimo Rulli,Real Sociedad,10.0,140
+2014/2015,progressive_carries_per_100_events,1,Alhassane Bangoura,Granada,6.976744186046512,129
+2014/2015,progressive_carries_per_100_events,2,Diogo Ferreira Salomão,RC Deportivo La Coruña,5.3097345132743365,113
+2014/2015,progressive_carries_per_100_events,3,Fabián Ariel Orellana Valenzuela,Celta Vigo,4.498269896193772,289
+2014/2015,progressive_carries_per_100_events,4,Gareth Frank Bale,Real Madrid,3.90625,128
+2014/2015,progressive_carries_per_100_events,5,Hugo Mallo Novegil,Celta Vigo,3.3834586466165413,266
+2014/2015,progressive_carries_per_100_events,6,Fidel Chaves de la Torre,Córdoba CF,3.2679738562091507,153
+2014/2015,progressive_carries_per_100_events,7,Cristiano Ronaldo dos Santos Aveiro,Real Madrid,3.1746031746031744,315
+2014/2015,progressive_carries_per_100_events,8,Marc Bartra Aregall,Barcelona,2.975929978118162,2285
+2014/2015,progressive_carries_per_100_events,9,Manuel Agudo Durán,Celta Vigo,2.923976608187134,342
+2014/2015,progressive_carries_per_100_events,10,Emiliano Buendía,Getafe,2.9069767441860463,172
+2014/2015,shots_per_100_events,1,Francisco Alcácer García,Valencia,3.389830508474576,118
+2014/2015,shots_per_100_events,2,Aritz Aduriz Zubeldia,Athletic Club,3.018867924528302,265
+2014/2015,shots_per_100_events,3,Cristiano Ronaldo dos Santos Aveiro,Real Madrid,2.857142857142857,315
+2014/2015,shots_per_100_events,4,Federico Nicolás Cartabia,Córdoba CF,2.857142857142857,140
+2014/2015,shots_per_100_events,5,Javier Márquez Moreno,Granada,2.8301886792452833,212
+2014/2015,shots_per_100_events,6,Youssef El-Arabi,Granada,2.803738317757009,107
+2014/2015,shots_per_100_events,7,James David Rodríguez Rubio,Real Madrid,2.7649769585253456,217
+2014/2015,shots_per_100_events,8,Sandro Ramírez Castillo,Barcelona,2.711864406779661,295
+2014/2015,shots_per_100_events,9,Karim Benzema,Real Madrid,2.6936026936026933,297
+2014/2015,shots_per_100_events,10,Álvaro Negredo Sánchez,Valencia,2.6490066225165565,151
+2014/2015,xg_per_100_events,1,Juan Miguel Jiménez López,Málaga,0.7126941860465116,129
+2014/2015,xg_per_100_events,2,Mario Mandžukić,Atlético Madrid,0.5803703703703703,135
+2014/2015,xg_per_100_events,3,Sandro Ramírez Castillo,Barcelona,0.5621736183050847,295
+2014/2015,xg_per_100_events,4,Francisco Alcácer García,Valencia,0.5175774966101695,118
+2014/2015,xg_per_100_events,5,Cristiano Ronaldo dos Santos Aveiro,Real Madrid,0.46539741777777777,315
+2014/2015,xg_per_100_events,6,Francisco Manuel Rico Castro,Granada,0.4189839572192513,187
+2014/2015,xg_per_100_events,7,Alberto Bueno Calvo,Rayo Vallecano,0.4081762512738853,314
+2014/2015,xg_per_100_events,8,Aritz Aduriz Zubeldia,Athletic Club,0.386355259245283,265
+2014/2015,xg_per_100_events,9,Víctor Ruíz Torre,Villarreal,0.35813493693693693,111
+2014/2015,xg_per_100_events,10,Mikel Rico Moreno,Athletic Club,0.34886330701754387,228
+2014/2015,xt_added_per_100_events,1,Jean-Sylvain Claude Babin,Granada,0.15848855706551498,145
+2014/2015,xt_added_per_100_events,2,David Rodríguez Lombán,Elche,0.12455347197522712,112
+2014/2015,xt_added_per_100_events,3,Abdoulaye Ba,Rayo Vallecano,0.11973134226554119,167
+2014/2015,xt_added_per_100_events,4,Gabriel Fernández Arenas,Atlético Madrid,0.10147172240122246,189
+2014/2015,xt_added_per_100_events,5,José Antonio García Rabasco,Almería,0.08426547012716236,109
+2014/2015,xt_added_per_100_events,6,Daniel Filipe Martins Carriço,Sevilla,0.07320960895791102,174
+2014/2015,xt_added_per_100_events,7,José Raúl Baena Urdiales,Rayo Vallecano,0.06768754681838098,114
+2014/2015,xt_added_per_100_events,8,Alberto De La Bella Madureño,Real Sociedad,0.05793147865685923,245
+2014/2015,xt_added_per_100_events,9,James David Rodríguez Rubio,Real Madrid,0.05063170998100784,217
+2014/2015,xt_added_per_100_events,10,Jorge Resurrección Merodio,Atlético Madrid,0.04877298657570767,280
+2015/2016,progressive_passes_per_100_events,1,Asier Riesgo Unamuno,Eibar,19.84732824427481,131
+2015/2016,progressive_passes_per_100_events,2,Idriss Carlos Kameni,Málaga,13.422818791946309,149
+2015/2016,progressive_passes_per_100_events,3,Pau López Sabata,Espanyol,11.607142857142858,112
+2015/2016,progressive_passes_per_100_events,4,Marc-André ter Stegen,Barcelona,11.530398322851152,477
+2015/2016,progressive_passes_per_100_events,5,Sidnei Rechel da Silva Júnior,RC Deportivo La Coruña,11.377245508982035,167
+2015/2016,progressive_passes_per_100_events,6,Sergio Rico González,Sevilla,9.937888198757763,161
+2015/2016,progressive_passes_per_100_events,7,Pedro Mosquera Parada,RC Deportivo La Coruña,8.780487804878048,205
+2015/2016,progressive_passes_per_100_events,8,David Juncà Reñé,Eibar,8.727272727272728,275
+2015/2016,progressive_passes_per_100_events,9,Ander Capa Rodríguez,Eibar,8.51063829787234,235
+2015/2016,progressive_passes_per_100_events,10,Răzvan Dincă Raț,Rayo Vallecano,8.064516129032258,186
+2015/2016,progressive_carries_per_100_events,1,Yannick Ferreira Carrasco,Atlético Madrid,7.228915662650602,249
+2015/2016,progressive_carries_per_100_events,2,José Luis Morales Nogales,Levante UD,6.2015503875969,129
+2015/2016,progressive_carries_per_100_events,3,Alhassane Bangoura,Rayo Vallecano,5.392156862745098,204
+2015/2016,progressive_carries_per_100_events,4,Manuel Agudo Durán,Celta Vigo,3.864734299516908,207
+2015/2016,progressive_carries_per_100_events,5,Sidnei Rechel da Silva Júnior,RC Deportivo La Coruña,3.592814371257485,167
+2015/2016,progressive_carries_per_100_events,6,Felipe Salvador Caicedo Corozo,Espanyol,3.3333333333333335,180
+2015/2016,progressive_carries_per_100_events,7,David Juncà Reñé,Eibar,3.272727272727273,275
+2015/2016,progressive_carries_per_100_events,8,Iago Aspas Juncal,Celta Vigo,3.125,160
+2015/2016,progressive_carries_per_100_events,9,Jorge Andújar Moreno,Sevilla,3.065134099616858,261
+2015/2016,progressive_carries_per_100_events,10,Zouhair Feddal,Levante UD,3.0303030303030303,132
+2015/2016,shots_per_100_events,1,Fernando José Torres Sanz,Atlético Madrid,6.0,100
+2015/2016,shots_per_100_events,2,Deyverson Brum Silva Acosta,Levante UD,4.938271604938271,162
+2015/2016,shots_per_100_events,3,Iago Aspas Juncal,Celta Vigo,3.75,160
+2015/2016,shots_per_100_events,4,Charles Días Barbosa de Oliveira,Málaga,3.571428571428571,168
+2015/2016,shots_per_100_events,5,Cédric Bakambu,Villarreal,3.4482758620689653,145
+2015/2016,shots_per_100_events,6,Sergio Ezequiel Araújo,Las Palmas,3.3783783783783785,148
+2015/2016,shots_per_100_events,7,Manuel Trigueros Muñoz,Villarreal,3.0864197530864197,162
+2015/2016,shots_per_100_events,8,Willian José da Silva,Las Palmas,2.9850746268656714,134
+2015/2016,shots_per_100_events,9,Cristiano Ronaldo dos Santos Aveiro,Real Madrid,2.928870292887029,239
+2015/2016,shots_per_100_events,10,Karim Benzema,Real Madrid,2.857142857142857,210
+2015/2016,xg_per_100_events,1,Iago Aspas Juncal,Celta Vigo,0.73405780375,160
+2015/2016,xg_per_100_events,2,John Guidetti,Celta Vigo,0.6794709227272727,154
+2015/2016,xg_per_100_events,3,Alberto Mateus Contreiras Gonçalves,Rayo Vallecano,0.636798623853211,109
+2015/2016,xg_per_100_events,4,Germán Alejandro Pezzella,Real Betis,0.5904581841121496,107
+2015/2016,xg_per_100_events,5,Javier Guerra Rodríguez,Rayo Vallecano,0.5617358380281691,213
+2015/2016,xg_per_100_events,6,Luis Alberto Suárez Díaz,Barcelona,0.554637032126379,4985
+2015/2016,xg_per_100_events,7,Celso Borges Mora,RC Deportivo La Coruña,0.5428006111111111,108
+2015/2016,xg_per_100_events,8,Fernando José Torres Sanz,Atlético Madrid,0.46813515699999997,100
+2015/2016,xg_per_100_events,9,Charles Días Barbosa de Oliveira,Málaga,0.4307664833333334,168
+2015/2016,xg_per_100_events,10,Sandro Ramírez Castillo,Barcelona,0.4279694623059867,451
+2015/2016,xt_added_per_100_events,1,José Ángel Crespo Rincón,Rayo Vallecano,0.15459604865563661,112
+2015/2016,xt_added_per_100_events,2,Diego Javier Llorente Ríos,Rayo Vallecano,0.09763708636475334,211
+2015/2016,xt_added_per_100_events,3,Zouhair Feddal,Levante UD,0.08562456356591051,132
+2015/2016,xt_added_per_100_events,4,Michael Krohn-Dehli,Sevilla,0.06769177849854943,303
+2015/2016,xt_added_per_100_events,5,Sergio Ramos García,Real Madrid,0.059046154979099826,192
+2015/2016,xt_added_per_100_events,6,Nabil El Zhar,Las Palmas,0.058714323344975956,167
+2015/2016,xt_added_per_100_events,7,Jozabed Sánchez Ruiz,Rayo Vallecano,0.05258016353995742,224
+2015/2016,xt_added_per_100_events,8,Thomas Vermaelen,Barcelona,0.049252798764792285,1031
+2015/2016,xt_added_per_100_events,9,David Juncà Reñé,Eibar,0.04475771997895792,275
+2015/2016,xt_added_per_100_events,10,José Alberto Cañas Ruiz Herrera,Espanyol,0.04423183458480788,104
+2016/2017,progressive_passes_per_100_events,1,Yoel Rodríguez Oterino,Eibar,16.666666666666664,150
+2016/2017,progressive_passes_per_100_events,2,Antonio Adán Garrido,Real Betis,12.244897959183673,147
+2016/2017,progressive_passes_per_100_events,3,Gerónimo Rulli,Real Sociedad,11.76470588235294,170
+2016/2017,progressive_passes_per_100_events,4,Antonio Manuel Luna Rodríguez,Eibar,10.48951048951049,143
+2016/2017,progressive_passes_per_100_events,5,Gorka Iraizoz Moreno,Athletic Club,10.227272727272728,176
+2016/2017,progressive_passes_per_100_events,6,Carlos Martínez Díez,Real Sociedad,9.883720930232558,172
+2016/2017,progressive_passes_per_100_events,7,Keylor Navas Gamboa,Real Madrid,9.25925925925926,108
+2016/2017,progressive_passes_per_100_events,8,Rubén Pardo Gutiérrez,Real Betis,8.552631578947368,152
+2016/2017,progressive_passes_per_100_events,9,Javier Alejandro Mascherano,Barcelona,8.507909362975631,4678
+2016/2017,progressive_passes_per_100_events,10,Stefan Savić,Atlético Madrid,8.47457627118644,118
+2016/2017,progressive_carries_per_100_events,1,Ander Capa Rodríguez,Eibar,7.531380753138076,239
+2016/2017,progressive_carries_per_100_events,2,Darwin Daniel Machís Marcano,Leganés,6.25,112
+2016/2017,progressive_carries_per_100_events,3,Marco Asensio Willemsen,Real Madrid,5.932203389830509,118
+2016/2017,progressive_carries_per_100_events,4,Carlos Martínez Díez,Real Sociedad,4.069767441860465,172
+2016/2017,progressive_carries_per_100_events,5,Riza Durmisi,Real Betis,3.9408866995073892,203
+2016/2017,progressive_carries_per_100_events,6,Carlos Alberto Vela Garrido,Real Sociedad,3.75,320
+2016/2017,progressive_carries_per_100_events,7,Filipe Luís Kasmirski,Atlético Madrid,3.4482758620689653,319
+2016/2017,progressive_carries_per_100_events,8,Pedro León Sánchez Gil,Eibar,3.3653846153846154,208
+2016/2017,progressive_carries_per_100_events,9,Juan Francisco Moreno Fuertes,RC Deportivo La Coruña,3.149606299212598,127
+2016/2017,progressive_carries_per_100_events,10,Aritz Aduriz Zubeldia,Athletic Club,2.8901734104046244,173
+2016/2017,shots_per_100_events,1,Cristiano Ronaldo dos Santos Aveiro,Real Madrid,5.577689243027888,251
+2016/2017,shots_per_100_events,2,Rubén Castro Martín,Real Betis,3.7593984962406015,266
+2016/2017,shots_per_100_events,3,Nabil El Zhar,Leganés,3.2520325203252036,123
+2016/2017,shots_per_100_events,4,Iago Aspas Juncal,Celta Vigo,2.976190476190476,168
+2016/2017,shots_per_100_events,5,Juan Pablo Añor Acosta,Málaga,2.7777777777777777,108
+2016/2017,shots_per_100_events,6,Florin Andone,RC Deportivo La Coruña,2.7586206896551726,145
+2016/2017,shots_per_100_events,7,Darwin Daniel Machís Marcano,Leganés,2.6785714285714284,112
+2016/2017,shots_per_100_events,8,Luis Alberto Suárez Díaz,Barcelona,2.677443798939126,3959
+2016/2017,shots_per_100_events,9,Raúl García Escudero,Athletic Club,2.5974025974025974,154
+2016/2017,shots_per_100_events,10,Ibai Gómez Pérez,Deportivo Alavés,2.586206896551724,116
+2016/2017,xg_per_100_events,1,Francisco Alcácer García,Barcelona,0.6385387148703956,733
+2016/2017,xg_per_100_events,2,Cristiano Ronaldo dos Santos Aveiro,Real Madrid,0.5908668366533864,251
+2016/2017,xg_per_100_events,3,Fayçal Fajr,RC Deportivo La Coruña,0.5385364384615384,130
+2016/2017,xg_per_100_events,4,Luis Alberto Suárez Díaz,Barcelona,0.465556332280879,3959
+2016/2017,xg_per_100_events,5,Munir El Haddadi Mohamed,Valencia,0.4384060492227979,193
+2016/2017,xg_per_100_events,6,Nabil El Zhar,Leganés,0.4126540504065041,123
+2016/2017,xg_per_100_events,7,Christian Robert Santos Kwasniewski,Deportivo Alavés,0.40067186029411767,136
+2016/2017,xg_per_100_events,8,Carlos Henrique Casimiro,Real Madrid,0.3511321111111111,180
+2016/2017,xg_per_100_events,9,José Luis Sanmartín Mato,RC Deportivo La Coruña,0.3495629601156069,173
+2016/2017,xg_per_100_events,10,Rubén Castro Martín,Real Betis,0.33596123984962406,266
+2016/2017,xt_added_per_100_events,1,Nicolás Martín Pareja,Sevilla,0.13849706111128673,149
+2016/2017,xt_added_per_100_events,2,José Luis Gayà Peña,Valencia,0.09543609757913094,118
+2016/2017,xt_added_per_100_events,3,Mauricio Lemos Merladet,Las Palmas,0.09209864141394429,243
+2016/2017,xt_added_per_100_events,4,Diego Roberto Godín Leal,Atlético Madrid,0.08917317463522391,166
+2016/2017,xt_added_per_100_events,5,Marco Asensio Willemsen,Real Madrid,0.07933250299942751,118
+2016/2017,xt_added_per_100_events,6,Marcelo Vieira da Silva Júnior,Real Madrid,0.05962483232070556,395
+2016/2017,xt_added_per_100_events,7,Cristiano Piccini,Real Betis,0.05777856053279188,121
+2016/2017,xt_added_per_100_events,8,Unai López Cabrera,Leganés,0.05637933597637993,156
+2016/2017,xt_added_per_100_events,9,Adil Rami,Sevilla,0.049044899353245304,150
+2016/2017,xt_added_per_100_events,10,José Vicente Gómez Umpiérrez,Las Palmas,0.045803059812088064,109
+2017/2018,progressive_passes_per_100_events,1,Marko Dmitrović,Eibar,14.012738853503185,157
+2017/2018,progressive_passes_per_100_events,2,Gerónimo Rulli,Real Sociedad,10.714285714285714,112
+2017/2018,progressive_passes_per_100_events,3,Keylor Navas Gamboa,Real Madrid,9.90990990990991,111
+2017/2018,progressive_passes_per_100_events,4,Anaitz Arbilla Zabala,Eibar,9.27536231884058,345
+2017/2018,progressive_passes_per_100_events,5,Antonio Barragán Fernández,Real Betis,9.090909090909092,154
+2017/2018,progressive_passes_per_100_events,6,Alin Dorinel Toșca,Real Betis,8.870967741935484,124
+2017/2018,progressive_passes_per_100_events,7,Jonathan Castro Otto,Celta Vigo,8.333333333333332,180
+2017/2018,progressive_passes_per_100_events,8,Marc-André ter Stegen,Barcelona,8.238897396630934,3265
+2017/2018,progressive_passes_per_100_events,9,Rubén Peña Jiménez,Eibar,8.212560386473431,207
+2017/2018,progressive_passes_per_100_events,10,Alberto De La Bella Madureño,Real Sociedad,7.82608695652174,115
+2017/2018,progressive_carries_per_100_events,1,Ángel Martín Correa,Atlético Madrid,4.516129032258064,155
+2017/2018,progressive_carries_per_100_events,2,Martín Montoya Torralbo,Valencia,4.411764705882353,136
+2017/2018,progressive_carries_per_100_events,3,Marco Asensio Willemsen,Real Madrid,4.294478527607362,163
+2017/2018,progressive_carries_per_100_events,4,Fabián Ariel Orellana Valenzuela,Eibar,4.137931034482759,145
+2017/2018,progressive_carries_per_100_events,5,Gareth Frank Bale,Real Madrid,3.932584269662921,178
+2017/2018,progressive_carries_per_100_events,6,Íñigo Lekue Martínez,Athletic Club,3.7383177570093453,321
+2017/2018,progressive_carries_per_100_events,7,Íñigo Martínez Berridi,Athletic Club,3.3557046979865772,149
+2017/2018,progressive_carries_per_100_events,8,Iñaki Williams Arthuer,Athletic Club,3.125,192
+2017/2018,progressive_carries_per_100_events,9,Takashi Inui,Eibar,3.0303030303030303,297
+2017/2018,progressive_carries_per_100_events,10,Álvaro Odriozola Arzallus,Real Sociedad,2.928870292887029,239
+2017/2018,shots_per_100_events,1,Cristiano Ronaldo dos Santos Aveiro,Real Madrid,4.700854700854701,234
+2017/2018,shots_per_100_events,2,Luis Fernando Muriel Fruto,Sevilla,4.602510460251046,239
+2017/2018,shots_per_100_events,3,Aritz Aduriz Zubeldia,Athletic Club,4.45859872611465,157
+2017/2018,shots_per_100_events,4,Roberto Soriano,Villarreal,4.0,100
+2017/2018,shots_per_100_events,5,Simone Zaza,Valencia,3.3557046979865772,149
+2017/2018,shots_per_100_events,6,Jonathan Calleri,Las Palmas,2.973977695167286,269
+2017/2018,shots_per_100_events,7,Alen Halilović,Las Palmas,2.941176470588235,102
+2017/2018,shots_per_100_events,8,Willian José da Silva,Real Sociedad,2.909090909090909,275
+2017/2018,shots_per_100_events,9,Leonardo Carrilho Baptistão,Espanyol,2.843601895734597,211
+2017/2018,shots_per_100_events,10,Gareth Frank Bale,Real Madrid,2.8089887640449436,178
+2017/2018,xg_per_100_events,1,Aritz Aduriz Zubeldia,Athletic Club,0.5892834382165604,157
+2017/2018,xg_per_100_events,2,Rodrigo Moreno Machado,Valencia,0.5810256011583013,259
+2017/2018,xg_per_100_events,3,Cristiano Ronaldo dos Santos Aveiro,Real Madrid,0.5665832170940172,234
+2017/2018,xg_per_100_events,4,Sergio Enrich Ametller,Eibar,0.49514781769911503,113
+2017/2018,xg_per_100_events,5,Maximiliano Gómez González,Celta Vigo,0.4939683419689119,193
+2017/2018,xg_per_100_events,6,Jonathan Castro Otto,Celta Vigo,0.48860730611111114,180
+2017/2018,xg_per_100_events,7,Luis Alberto Suárez Díaz,Barcelona,0.4774611044454525,4409
+2017/2018,xg_per_100_events,8,Luis Fernando Muriel Fruto,Sevilla,0.46895244112970724,239
+2017/2018,xg_per_100_events,9,Franco Damián Vázquez,Sevilla,0.44473083146067416,178
+2017/2018,xg_per_100_events,10,Jonathan Calleri,Las Palmas,0.4374372721189591,269
+2017/2018,xt_added_per_100_events,1,Andreu Fontàs Prat,Celta Vigo,0.16465900604721895,139
+2017/2018,xt_added_per_100_events,2,Joaquín Navarro Jiménez,Las Palmas,0.11864761415346818,243
+2017/2018,xt_added_per_100_events,3,José Vicente Gómez Umpiérrez,Las Palmas,0.11677630258727707,157
+2017/2018,xt_added_per_100_events,4,Aïssa Mandi,Real Betis,0.11018053600232078,314
+2017/2018,xt_added_per_100_events,5,Fabián Ariel Orellana Valenzuela,Eibar,0.09413286124686963,145
+2017/2018,xt_added_per_100_events,6,Tomás Pina Isla,Deportivo Alavés,0.09232807375684968,160
+2017/2018,xt_added_per_100_events,7,Francesc Aday Benítez Caraballo,Girona,0.09173974274126366,175
+2017/2018,xt_added_per_100_events,8,Raúl Rodríguez Navas,Real Sociedad,0.08068956300702826,271
+2017/2018,xt_added_per_100_events,9,Mauricio Lemos Merladet,Las Palmas,0.07816538303774359,147
+2017/2018,xt_added_per_100_events,10,Iñaki Williams Arthuer,Athletic Club,0.07534324495681478,192
+2018/2019,progressive_passes_per_100_events,1,Jan Oblak,Atlético Madrid,14.705882352941178,102
+2018/2019,progressive_passes_per_100_events,2,David Soria Solís,Getafe,12.711864406779661,118
+2018/2019,progressive_passes_per_100_events,3,Vitorino Gabriel Pacheco Antunes,Getafe,11.403508771929824,114
+2018/2019,progressive_passes_per_100_events,4,Marc-André ter Stegen,Barcelona,11.3390525923163,2681
+2018/2019,progressive_passes_per_100_events,5,Anaitz Arbilla Zabala,Eibar,10.236220472440944,127
+2018/2019,progressive_passes_per_100_events,6,Thomas Vermaelen,Barcelona,9.947089947089948,945
+2018/2019,progressive_passes_per_100_events,7,José Ángel Valdés Díaz,Eibar,9.907120743034056,323
+2018/2019,progressive_passes_per_100_events,8,José Luis Gayà Peña,Valencia,9.6,125
+2018/2019,progressive_passes_per_100_events,9,Diego López Rodríguez,Espanyol,8.208955223880597,134
+2018/2019,progressive_passes_per_100_events,10,Leandro Daniel Cabrera Sasía,Getafe,8.19672131147541,122
+2018/2019,progressive_carries_per_100_events,1,Vitorino Gabriel Pacheco Antunes,Getafe,7.017543859649122,114
+2018/2019,progressive_carries_per_100_events,2,Anaitz Arbilla Zabala,Eibar,4.724409448818897,127
+2018/2019,progressive_carries_per_100_events,3,Rubén Peña Jiménez,Eibar,4.621848739495799,238
+2018/2019,progressive_carries_per_100_events,4,Vinícius José Paixão de Oliveira Júnior,Real Madrid,4.371584699453552,183
+2018/2019,progressive_carries_per_100_events,5,David Soria Solís,Getafe,4.23728813559322,118
+2018/2019,progressive_carries_per_100_events,6,Javier López Rodríguez,Espanyol,3.3783783783783785,148
+2018/2019,progressive_carries_per_100_events,7,Filipe Luís Kasmirski,Atlético Madrid,3.0201342281879198,298
+2018/2019,progressive_carries_per_100_events,8,Adrià Giner Pedrosa,Espanyol,2.857142857142857,105
+2018/2019,progressive_carries_per_100_events,9,Sergio Ramos García,Real Madrid,2.8368794326241136,141
+2018/2019,progressive_carries_per_100_events,10,Ousmane Dembélé,Barcelona,2.747844827586207,3712
+2018/2019,shots_per_100_events,1,Charles Días Barbosa de Oliveira,Eibar,5.405405405405405,111
+2018/2019,shots_per_100_events,2,Lorenzo Jesús Morón García,Real Betis,4.137931034482759,145
+2018/2019,shots_per_100_events,3,Vinícius José Paixão de Oliveira Júnior,Real Madrid,3.278688524590164,183
+2018/2019,shots_per_100_events,4,Raúl de Tomás Gómez,Rayo Vallecano,3.2,125
+2018/2019,shots_per_100_events,5,Iñaki Williams Arthuer,Athletic Club,3.111111111111111,225
+2018/2019,shots_per_100_events,6,Ángel Luis Rodríguez Díaz,Getafe,2.904564315352697,241
+2018/2019,shots_per_100_events,7,Karl Brillant Toko Ekambi,Villarreal,2.8301886792452833,106
+2018/2019,shots_per_100_events,8,Samuel Chimerenka Chukwueze,Villarreal,2.5454545454545454,275
+2018/2019,shots_per_100_events,9,Hernán Arsenio Pérez González,Espanyol,2.5423728813559325,118
+2018/2019,shots_per_100_events,10,Cristhian Ricardo Stuani Curbelo,Girona,2.479338842975207,242
+2018/2019,xg_per_100_events,1,Jaime Mata Arnaiz,Getafe,0.7020573484848485,132
+2018/2019,xg_per_100_events,2,Ezequiel Marcelo Garay,Valencia,0.6070769870129871,154
+2018/2019,xg_per_100_events,3,Charles Días Barbosa de Oliveira,Eibar,0.48142418018018013,111
+2018/2019,xg_per_100_events,4,Jesé Rodríguez Ruiz,Real Betis,0.4145740915966386,119
+2018/2019,xg_per_100_events,5,Juan Miguel Jiménez López,Real Sociedad,0.4051453364806866,233
+2018/2019,xg_per_100_events,6,Iñaki Williams Arthuer,Athletic Club,0.38003703822222223,225
+2018/2019,xg_per_100_events,7,Luis Alberto Suárez Díaz,Barcelona,0.3746319351102522,4399
+2018/2019,xg_per_100_events,8,Cristhian Ricardo Stuani Curbelo,Girona,0.36876955785123966,242
+2018/2019,xg_per_100_events,9,Samuel Chimerenka Chukwueze,Villarreal,0.36029717418181817,275
+2018/2019,xg_per_100_events,10,Héctor Junior Firpo Adames,Real Betis,0.35663387903225807,124
+2018/2019,xt_added_per_100_events,1,Héctor Alfredo Moreno Herrera,Real Sociedad,0.4588557960448362,104
+2018/2019,xt_added_per_100_events,2,Francisco José Olivas Alba,Real Valladolid,0.19331623955825583,236
+2018/2019,xt_added_per_100_events,3,Aritz Elustondo Irribaria,Real Sociedad,0.187507591196965,292
+2018/2019,xt_added_per_100_events,4,Igor Zubeldia Elorza,Real Sociedad,0.15780656851664207,246
+2018/2019,xt_added_per_100_events,5,Emiliano Daniel Velázquez Maldonado,Rayo Vallecano,0.10431094959124497,104
+2018/2019,xt_added_per_100_events,6,Fernando Calero Villa,Real Valladolid,0.10205047433132401,277
+2018/2019,xt_added_per_100_events,7,David Costas Cordal,Celta Vigo,0.09032790822871305,109
+2018/2019,xt_added_per_100_events,8,Ángel Luis Rodríguez Díaz,Getafe,0.08506862317617686,241
+2018/2019,xt_added_per_100_events,9,José Ángel Valdés Díaz,Eibar,0.08379304696589895,323
+2018/2019,xt_added_per_100_events,10,Diego Javier Llorente Ríos,Real Sociedad,0.08152231520983445,172
+2019/2020,progressive_passes_per_100_events,1,Thibaut Courtois,Real Madrid,14.423076923076922,104
+2019/2020,progressive_passes_per_100_events,2,Marko Dmitrović,Eibar,12.676056338028168,142
+2019/2020,progressive_passes_per_100_events,3,Sergio Ramos García,Real Madrid,10.72961373390558,233
+2019/2020,progressive_passes_per_100_events,4,José Ángel Valdés Díaz,Eibar,8.767123287671232,365
+2019/2020,progressive_passes_per_100_events,5,Daniel Wass,Valencia,8.695652173913043,115
+2019/2020,progressive_passes_per_100_events,6,Marc-André ter Stegen,Barcelona,8.46376811594203,3450
+2019/2020,progressive_passes_per_100_events,7,Paulo André Rodrigues de Oliveira,Eibar,8.108108108108109,111
+2019/2020,progressive_passes_per_100_events,8,Anaitz Arbilla Zabala,Eibar,7.801418439716312,282
+2019/2020,progressive_passes_per_100_events,9,Daniel Carvajal Ramos,Real Madrid,7.75,400
+2019/2020,progressive_passes_per_100_events,10,Javier Moyano Lujano,Real Valladolid,7.482993197278912,147
+2019/2020,progressive_carries_per_100_events,1,Marc Cucurella Saseta,Getafe,5.147058823529411,136
+2019/2020,progressive_carries_per_100_events,2,Anaitz Arbilla Zabala,Eibar,4.964539007092199,282
+2019/2020,progressive_carries_per_100_events,3,Pablo Hervías Ruiz,Real Valladolid,3.6809815950920246,163
+2019/2020,progressive_carries_per_100_events,4,Paulo André Rodrigues de Oliveira,Eibar,3.6036036036036037,111
+2019/2020,progressive_carries_per_100_events,5,Moussa Wagué,Barcelona,3.4482758620689653,232
+2019/2020,progressive_carries_per_100_events,6,Ferland Mendy,Real Madrid,3.349282296650718,209
+2019/2020,progressive_carries_per_100_events,7,Vinícius José Paixão de Oliveira Júnior,Real Madrid,3.260869565217391,184
+2019/2020,progressive_carries_per_100_events,8,Enes Ünal,Real Valladolid,2.912621359223301,103
+2019/2020,progressive_carries_per_100_events,9,Aitor Ruibal García,Leganés,2.898550724637681,138
+2019/2020,progressive_carries_per_100_events,10,Jaime Mata Arnaiz,Getafe,2.797202797202797,143
+2019/2020,shots_per_100_events,1,Álvaro Borja Morata Martín,Atlético Madrid,3.6363636363636362,165
+2019/2020,shots_per_100_events,2,Alexander Isak,Real Sociedad,3.4482758620689653,203
+2019/2020,shots_per_100_events,3,Enes Ünal,Real Valladolid,2.912621359223301,103
+2019/2020,shots_per_100_events,4,Álvaro Vadillo Cifuentes,Granada,2.631578947368421,114
+2019/2020,shots_per_100_events,5,Luis Alberto Suárez Díaz,Barcelona,2.601685599120557,2729
+2019/2020,shots_per_100_events,6,Gonzalo Escalante,Eibar,2.586206896551724,116
+2019/2020,shots_per_100_events,7,Nabil Fekir,Real Betis,2.5210084033613445,119
+2019/2020,shots_per_100_events,8,Samuel Chimerenka Chukwueze,Villarreal,2.4475524475524475,286
+2019/2020,shots_per_100_events,9,João Félix Sequeira,Atlético Madrid,2.34375,128
+2019/2020,shots_per_100_events,10,Martin Braithwaite Christensen,Barcelona,2.2927689594356258,567
+2019/2020,xg_per_100_events,1,Álvaro Vadillo Cifuentes,Granada,0.7942912166666667,114
+2019/2020,xg_per_100_events,2,Sergio Canales Madrazo,Real Betis,0.6529166666666667,120
+2019/2020,xg_per_100_events,3,Saúl Ñíguez Esclapez,Atlético Madrid,0.5850522426573426,286
+2019/2020,xg_per_100_events,4,Alexander Isak,Real Sociedad,0.540526284729064,203
+2019/2020,xg_per_100_events,5,Martin Braithwaite Christensen,Barcelona,0.49567481199294533,567
+2019/2020,xg_per_100_events,6,Mikel Oyarzabal Ugarte,Real Sociedad,0.45340175668449195,187
+2019/2020,xg_per_100_events,7,Luis Alberto Suárez Díaz,Barcelona,0.4124091939428362,2729
+2019/2020,xg_per_100_events,8,Ramon Olamilekan Azeez,Granada,0.40759246073298433,191
+2019/2020,xg_per_100_events,9,Gerard Moreno Balaguero,Villarreal,0.38802382409638553,166
+2019/2020,xg_per_100_events,10,Iñaki Williams Arthuer,Athletic Club,0.38223962264150946,106
+2019/2020,xt_added_per_100_events,1,Robin Aime Robert Le Normand,Real Sociedad,0.30521047563123527,172
+2019/2020,xt_added_per_100_events,2,Germán Sánchez Barahona,Granada,0.27612559598167374,125
+2019/2020,xt_added_per_100_events,3,Marc Bartra Aregall,Real Betis,0.21523646710746874,140
+2019/2020,xt_added_per_100_events,4,Andoni Gorosabel Espinosa,Real Sociedad,0.1603080758913946,142
+2019/2020,xt_added_per_100_events,5,Joaquín Navarro Jiménez,Deportivo Alavés,0.14370860220452392,104
+2019/2020,xt_added_per_100_events,6,Domingos Sousa Coutinho Meneses Duarte,Granada,0.13601509416380722,119
+2019/2020,xt_added_per_100_events,7,Diego Javier Llorente Ríos,Real Sociedad,0.12969397955839324,322
+2019/2020,xt_added_per_100_events,8,Guido Rodríguez,Real Betis,0.12556526629529224,105
+2019/2020,xt_added_per_100_events,9,Néstor Alejandro Araújo Razo,Celta Vigo,0.11650770585421644,185
+2019/2020,xt_added_per_100_events,10,Martin Valjent,Mallorca,0.1048207380443696,196
+2020/2021,progressive_passes_per_100_events,1,David Soria Solís,Getafe,14.285714285714285,119
+2020/2021,progressive_passes_per_100_events,2,Unai Simón Mendibil,Athletic Club,14.184397163120568,141
+2020/2021,progressive_passes_per_100_events,3,Marc-André ter Stegen,Barcelona,14.103060829135995,2581
+2020/2021,progressive_passes_per_100_events,4,Marcos Javier Acuña,Sevilla,9.659090909090908,176
+2020/2021,progressive_passes_per_100_events,5,Íñigo Martínez Berridi,Athletic Club,9.422492401215806,329
+2020/2021,progressive_passes_per_100_events,6,Jan Oblak,Atlético Madrid,8.620689655172415,116
+2020/2021,progressive_passes_per_100_events,7,Yuri Berchiche Izeta,Athletic Club,8.366533864541832,251
+2020/2021,progressive_passes_per_100_events,8,Jeremías Ledesma,Cádiz,8.208955223880597,134
+2020/2021,progressive_passes_per_100_events,9,Jeison Fabián Murillo Cerón,Celta Vigo,8.148148148148149,135
+2020/2021,progressive_passes_per_100_events,10,Ander Capa Rodríguez,Athletic Club,7.971014492753622,276
+2020/2021,progressive_carries_per_100_events,1,Juan Camilo Hernández Suárez,Getafe,4.761904761904762,126
+2020/2021,progressive_carries_per_100_events,2,Takefusa Kubo,Getafe,4.285714285714286,140
+2020/2021,progressive_carries_per_100_events,3,Íñigo Martínez Berridi,Athletic Club,4.25531914893617,329
+2020/2021,progressive_carries_per_100_events,4,Marc Cucurella Saseta,Getafe,3.763440860215054,186
+2020/2021,progressive_carries_per_100_events,5,Alejandro Berenguer Remiro,Athletic Club,3.6363636363636362,110
+2020/2021,progressive_carries_per_100_events,6,Alberto Perea Correoso,Cádiz,3.414634146341464,205
+2020/2021,progressive_carries_per_100_events,7,David Soria Solís,Getafe,3.361344537815126,119
+2020/2021,progressive_carries_per_100_events,8,Alejandro Fernández Iglesias,Cádiz,3.3333333333333335,180
+2020/2021,progressive_carries_per_100_events,9,Néstor Alejandro Araújo Razo,Celta Vigo,3.0434782608695654,230
+2020/2021,progressive_carries_per_100_events,10,Jeremías Ledesma,Cádiz,2.9850746268656714,134
+2020/2021,shots_per_100_events,1,Jonathan Calleri,Osasuna,4.901960784313726,102
+2020/2021,shots_per_100_events,2,Lucas Pérez Martínez,Deportivo Alavés,2.941176470588235,136
+2020/2021,shots_per_100_events,3,Willian José da Silva,Real Sociedad,2.898550724637681,138
+2020/2021,shots_per_100_events,4,Rafael Mir Vicente,Huesca,2.8301886792452833,212
+2020/2021,shots_per_100_events,5,José Antonio Rodríguez Díaz,Granada,2.7027027027027026,111
+2020/2021,shots_per_100_events,6,Luis Alberto Suárez Díaz,Atlético Madrid,2.6785714285714284,112
+2020/2021,shots_per_100_events,7,Adnan Januzaj,Real Sociedad,2.631578947368421,152
+2020/2021,shots_per_100_events,8,José Luis Morales Nogales,Levante UD,2.4154589371980677,207
+2020/2021,shots_per_100_events,9,Jorge Andújar Moreno,Levante UD,2.34375,128
+2020/2021,shots_per_100_events,10,Cristian Tello Herrera,Real Betis,2.3255813953488373,129
+2020/2021,xg_per_100_events,1,Rafael Mir Vicente,Huesca,1.0345210301886791,212
+2020/2021,xg_per_100_events,2,Álvaro Negredo Sánchez,Cádiz,0.8126245437837838,111
+2020/2021,xg_per_100_events,3,Luis Jesús Rioja González,Deportivo Alavés,0.775386269736842,152
+2020/2021,xg_per_100_events,4,Willian José da Silva,Real Sociedad,0.7295238231884057,138
+2020/2021,xg_per_100_events,5,Sergio Ramos García,Real Madrid,0.5947344633507853,191
+2020/2021,xg_per_100_events,6,Jonathan Calleri,Osasuna,0.5486803362745099,102
+2020/2021,xg_per_100_events,7,Maximiliano Gómez González,Valencia,0.4539323444444444,180
+2020/2021,xg_per_100_events,8,Juan Miguel Jiménez López,Real Betis,0.45255399999999996,110
+2020/2021,xg_per_100_events,9,Alejandro Fernández Iglesias,Cádiz,0.43527777777777776,180
+2020/2021,xg_per_100_events,10,Alexander Isak,Real Sociedad,0.43390285869565215,184
+2020/2021,xt_added_per_100_events,1,Marc Bartra Aregall,Real Betis,0.3429292930860069,176
+2020/2021,xt_added_per_100_events,2,Hugo Guillamón Sanmartín,Valencia,0.2224021408397422,129
+2020/2021,xt_added_per_100_events,3,Carlos Domínguez Cáceres,Celta Vigo,0.20790611515787283,117
+2020/2021,xt_added_per_100_events,4,José Manuel Sánchez Guillén,Elche,0.1655836097916643,129
+2020/2021,xt_added_per_100_events,5,Dimitrios Siovas,Huesca,0.16524383199462775,184
+2020/2021,xt_added_per_100_events,6,Igor Zubeldia Elorza,Real Sociedad,0.14640349591782992,226
+2020/2021,xt_added_per_100_events,7,Robin Aime Robert Le Normand,Real Sociedad,0.1297425041376909,287
+2020/2021,xt_added_per_100_events,8,Jules Koundé,Sevilla,0.1296436878444503,434
+2020/2021,xt_added_per_100_events,9,Javier Sánchez de Felipe,Real Valladolid,0.11814017542254805,159
+2020/2021,xt_added_per_100_events,10,Néstor Alejandro Araújo Razo,Celta Vigo,0.11186617441545023,230
